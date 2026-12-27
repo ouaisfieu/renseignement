@@ -29,10 +29,11 @@
 - {date: "octobre 2025", titre: "Un policier bruxellois inculpé", texte: "Il est soupçonné d'espionnage pour la Chine et la Russie, puis libéré sous conditions.[@rtbf-policier]", theme: affaires}
 - {date: "novembre 2025", titre: "Survols de drones", texte: "Bases militaires et aéroports sont touchés. L'attribution reste incertaine.[@aca-drones] [@ir2025|p. 9]", theme: menaces}
 - {date: "28 novembre 2025", titre: "Un outil d'interception pour la VSSE", texte: "Le Conseil des ministres approuve le marché public.[@cm-outil]", theme: institutions}
-- {date: "29 janvier 2026", titre: "Arrêt 14/2026", texte: "La réception d'un secret d'État n'est plus punissable.[@ldh-14-2026]", theme: droit}
+- {date: "29 janvier 2026", titre: "Arrêt 14/2026", texte: "La Cour annule l'article 586 du nouveau Code pénal, qui punissait toute réception d'un secret d'État.[@ldh-14-2026]", theme: droit}
 - {date: "18 février 2026", titre: "Qatargate : la procédure validée", texte: "Arrêt de la chambre des mises en accusation.[@lalibre-qatargate] [@avenir-qatargate]", theme: affaires}
 - {date: "mars 2026", titre: "Affaire Creyelman classée sans suite", texte: "[@rtbf-creyelman]", theme: affaires}
 - {date: "9 mars 2026", titre: "Explosion devant une synagogue à Liège", texte: "L'OCAM attribuera l'attaque à l'Iran en septembre.[@bt-iran]", theme: menaces}
+- {date: "12 mars 2026", titre: "L'article 586 réécrit", texte: "La Chambre vote un nouveau texte : recevoir un secret d'État n'est puni que si l'on veut nuire au pays.[@ch-1160-pleniere] [@ch-1160-texte|p. 29]", theme: droit}
 - {date: "12 mars 2026", titre: "Arrêt 30/2026", texte: "La banque de données T.E.R. est partiellement annulée.[@cc-30-2026]", theme: droit}
 - {date: "avril 2026", titre: "Nouvelle Stratégie nationale de sécurité", texte: "Cinq intérêts vitaux.[@sns2026|p. 10-11]", theme: institutions}
 - {date: "24 avril 2026", titre: "Avant-projet de réforme de la loi de 1998", texte: "Approuvé par le Conseil des ministres et transmis au Conseil d'État.[@cm-avril2026]", theme: droit}

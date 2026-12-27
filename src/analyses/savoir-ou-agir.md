@@ -1,6 +1,6 @@
 ---
 titre: "Savoir ou agir ? L'entrave"
-ordre: 5
+ordre: 6
 chapo: "Un service de renseignement informe ceux qui décident. La réforme de 2026 veut qu'il puisse agir lui-même. Le mot choisi, « entraver », est vague, et c'est là que se joue l'essentiel."
 voir:
   - ["La réforme de 2026", "/droit/reforme-2026/"]

@@ -1,6 +1,6 @@
 ---
 titre: "2027 : cinq scénarios et ce qu'il faut surveiller"
-ordre: 9
+ordre: 10
 chapo: "Un gouvernement démissionnaire, une réforme en suspens, un contrôleur dont les réserves vont fondre. Ce qui suit est une analyse, pas une prévision : à chaque scénario, l'indice qui permettra de le reconnaître."
 voir:
   - ["La réforme de 2026", "/droit/reforme-2026/"]

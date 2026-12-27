@@ -1,6 +1,6 @@
 ---
 titre: "Du renseignement à la preuve"
-ordre: 7
+ordre: 8
 chapo: "Un service vit de ses sources cachées, un procès de sources montrées. Le Qatargate a obligé la Belgique à regarder ce qui se passe quand l'un nourrit l'autre."
 voir:
   - ["Qatargate", "/affaires/qatargate/"]

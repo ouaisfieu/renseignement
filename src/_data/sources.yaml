@@ -66,6 +66,28 @@ ch-attentats:
   {titre: "Commission d'enquête sur les attentats du 22 mars 2016, rapport final (DOC 54 1752/010)", editeur: "Chambre des représentants", date: "23 octobre 2017", url: "https://www.lachambre.be/FLWB/pdf/54/1752/54K1752010.pdf", type: parlement, acces: lu}
 ch-budget-justice:
   {titre: "Justification du budget des dépenses 2026, SPF Justice (DOC 56 1281/005)", editeur: "Chambre des représentants", date: "28 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1281/56K1281005.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 59 à 63."}
+budget-vsse-2013:
+  {titre: "Justification du budget des dépenses 2015, SPF Justice (DOC 54 0497/007)", editeur: "Chambre des représentants", date: "13 novembre 2014", url: "https://www.lachambre.be/FLWB/PDF/54/0497/54K0497007.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 75 à 78. Utilisé pour les montants réalisés de 2013."}
+budget-vsse-2014:
+  {titre: "Justification du budget des dépenses 2016, SPF Justice (DOC 54 1353/007)", editeur: "Chambre des représentants", date: "13 novembre 2015", url: "https://www.lachambre.be/FLWB/PDF/54/1353/54K1353007.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 71 à 74. Utilisé pour les montants réalisés de 2014."}
+budget-vsse-2015:
+  {titre: "Justification du budget des dépenses 2017, SPF Justice (DOC 54 2110/007)", editeur: "Chambre des représentants", date: "23 novembre 2016", url: "https://www.lachambre.be/FLWB/PDF/54/2110/54K2110007.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 66 à 69. Utilisé pour les montants réalisés de 2015."}
+budget-vsse-2016:
+  {titre: "Justification du budget des dépenses 2018, SPF Justice (DOC 54 2691/006)", editeur: "Chambre des représentants", date: "24 octobre 2017", url: "https://www.lachambre.be/FLWB/PDF/54/2691/54K2691006.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 57 à 61. Utilisé pour les montants réalisés de 2016."}
+budget-vsse-2017:
+  {titre: "Justification du budget des dépenses 2019, SPF Justice (DOC 54 3295/006)", editeur: "Chambre des représentants", date: "15 octobre 2018", url: "https://www.lachambre.be/FLWB/PDF/54/3295/54K3295006.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 58 à 61. Utilisé pour les montants réalisés de 2017."}
+budget-vsse-2019:
+  {titre: "Justification du budget des dépenses 2021, SPF Justice (DOC 55 1579/006)", editeur: "Chambre des représentants", date: "13 novembre 2020", url: "https://www.lachambre.be/FLWB/PDF/55/1579/55K1579006.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 52 à 56. Utilisé pour les montants réalisés de 2019."}
+budget-vsse-2020:
+  {titre: "Justification du budget des dépenses 2022, SPF Justice (DOC 55 2293/006)", editeur: "Chambre des représentants", date: "16 novembre 2021", url: "https://www.lachambre.be/FLWB/PDF/55/2293/55K2293006.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 61 à 64. Utilisé pour les montants réalisés de 2020."}
+budget-vsse-2021:
+  {titre: "Justification du budget des dépenses 2023, SPF Justice (DOC 55 2933/006)", editeur: "Chambre des représentants", date: "14 novembre 2022", url: "https://www.lachambre.be/FLWB/PDF/55/2933/55K2933006.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 57 à 61. Utilisé pour les montants réalisés de 2021."}
+budget-vsse-2022:
+  {titre: "Justification du budget des dépenses 2024, SPF Justice (DOC 55 3648/005)", editeur: "Chambre des représentants", date: "10 novembre 2023", url: "https://www.lachambre.be/FLWB/PDF/55/3648/55K3648005.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 62 à 66. Utilisé pour les montants réalisés de 2022."}
+budget-vsse-2023:
+  {titre: "Justification du budget des dépenses 2025, SPF Justice (DOC 56 0855/005)", editeur: "Chambre des représentants", date: "11 avril 2025", url: "https://www.lachambre.be/FLWB/PDF/56/0855/56K0855005.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 57 à 60. Utilisé pour les montants réalisés de 2023."}
+bm-inflation:
+  {titre: "Inflation, prix à la consommation, Belgique (série FPCPITOTLZGBEL)", editeur: "Banque mondiale, via FRED", date: "consulté en décembre 2026", url: "https://fred.stlouisfed.org/data/FPCPITOTLZGBEL", type: reference, langue: en, acces: lu}
 ch-budget-interieur:
   {titre: "Justification du budget des dépenses 2026, SPF Intérieur (DOC 56 1281/006)", editeur: "Chambre des représentants", date: "28 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1281/56K1281006.pdf", type: parlement, acces: partiel, note: "Lu : la division 66, OCAM, pages 166 à 169."}
 ch-budget-defense:
@@ -80,6 +102,16 @@ cp-mapping:
   {titre: "Code pénal 2026, table de correspondance ancien/nouveau", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/mapping", type: reference, acces: lu, note: "Outil privé. Les correspondances y sont assorties d'un degré de confiance ; le texte officiel fait foi."}
 cp-niv3:
   {titre: "Code pénal 2026, infractions de niveau 3", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/niveau/3", type: reference, acces: lu}
+cp-586:
+  {titre: "Code pénal 2026, article 586 (réception non autorisée d'un secret d'État)", editeur: "hetstrafwetboek.be", date: "texte à jour au 2 avril 2026", url: "https://hetstrafwetboek.be/fr/artikel/boek2-art-586", type: reference, acces: lu, note: "Outil privé ; le Moniteur belge fait foi. Le texte est identique à celui voté par la Chambre."}
+ch-1160-amendement:
+  {titre: "Projet de loi modifiant le Code pénal, amendement n° 46 (DOC 56 1160/008)", editeur: "Chambre des représentants", date: "23 février 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160008.pdf", type: parlement, acces: partiel, note: "Lu : les amendements 45 à 48, pages 8 à 12."}
+ch-1160-rapport:
+  {titre: "Rapport de la deuxième lecture, projet modifiant le Code pénal (DOC 56 1160/009)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160009.pdf", type: parlement, acces: partiel, note: "Lu : les pages 8 et 9."}
+ch-1160-texte:
+  {titre: "Texte adopté en deuxième lecture, projet modifiant le Code pénal (DOC 56 1160/010)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160010.pdf", type: parlement, acces: partiel, note: "Lu : l'article 110, page 29."}
+ch-1160-pleniere:
+  {titre: "Texte adopté par la séance plénière, projet modifiant le Code pénal (DOC 56 1160/011)", editeur: "Chambre des représentants", date: "12 mars 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160011.pdf", type: parlement, acces: lu}
 cp-niv5:
   {titre: "Code pénal 2026, infractions de niveau 5", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/niveau/5", type: reference, acces: lu}
 cc-41-2019:

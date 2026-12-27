@@ -10,7 +10,7 @@ fiche:
   - ["Budget 2026", "110,3 millions d'euros, notre addition[@ch-budget-justice|p. 59-63]"]
 voir:
   - ["Compter la surveillance : 1 988 ou 2 386 ?", "/analyses/compter-la-surveillance/"]
-  - ["Opacité ou dispersion ?", "/analyses/opacite-ou-dispersion/"]
+  - ["L'argent est arrivé cinq ans après", "/analyses/argent-de-la-surete/"]
   - ["Le service militaire : le SGRS", "/institutions/sgrs/"]
 ---
 ## Ce que la loi lui demande
@@ -37,14 +37,14 @@ De 564 personnes en 2020 à 954 en 2024, la hausse est de 69 %. C'est considéra
 
 {% graphique "budget-vsse" %}
 
-Nous n'avons trouvé aucun budget dans les rapports du service après celui de 2020. Il se trouve pourtant dans les annexes du budget de l'État. Les crédits de la Sûreté atteignent 110,3 millions d'euros en 2026 : 82,1 millions pour le personnel, 12,9 millions pour l'informatique et 2,6 millions pour des mesures de protection dont le détail est confidentiel.[@ch-budget-justice|p. 59-63]
+Le service n'a plus publié son budget depuis 2020. Il se trouve pourtant dans les annexes du budget de l'État. Les crédits de la Sûreté atteignent 110,3 millions d'euros en 2026 : 82,1 millions pour le personnel, 12,9 millions pour l'informatique et 2,6 millions pour des mesures de protection dont le détail est confidentiel.[@ch-budget-justice|p. 59-63]
 
 ::: ecart « +10 % » ou +2,8 % ?
 La ministre avait annoncé une hausse de 10 %, sans préciser la base.[@verlinden-outil] Entre les crédits de 2025 et ceux de 2026, nous trouvons 2,8 %. L'explication la plus probable est une provision interdépartementale, répartie en cours d'année et invisible dans ce tableau.[@ir2025|p. 35] Nous n'avons pas pu le confirmer.
 :::
 
 ::: analyse Où va l'argent
-Depuis 2019, le budget a presque doublé, en partie grâce à l'arrivée de l'Autorité nationale de sécurité. Trois euros sur quatre paient des salaires. L'informatique en reçoit un sur huit, et moins qu'en 2024. Le virage technologique que décrit le service ne se lit donc pas encore dans ses crédits ordinaires.
+Depuis 2019, le budget a doublé, en petite partie à cause de l'arrivée de l'Autorité nationale de sécurité. Trois euros sur quatre paient des salaires. L'informatique en reçoit un sur huit, et moins qu'en 2024. Le virage technologique que décrit le service ne se lit donc pas encore dans ses crédits ordinaires. L'histoire complète est racontée dans [L'argent est arrivé cinq ans après](/analyses/argent-de-la-surete/).
 :::
 
 ## Que produit-elle ?
@@ -70,5 +70,5 @@ La législature précédente finançait des recrutements. L'actuelle finance des
 L'autre changement est doctrinal. Le rapport 2025 décrit une mission qui consiste à analyser les menaces mais aussi à les « entraver activement ».[@ir2025|p. 5 et 37] La loi ne le prévoit pas encore : c'est l'objet de la [réforme de 2026](/droit/reforme-2026/), en suspens depuis la chute du gouvernement.
 
 ::: ombre Ce que nous n'avons pas trouvé
-Le budget de 2020 à 2023, le coût de l'outil d'interception, l'effectif de fin 2025, la part des postes techniques et le montant reçu de la provision interdépartementale.
+Le budget réalisé en 2018, le coût de l'outil d'interception, l'effectif de fin 2025, la part des postes techniques et le montant reçu de la provision interdépartementale.
 :::

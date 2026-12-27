@@ -1,7 +1,7 @@
 ---
 titre: "Quand le droit arrive après"
-ordre: 6
-chapo: "Neuf mois pour rendre un pouvoir aux services. Sept ans, et toujours rien, pour rendre un droit aux citoyens. Ce que la vitesse des réparations dit des priorités."
+ordre: 7
+chapo: "Six semaines pour réparer une infraction, neuf mois pour rendre un pouvoir aux services. Sept ans, et toujours rien, pour rendre un droit aux citoyens. Ce que la vitesse des réparations dit des priorités."
 voir:
   - ["Savoir qu'on a été surveillé", "/droit/notification/"]
   - ["Secret d'État et presse", "/droit/secret-d-etat-et-presse/"]
@@ -16,11 +16,15 @@ Dans le domaine du renseignement, la même séquence revient : une loi est voté
 | Notification | Septembre 2011[@cc-145-2011] | Un droit des citoyens, mal conçu | Loi de 2017, annulée à son tour |
 | Notification, bis | Mars 2019[@cc-41-2019] | Le même droit, toujours mal conçu | **Aucune à ce jour** |
 | Données des passagers | Octobre 2023[@cr2023|p. 13] | Un pouvoir des services | En vigueur le 15 juillet 2024[@ch-cr2025|p. 7], **neuf mois** |
-| Réception d'un secret d'État | Janvier 2026[@ldh-14-2026] | Une infraction | Sans objet |
+| Réception d'un secret d'État | Janvier 2026[@ldh-14-2026] | Une infraction | Votée le 12 mars 2026[@ch-1160-pleniere], **six semaines** |
 | Banque de données T.E.R. | Mars 2026[@cc-30-2026] | Des garanties insuffisantes | Attendue |
 
 ::: analyse Une asymétrie nette
-Quand l'arrêt prive les services d'un outil, la réparation arrive avant l'été suivant. Quand il réclame une garantie pour les citoyens, il ne se passe rien. L'échantillon est petit : deux cas. Mais ce sont les deux seuls où la comparaison est possible, et l'écart est de un à dix. Il n'y a pas besoin d'y voir un complot. Un service privé d'un pouvoir écrit au ministre le lendemain. Un citoyen privé de recours ne le sait pas.
+Quand l'arrêt prive l'État d'un outil, pour surveiller ou pour punir, la réparation arrive en quelques semaines ou quelques mois. Quand il réclame une garantie pour les citoyens, il ne se passe rien pendant des années. L'échantillon est petit : trois réparations comparables. Mais elles vont toutes dans le même sens, et l'écart est considérable. Il n'y a pas besoin d'y voir un complot. Un service privé d'un pouvoir écrit au ministre le lendemain. Un citoyen privé de recours ne le sait pas.
+:::
+
+::: analyse Ce qui fait la vitesse
+Le cas du secret d'État montre que le délai n'est pas une affaire de complexité. L'amendement tient en une phrase, il a été déposé vingt-cinq jours après l'arrêt et voté à l'unanimité en commission.[@ch-1160-amendement|p. 9-10] [@ch-1160-rapport|p. 8-9] Deux conditions étaient réunies : un projet de loi en cours pouvait l'accueillir, et la majorité voulait la réparation. La notification active tient elle aussi en quelques phrases. Le projet de réforme de la loi de 1998 offrait le même véhicule.
 :::
 
 ## L'autre retard : punir
