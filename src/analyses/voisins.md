@@ -12,10 +12,10 @@ voir:
 |---|---|---|---|
 | Contrôle préalable | Commission BIM, 3 magistrats | TIB, décision contraignante | CNCTR, avis au Premier ministre |
 | Contrôle a posteriori | Comité R | CTIVD[@ctivd2025] | CNCTR |
-| Volume publié en 2025 | 3 135 méthodes[@ch-cr2025|p. 6] | 4 615 demandes[@tib2025] | Plus de 100 000 demandes[@cnctr2025] |
+| Volume publié en 2025 | 3 135 méthodes[@cri2025|p. 25] | 4 615 demandes[@tib2025] | Plus de 100 000 demandes[@cnctr2025] |
 | Nombre de personnes surveillées | Non | Non trouvé | 25 332[@cnctr2025] |
-| Part jugée non conforme | Non publiée comme telle | 1,3 % après correction[@tib2025] | Non vérifiée |
-| Détail par type de méthode | **Oui, par service et par article de loi**[@cr2024|p. 10-13] | Non trouvé | Non vérifié |
+| Part jugée non conforme | 0,38 % des méthodes déjà lancées[@cri2025|p. 25 et 39] | 1,3 % après correction[@tib2025] | Non vérifiée |
+| Détail par type de méthode | **Oui, par service et par article de loi**[@cri2025|p. 27-36] | Non trouvé | Non vérifié |
 
 ::: ecart Trois unités, encore
 Une méthode belge, une demande néerlandaise et une demande française ne désignent pas la même chose. Diviser ces nombres par la population donnerait un classement sans aucun sens. Nous ne le faisons pas.
@@ -24,7 +24,7 @@ Une méthode belge, une demande néerlandaise et une demande française ne dési
 ## Là où la Belgique est en avance
 
 ::: analyse Un contrôle ancien et bavard
-Le tableau par article de loi que publie le Comité R est d'une précision rare : on y lit que le SGRS a ouvert du courrier douze fois en 2024.[@cr2024|p. 11] Il peut ordonner la destruction de données. Il travaille pour le Parlement et non pour le gouvernement. Ses échanges avec les députés sont publiés. Les documents de départ, qui insistent sur le retard belge, passent à côté de cela.
+Le tableau par article de loi que publie le Comité R est d'une précision rare : on y lit que le SGRS a ouvert du courrier dix-huit fois en 2025.[@cri2025|p. 27-30] Il raconte aussi, une par une, les erreurs de l'année.[@cri2025|p. 39-41] Il peut ordonner la destruction de données. Il travaille pour le Parlement et non pour le gouvernement. Ses échanges avec les députés sont publiés. Les documents de départ, qui insistent sur le retard belge, passent à côté de cela.
 :::
 
 ## Là où elle est en retard

@@ -25,7 +25,7 @@ Le texte complet de l'arrêt dépasse la partie que nous avons pu consulter. Le 
 ## Pourquoi cela compte pour ce sujet
 
 ::: analyse Le contrôle par la presse, reconnu en creux
-Beaucoup de ce que le public sait des services belges vient de documents que personne n'était autorisé à publier. L'arrêt ne crée pas un droit de fuite : celui qui trahit reste punissable. Il dit seulement que recevoir n'est pas trahir. La même question revient avec la réforme de 2026, qui affaiblirait certaines protections des avocats, des médecins et des journalistes lors de la collecte de données. Le Comité R a exprimé de très sérieuses réserves sur ce point.[@avis2026-page]
+Beaucoup de ce que le public sait des services belges vient de documents que personne n'était autorisé à publier. L'arrêt ne crée pas un droit de fuite : celui qui trahit reste punissable. Il dit seulement que recevoir n'est pas trahir. La même question revient avec la réforme de 2026, qui affaiblirait certaines protections des avocats, des médecins et des journalistes lors de la collecte de données. Le texte supprimerait l'avertissement donné à leur ordre ou à leur association, ce que le Comité R demande de maintenir.[@avis2026|p. 41]
 :::
 
 La liberté d'informer a été attaquée deux fois en deux ans, par deux textes différents, sans intention affichée de viser la presse. C'est le propre des lois de sécurité : leurs effets les plus gênants se trouvent rarement dans leur exposé des motifs.

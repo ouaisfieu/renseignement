@@ -21,6 +21,8 @@ Les services échangent à une condition : ne pas transmettre plus loin sans l'a
 Les deux tiers des notes sortantes de la Sûreté partent à l'étranger.[@ir2025|p. 42] On peut supposer que le flux inverse est comparable. Une part importante de l'activité échappe donc à la chaîne de contrôle décrite dans ce site : pas de Commission BIM pour une écoute faite par un partenaire, pas de destruction ordonnée par le Comité R chez lui. Un service national strictement contrôlé peut ainsi utiliser des données obtenues sans contrôle comparable. Ce n'est pas une accusation. C'est une question qu'aucun document consulté ne traite.
 :::
 
+Dans l'autre sens, le problème est documenté. Des personnes autrefois connues pour terrorisme ou extrémisme, et que plus personne ne suit en Belgique, restent bloquées à des frontières parce que leur nom circule toujours sur des listes étrangères. Le Comité R peut seulement demander aux services belges d'en avertir leurs partenaires. Il écrit dépendre de la « bienveillance » de ceux-ci.[@cri2025|p. 51]
+
 ## Le ton change, un peu
 
 La Stratégie nationale de sécurité de 2026 parle de relations transatlantiques « mises à rude épreuve ».[@sns2026|p. 14] C'est nouveau dans un texte officiel belge. Le rapport de la Sûreté reste plus discret.

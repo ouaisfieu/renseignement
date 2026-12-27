@@ -27,7 +27,7 @@ Les États-Unis et le Royaume-Uni représentent à eux seuls plus de 60 % des no
 :::
 
 ::: ecart « +30 % » ou « +51 % » ?
-La VSSE écrit avoir rendu plus de 130 avis en 2025, soit près de 30 % de plus.[@ir2025|p. 18] Son rapport précédent en comptait 86 pour 2024[@ir2024|p. 35] : la hausse serait alors de 51 %. Une base proche de 100, qui donnerait bien 30 %, circule dans l'un des documents de départ, mais elle a été déduite du pourcentage et n'est pas une donnée.
+La VSSE écrit avoir rendu plus de 130 avis en 2025, soit près de 30 % de plus.[@ir2025|p. 18] Son rapport précédent en comptait 86 pour 2024[@ir2024|p. 36] : la hausse serait alors de 51 %. Une base proche de 100, qui donnerait bien 30 %, circule dans l'un des documents de départ, mais elle a été déduite du pourcentage et n'est pas une donnée.
 :::
 
 ## Ce qui passe à côté

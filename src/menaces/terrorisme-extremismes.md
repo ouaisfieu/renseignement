@@ -19,7 +19,11 @@ La Sûreté compte 6 % de dossiers d'extrême droite[@ir2025|p. 28], l'OCAM 13 %
 
 ## Les Frères musulmans, une évaluation mesurée
 
-La Sûreté y voit un risque d'ingérence et de polarisation, pas de violence. Elle compte moins de dix organisations liées structurellement et une centaine de personnes activement engagées.[@ir2025|p. 23-24] Sa directrice a ajouté que la Belgique n'est « pas le carrefour de l'Europe pour les Frères musulmans ».[@rtbf-bostyn]
+La Sûreté y voit un risque d'ingérence et de polarisation, pas de violence. Elle compte moins de dix organisations liées structurellement et une centaine de personnes activement engagées.[@ir2025|p. 23-24] Sa directrice a ajouté que la Belgique n'est « pas le carrefour de l'Europe pour les Frères musulmans ».[@rtbf-bostyn] Le Comité R rapporte que la plateforme commune des deux services juge leur influence plus limitée que ne l'écrit le rapport français de 2025, et que l'OCAM n'y voit pas de menace directe.[@cri2025|p. 17-18]
+
+::: ecart « Moins de dix » ou « quelques dizaines » ?
+La Sûreté compte moins de dix organisations liées structurellement.[@ir2025|p. 24] La plateforme qu'elle partage avec le SGRS en identifie quelques dizaines « étroitement proches ».[@cri2025|p. 17] Les deux peuvent être vrais, puisque le critère diffère. Mais une association classée « proche » n'a aucun moyen de savoir où passe la limite entre les deux listes, ni si elle y figure.
+:::
 
 ::: analyse Un chiffre contre un climat
 Le sujet revient régulièrement à la Chambre, souvent à partir de rapports étrangers. Une centaine de personnes n'est pas rien. Ce n'est pas non plus une prise de contrôle. C'est l'un des cas où la publication d'un ordre de grandeur par un service calme un débat plutôt qu'elle ne l'alimente.

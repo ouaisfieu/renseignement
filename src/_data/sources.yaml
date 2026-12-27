@@ -25,7 +25,7 @@ sgrs-shape:
 
 # --- Contrôle
 cri2025:
-  {titre: "Activiteitenverslag 2025", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/Comite-RI-Activiteitenverslag-2025_NL.pdf", type: controle, langue: nl, acces: reprise}
+  {titre: "Activiteitenverslag 2025", editeur: "Comité permanent R/I", date: "7 avril 2026, publié en juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/Comite-RI-Activiteitenverslag-2025_NL.pdf", type: controle, langue: nl, acces: lu}
 cr2024:
   {titre: "Rapport d'activités 2024", editeur: "Comité permanent R", date: "2025", url: "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf", type: controle, acces: lu}
 cr2023:
@@ -33,9 +33,11 @@ cr2023:
 cr-retro2025:
   {titre: "Rétrospective 2025", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/RI-Retrospective-2025_FR.def_.pdf", type: controle, acces: lu}
 avis2026:
-  {titre: "Avis 2026/007 sur l'avant-projet modifiant la loi organique des services de renseignement", editeur: "Comité permanent R/I", date: "3 juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/FINAL_SIGNED_Avis-2026-007-FR.pdf", type: controle, acces: partiel, note: "Pages 1 à 30 consultées sur 45. La suite est citée d'après la RTBF et le résumé du Comité."}
-avis2026-page:
-  {titre: "Avis juridique (résumé de l'avis du 3 juin 2026)", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/avis-juridique-7/", type: controle, acces: reprise}
+  {titre: "Avis 2026/007 sur l'avant-projet modifiant la loi organique des services de renseignement", editeur: "Comité permanent R/I", date: "3 juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/FINAL_SIGNED_Avis-2026-007-FR.pdf", type: controle, acces: lu}
+cr2022:
+  {titre: "Rapport d'activités 2022", editeur: "Comité permanent R", date: "2023", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2022.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2021:
+  {titre: "Rapport d'activités 2021", editeur: "Comité permanent R", date: "2022", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2021_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
 tib2025:
   {titre: "AIVD en MIVD gaan te ver (rapport annuel 2025 de la TIB)", editeur: "Security.NL", date: "14 avril 2026", url: "https://www.security.nl/posting/932617/Toetsingscommissie+Inzet+Bevoegdheden%3A+AIVD+en+MIVD+gaan+te+ver", type: presse, langue: nl, acces: lu}
 ctivd2025:
@@ -56,8 +58,6 @@ ch-cr2019:
   {titre: "Rapport d'activités 2019 du Comité R, rapport de la commission de suivi (DOC 55 1689/001)", editeur: "Chambre des représentants", date: "décembre 2020", url: "https://www.dekamer.be/FLWB/Pdf/55/1689/55K1689001.pdf", type: parlement, acces: lu}
 ch-cr2022:
   {titre: "Rapport d'activités 2022 du Comité R, rapport de la commission de suivi (DOC 55 3542/001)", editeur: "Chambre des représentants", date: "2023", url: "https://www.lachambre.be/FLWB/PDF/55/3542/55K3542001.pdf", type: parlement, acces: lu}
-ch-cr2021:
-  {titre: "Rapport d'activités 2021 du Comité R, rapport de la commission de suivi (DOC 55 2745/001)", editeur: "Chambre des représentants", date: "2022", url: "https://www.lachambre.be/FLWB/PDF/55/2745/55K2745001.pdf", type: parlement, acces: lu}
 ch-compta2026:
   {titre: "Comptes 2024 et budgets 2026 des institutions à dotation (DOC 56 0983/002)", editeur: "Chambre des représentants, commission de la Comptabilité", date: "5 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/0983/56K0983002.pdf", type: parlement, acces: lu}
 ch-compta2025:
@@ -65,7 +65,11 @@ ch-compta2025:
 ch-attentats:
   {titre: "Commission d'enquête sur les attentats du 22 mars 2016, rapport final (DOC 54 1752/010)", editeur: "Chambre des représentants", date: "23 octobre 2017", url: "https://www.lachambre.be/FLWB/pdf/54/1752/54K1752010.pdf", type: parlement, acces: lu}
 ch-budget-justice:
-  {titre: "Justification du budget général des dépenses 2026 (DOC 56 1281/005)", editeur: "Chambre des représentants", date: "2026", url: "https://www.dekamer.be/FLWB/PDF/56/1281/56K1281005.pdf", type: parlement, acces: partiel}
+  {titre: "Justification du budget des dépenses 2026, SPF Justice (DOC 56 1281/005)", editeur: "Chambre des représentants", date: "28 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1281/56K1281005.pdf", type: parlement, acces: partiel, note: "Lu : la division 55, Sûreté de l'État, pages 59 à 63."}
+ch-budget-interieur:
+  {titre: "Justification du budget des dépenses 2026, SPF Intérieur (DOC 56 1281/006)", editeur: "Chambre des représentants", date: "28 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1281/56K1281006.pdf", type: parlement, acces: partiel, note: "Lu : la division 66, OCAM, pages 166 à 169."}
+ch-budget-defense:
+  {titre: "Justification du budget des dépenses 2026, Défense (DOC 56 1281/008)", editeur: "Chambre des représentants", date: "28 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1281/56K1281008.pdf", type: parlement, acces: partiel, note: "Recherche par mots dans les 82 pages : « SGRS », « ADIV », « renseignement » et « inlichting » n'y figurent pas."}
 
 # --- Droit
 loi1998:

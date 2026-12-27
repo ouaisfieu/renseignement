@@ -25,17 +25,29 @@ Ces méthodes doivent être nécessaires et proportionnées, et un moyen moins i
 
 {% graphique "types-methodes" %}
 
-La surveillance belge est d'abord une affaire de métadonnées : qui a appelé qui, quand et où. En 2024, les données d'appel et de localisation représentent 1 526 des 2 937 méthodes, soit 52 %.[@cr2024|p. 10-13] L'écoute est la première des méthodes exceptionnelles, avec 557 cas, suivie de l'intrusion informatique, avec 185.[@cr2024|p. 11-13] [@rtbf-bim2024]
+La surveillance belge est d'abord une affaire de métadonnées : qui a appelé qui, quand et où. En 2025, les données d'appel et de localisation représentent 1 536 des 3 135 méthodes, soit 49 %. L'écoute est la première des méthodes exceptionnelles, avec 648 cas, suivie de l'intrusion informatique, avec 185.[@cri2025|p. 27-34]
 
-Un tiers des méthodes de 2025 étaient exceptionnelles : 1 068 sur 3 135.[@cr-retro2025]
+Ce qui bouge en un an n'est pas le total mais sa composition. À la Sûreté, les appels et la localisation reculent légèrement, tandis que les écoutes passent de 380 à 473, les relevés bancaires de 59 à 82 et les observations de 245 à 328.[@cri2025|p. 32-36] [@rtbf-bim2024]
+
+Un tiers des méthodes de 2025 étaient exceptionnelles : 1 068 sur 3 135.[@cri2025|p. 27 et 31]
 
 ::: analyse Appels et localisation vont par paires
-En 2023, la Sûreté a demandé 577 fois des données d'appel et 577 fois des données de localisation.[@cr2023|p. 13-14] En 2024, 634 et 623 fois.[@cr2024|p. 12] Les deux demandes visent donc presque toujours la même cible au même moment. Le nombre de méthodes gonfle le nombre de décisions, et plus encore le nombre de personnes. Quand un titre annonce « 3 135 méthodes », il faut entendre : nettement moins de 3 135 personnes, sans qu'on sache combien.
+En 2023, la Sûreté a demandé 577 fois des données d'appel et 577 fois des données de localisation.[@cr2023|p. 13-14] En 2024, 634 et 623 fois.[@cr2024|p. 12] En 2025, 617 et 617.[@cri2025|p. 32] Les deux demandes visent donc presque toujours la même cible au même moment. Le nombre de méthodes gonfle le nombre de décisions, et plus encore le nombre de personnes. Quand un titre annonce « 3 135 méthodes », il faut entendre : nettement moins de 3 135 personnes, sans qu'on sache combien.
+:::
+
+## Ce que l'on ne compte pas
+
+{% graphique "identifications" %}
+
+Demander à un opérateur à qui appartient un numéro ou une adresse IP est une méthode « ordinaire ». Elle ne passe pas devant la Commission BIM. En 2025, les deux services l'ont fait 7 010 fois, plus du double de toutes les méthodes particulières réunies.[@cri2025|p. 31 et 37] La loi n'a pas prévu de contrôle propre : le Comité R reçoit le nombre de demandes et en vérifie un échantillon.[@cr2022|p. 82]
+
+::: analyse Un vase communicant, selon le service lui-même
+Pour expliquer la chute de ses méthodes particulières en 2021, la Sûreté a notamment invoqué la hausse des méthodes ordinaires, « principe des vases communicants ».[@cr2021|p. 87] Une baisse du chiffre officiel de la surveillance peut donc cacher un déplacement vers des moyens moins contrôlés. Identifier un abonné est moins intrusif que l'écouter. Mais un indicateur qui ignore 7 000 actes par an ne mesure pas l'activité, il mesure sa partie la plus encadrée.
 :::
 
 ## Des pouvoirs votés, jamais employés
 
-L'infiltration sous une fausse identité n'a été utilisée par aucun des deux services depuis trois ans.[@ch-cr2025|p. 7] La réforme de 2026 demande pourtant de nouveaux pouvoirs. Un député l'a relevé en commission : autoriser sans cesse de nouvelles méthodes n'est pas toujours utile si elles ne servent pas ensuite.[@ch-cr2025|p. 16]
+L'infiltration sous une fausse identité n'a été utilisée par aucun des deux services depuis au moins trois ans.[@cri2025|p. 33 et 35] La réforme de 2026 demande pourtant de nouveaux pouvoirs. Un député l'a relevé en commission : autoriser sans cesse de nouvelles méthodes n'est pas toujours utile si elles ne servent pas ensuite.[@ch-cr2025|p. 16]
 
 ::: analyse Un pouvoir non utilisé dit quelque chose
 Deux lectures sont possibles. Ou bien la procédure est trop lourde, et la loi doit être adaptée. Ou bien le besoin était surestimé, et la prochaine demande mérite plus de scepticisme. La question à poser au gouvernement est simple : quels dossiers ont échoué, ces trois dernières années, parce que la loi manquait ?
@@ -43,12 +55,16 @@ Deux lectures sont possibles. Ou bien la procédure est trop lourde, et la loi d
 
 ## Les voyageurs aériens
 
-Les services consultent aussi les données des passagers. Le régime a été annulé par la Cour constitutionnelle en octobre 2023[@cr2023|p. 13], puis rétabli par une loi en vigueur depuis le 15 juillet 2024. En 2025, les recherches ciblées ont augmenté de 300 % au SGRS et de 250 % à la Sûreté.[@ch-cr2025|p. 7]
+Les services consultent aussi les données des passagers. Le régime a été annulé par la Cour constitutionnelle en octobre 2023[@cr2023|p. 13], puis rétabli par une loi en vigueur depuis le 15 juillet 2024. Devant la Chambre, le Comité R a parlé d'une hausse de 300 % au SGRS et d'environ 250 % à la Sûreté en 2025.[@ch-cr2025|p. 7-8]
 
-::: ecart Une hausse en trompe-l'œil
-2024 n'a compté qu'une demi-année d'utilisation. Une partie de ces pourcentages mesure donc le retour du droit de consulter, pas un changement de comportement.
+::: ecart Une hausse mal calculée, qui est en réalité une baisse
+Le rapport du Comité donne les nombres : de 7 à 21 recherches au SGRS, de 74 à 207 à la Sûreté.[@cri2025|p. 31 et 37] Tripler, c'est augmenter de 200 % et non de 300 %. Pour la Sûreté, la hausse est de 180 %. Et 2024 ne comptait qu'une demi-année d'utilisation. Avant l'annulation, en 2023, les services avaient fait 369 recherches.[@cr2023|p. 12 et 15] Ils en ont fait 228 en 2025, soit 38 % de moins. La « hausse spectaculaire » n'a pas encore ramené l'usage à son niveau antérieur.
 :::
 
 ## Ce qui arrête une méthode
 
-La Commission BIM peut suspendre une méthode et interdire d'exploiter les données. Le Comité R peut ordonner l'arrêt et la destruction. En 2025, 12 saisines ont eu lieu, 8 pour la VSSE et 4 pour le SGRS.[@ch-cr2025|p. 8] Dans un cas, un service avait demandé les données d'une connexion et a reçu des enregistrements vocaux complets. C'est le chef du service qui a signalé l'erreur.[@cri2025]
+La Commission BIM peut suspendre une méthode et interdire d'exploiter les données. Le Comité R peut ordonner l'arrêt et la destruction. En 2025, 12 saisines ont eu lieu, 8 pour la VSSE et 4 pour le SGRS.[@cri2025|p. 39] Le rapport 2025 raconte ces erreurs une par une, et la page [Un contrôle devenu réactif ?](/analyses/controle-reactif/) en tire les leçons.
+
+## Commettre une infraction, sur autorisation
+
+Depuis 2022, un agent ou un informateur peut être autorisé à commettre une infraction pour protéger sa position, par exemple tenir en ligne des propos punissables pour rester crédible dans un groupe extrémiste. La Commission BIM l'a accepté 17 fois en 2025, toujours pour la Sûreté.[@cri2025|p. 45]

@@ -15,6 +15,7 @@
 - {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification.[@cc-41-2019]", theme: droit}
 - {date: "février 2021", titre: "Condamnation d'Assadollah Assadi", texte: "Vingt ans de prison à Anvers pour tentative d'attentat terroriste.[@cc-36-2023]", theme: affaires}
 - {date: "mai 2021", titre: "Disparition de Jürgen Conings", texte: "Le Comité R relève ensuite des erreurs « à tous les niveaux du SGRS ».[@rtbf-conings]", theme: affaires}
+- {date: "mars 2022", titre: "L'OCAM reçoit un mandat sur la Russie", texte: "Le Conseil national de sécurité lui demande d'évaluer toutes les menaces russes.[@cri2025|p. 13]", theme: menaces}
 - {date: "29 mars 2022", titre: "Expulsion de 21 diplomates russes", texte: "Ils sont soupçonnés d'espionnage et d'opérations d'influence.[@bx1-expulsions]", theme: menaces}
 - {date: "3 mars 2023", titre: "Arrêt 36/2023 sur le traité avec l'Iran", texte: "Le traité est validé, à condition d'informer les victimes.[@cc-36-2023]", theme: droit}
 - {date: "26 mai 2023", titre: "Assadi rendu à l'Iran", texte: "Un humanitaire belge est libéré le même jour, à Oman.[@lalibre-echange]", theme: affaires}
@@ -22,7 +23,7 @@
 - {date: "8 avril 2024", titre: "L'ingérence devient une infraction", texte: "Entrée en vigueur des dispositions sur le secret d'État et l'ingérence.[@loi-ibis]", theme: droit}
 - {date: "29 mai 2024", titre: "Voice of Europe : perquisitions", texte: "Elles visent un collaborateur du Parlement européen.[@presse-voe]", theme: affaires}
 - {date: "septembre 2024", titre: "Première demande d'avis préjudiciel", texte: "Elle vient de la chambre des mises en accusation, dans le Qatargate.[@ch-cr2024|p. 5]", theme: controle}
-- {date: "janvier 2025", titre: "Avis préjudiciel rendu", texte: "Le Comité R juge les méthodes légales.[@ch-cr2025|p. 9]", theme: controle}
+- {date: "janvier 2025", titre: "Avis préjudiciel rendu", texte: "Le Comité R juge les méthodes légales.[@cri2025|p. 42-43]", theme: controle}
 - {date: "1er février 2025", titre: "Nouvelles règles sur les avis de sécurité", texte: "Entrée en vigueur de la loi du 2 juin 2024.[@ch-cr2025|p. 10]", theme: droit}
 - {date: "27 août 2025", titre: "Agression d'un opposant congolais à Tirlemont", texte: "[@rtbf-luwara]", theme: affaires}
 - {date: "octobre 2025", titre: "Un policier bruxellois inculpé", texte: "Il est soupçonné d'espionnage pour la Chine et la Russie, puis libéré sous conditions.[@rtbf-policier]", theme: affaires}
@@ -36,7 +37,7 @@
 - {date: "avril 2026", titre: "Nouvelle Stratégie nationale de sécurité", texte: "Cinq intérêts vitaux.[@sns2026|p. 10-11]", theme: institutions}
 - {date: "24 avril 2026", titre: "Avant-projet de réforme de la loi de 1998", texte: "Approuvé par le Conseil des ministres et transmis au Conseil d'État.[@cm-avril2026]", theme: droit}
 - {date: "11 mai 2026", titre: "BelGaN : mandat d'arrêt", texte: "Un ancien cadre est soupçonné d'espionnage. L'affaire est révélée en septembre.[@dh-belgan]", theme: affaires}
-- {date: "3 juin 2026", titre: "Avis critique du Comité R sur la réforme", texte: "[@rtbf-reserves] [@avis2026]", theme: controle}
+- {date: "3 juin 2026", titre: "Avis critique du Comité R sur la réforme", texte: "78 recommandations, et un avis défavorable sur toute la procédure d'entrave.[@avis2026|p. 31 et 44] [@rtbf-reserves]", theme: controle}
 - {date: "16 juin 2026", titre: "Huawei : une immunité levée, trois maintenues", texte: "Vote du Parlement européen.[@euronews-huawei]", theme: affaires}
 - {date: "24 juillet 2026", titre: "SHAPE : une stagiaire sous mandat d'arrêt", texte: "[@sgrs-shape]", theme: affaires}
 - {date: "7 août 2026", titre: "Premier refus d'un investissement étranger", texte: "Dossier NHV, à Ostende.[@ey-ide]", theme: affaires}
