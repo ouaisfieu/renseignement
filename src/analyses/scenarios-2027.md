@@ -1,7 +1,7 @@
 ---
 titre: "2027 : cinq scénarios et ce qu'il faut surveiller"
 ordre: 13
-chapo: "Un gouvernement démissionnaire, une réforme en suspens, un contrôleur dont les réserves vont fondre. Ce qui suit est une analyse, pas une prévision : à chaque scénario, l'indice qui permettra de le reconnaître."
+chapo: "Un gouvernement démissionnaire, une réforme approuvée par lui mais pas votée, un contrôleur dont les réserves vont fondre. Ce qui suit est une analyse, pas une prévision : à chaque scénario, l'indice qui permettra de le reconnaître."
 voir:
   - ["La réforme de 2026", "/droit/reforme-2026/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
@@ -9,14 +9,14 @@ voir:
 ---
 ## Où en est-on fin décembre 2026 ?
 
-Le gouvernement De Wever a démissionné le 12 décembre, faute d'accord budgétaire.[@avenir-demission] Des élections anticipées sont possibles dès la mi-mars 2027, mais rien n'est décidé.[@rtbf-elections] L'avant-projet sur le renseignement n'a pas été déposé à la Chambre, d'après les sources consultées.
+Le gouvernement De Wever a démissionné le 12 décembre, faute d'accord budgétaire.[@avenir-demission] Des élections anticipées sont possibles dès la mi-mars 2027, mais rien n'est décidé.[@rtbf-elections] Dix jours plus tard, ce même gouvernement approuve l'avant-projet sur le renseignement en deuxième lecture.[@lalibre-lecture2] D'après les sources consultées, le texte n'a pas encore été déposé à la Chambre.
 
 ::: analyse Scénario 1. La réforme attend
-Des élections ont lieu, un gouvernement se forme lentement, le texte repart de zéro ou presque. C'est l'issue la plus ordinaire pour un avant-projet en affaires courantes. **À surveiller :** l'absence de dépôt à la Chambre avant la dissolution.
+Des élections ont lieu, un gouvernement se forme lentement, le texte repart de zéro ou presque. C'est l'issue la plus ordinaire pour un avant-projet en affaires courantes. La deuxième lecture du 22 décembre la rend un peu moins probable, sans l'écarter. **À surveiller :** l'absence de dépôt à la Chambre avant la dissolution.
 :::
 
 ::: analyse Scénario 2. La réforme est scindée
-Une majorité de circonstance vote la partie technique et le cadre de l'intelligence artificielle, et renvoie l'entrave à plus tard. Ce serait la version la plus proche de l'avis du Comité R. **À surveiller :** une proposition de loi déposée par des députés plutôt qu'un projet du gouvernement.
+La Chambre s'empare du texte approuvé en décembre. Une majorité de circonstance vote la partie technique et le cadre de l'intelligence artificielle, et renvoie l'entrave à plus tard. Ce serait la version la plus proche de l'avis du Comité R. **À surveiller :** une proposition de loi déposée par des députés plutôt qu'un projet du gouvernement.
 :::
 
 ::: analyse Scénario 3. Un événement précipite le vote

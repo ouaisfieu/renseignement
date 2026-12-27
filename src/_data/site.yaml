@@ -9,7 +9,8 @@ nav:
   - {titre: "Droit", url: "/droit/"}
   - {titre: "Menaces", url: "/menaces/"}
   - {titre: "Affaires", url: "/affaires/"}
+  - {titre: "Histoire", url: "/histoire/"}
   - {titre: "Analyses", url: "/analyses/"}
   - {titre: "Données", url: "/donnees/"}
-  - {titre: "Chronologie", url: "/chronologie/"}
+  - {titre: "Guides", url: "/guides/"}
   - {titre: "Sources", url: "/sources/"}

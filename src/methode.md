@@ -45,6 +45,7 @@ Après la mise en ligne, d'autres erreurs ont été trouvées et corrigées.
 
 - Nous écrivions que recevoir un secret d'État n'était plus puni du tout. L'infraction a bien été annulée en janvier 2026, mais la Chambre l'a réécrite en mars, avec une condition d'intention.[@ch-1160-pleniere] Le site est resté faux sur ce point du 27 décembre 2026 jusqu'à cette correction.
 - Nous présentions l'entrave comme un pouvoir que la réforme de 2026 créerait. Un rapport du Comité R montre que la Sûreté l'organise depuis 2018 par des notes internes.[@enq-entrave|p. 4] La page [Savoir ou agir ?](/analyses/savoir-ou-agir/) a été réécrite.
+- Nous écrivions que la réforme de la loi de 1998 était suspendue par la démission du gouvernement. Il l'a au contraire approuvée en deuxième lecture le 22 décembre 2026.[@lalibre-lecture2]
 - Nous citions un « Annual Report 2020 » de la Sûreté. C'était le résumé anglais de son rapport 2019. Les renvois mènent maintenant à l'édition française complète.
 - La page sur [Tirlemont](/affaires/tirlemont/) s'appuyait sur un seul article de presse. Elle s'appuie désormais sur le rapport d'enquête lui-même.
 

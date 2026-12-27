@@ -11,6 +11,7 @@ fiche:
 voir:
   - ["Se plaindre d'un service, pas à pas", "/guides/porter-plainte/"]
   - ["Ce que sont devenues ses recommandations", "/recommandations/"]
+  - ["Pourquoi il a fallu trois commissions pour le créer", "/histoire/naissance-du-controle/"]
   - ["Un contrôle devenu réactif ?", "/analyses/controle-reactif/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
   - ["La Commission BIM", "/institutions/commission-bim/"]

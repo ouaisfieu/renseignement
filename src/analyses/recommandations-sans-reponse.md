@@ -3,6 +3,7 @@ titre: "Quatre-vingt-dix-neuf demandes en suspens"
 ordre: 6
 chapo: "En 2017, le contrôleur des services secrets a remis au Parlement la liste de ce qu'il avait demandé sans l'obtenir. Une mise à jour existe, mais nous ne l'avons trouvée nulle part. Nous avons donc repris le fil."
 voir:
+  - ["Les mêmes constats depuis quarante ans", "/analyses/memes-constats/"]
   - ["Le suivi des recommandations, une par une", "/recommandations/"]
   - ["Quand le droit arrive après", "/analyses/le-droit-arrive-apres/"]
   - ["Le Comité R", "/institutions/comite-r/"]

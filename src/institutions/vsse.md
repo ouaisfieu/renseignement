@@ -9,6 +9,7 @@ fiche:
   - ["Effectif", "908 personnes fin 2023[@ir2023|p. 5] ; « plus de 900 » selon son site[@vsse-orga]"]
   - ["Budget 2026", "110,3 millions d'euros, notre addition[@ch-budget-justice|p. 59-63]"]
 voir:
+  - ["Son histoire, de 1830 à aujourd'hui", "/histoire/"]
   - ["Compter la surveillance : 1 988 ou 2 386 ?", "/analyses/compter-la-surveillance/"]
   - ["L'argent est arrivé cinq ans après", "/analyses/argent-de-la-surete/"]
   - ["Le service militaire : le SGRS", "/institutions/sgrs/"]
@@ -21,7 +22,7 @@ Le service n'arrête personne et n'interroge personne sous contrainte. Il inform
 
 ## Presque deux siècles d'histoire
 
-La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une direction « Sûreté de l'État » en 1929, est dissoute par l'occupant en 1940 et reconstituée à Londres.[@vsse-histoire] Elle travaille pourtant sans loi organique jusqu'en 1998. Trois transferts ont ensuite redessiné son périmètre : les tâches liées aux étrangers en 1993, la protection rapprochée confiée à la Police fédérale en 2016[@vsse-histoire], puis l'arrivée de l'Autorité nationale de sécurité le 1er janvier 2024.[@ir2025|p. 39]
+La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une direction « Sûreté de l'État » en 1929, est dissoute par l'occupant en 1940 et reconstituée à Londres.[@vsse-histoire] Elle travaille pourtant [sans loi organique jusqu'en 1998](/histoire/naissance-du-controle/), et ses [dirigeants](/histoire/dirigeants/) restent parfois vingt ans. Trois transferts ont ensuite redessiné son périmètre : les tâches liées aux étrangers en 1993, la protection rapprochée confiée à la Police fédérale en 2016[@vsse-histoire], puis l'arrivée de l'Autorité nationale de sécurité le 1er janvier 2024.[@ir2025|p. 39]
 
 ## Combien sont-ils ?
 

@@ -105,6 +105,7 @@ liste:
     fin: 2011
     demande: "Dans l'enquête sur le dossier de Bonvoisin, le Comité ne peut contraindre que les agents en fonction.[@cr2009|p. 88]"
     suite: "Loi du 9 février 2011.[@cr2010|p. 2-3]"
+    lien: /histoire/juste-lipse/
   - id: destruction-dossiers
     groupe: personnes
     acteur: gouvernement
@@ -125,7 +126,7 @@ liste:
     fin: 2022
     demande: "Quand un service peut-il collecter des données sur un élu, et qui doit le savoir ? Le Comité demande des directives écrites aux deux services.[@cr2008|p. 106-107] [@cr2013|p. 112] En 2021, il « réitère avec insistance » sa demande au SGRS.[@cr2021|p. 194]"
     suite: "La Sûreté applique une instruction depuis le 1er janvier 2018,[@cr2018|p. 70-71] le SGRS depuis le 1er janvier 2022. Leurs règles sont alignées depuis janvier 2024.[@enq-mandataires|p. 6-8] Il reste deux trous. Le SGRS n'envoie pas au Comité l'aperçu trimestriel promis,[@enq-mandataires|p. 9] et la loi elle-même ne prévoit aucune protection propre aux élus.[@cri2025|p. 42]"
-    lien: /institutions/comite-r/
+    lien: /histoire/dossiers-reserves/
   - id: avertir
     groupe: personnes
     acteur: gouvernement

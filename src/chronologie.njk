@@ -2,7 +2,7 @@
 layout: large.njk
 permalink: /chronologie/
 titre: "Chronologie"
-chapo: "De 1830 à décembre 2026, avec une densité qui dit quelque chose : plus de la moitié des dates retenues sont postérieures à 2023."
+chapo: "De 1830 à décembre 2026. Quatre dates sur dix sont postérieures à 2023 : c'est un effet de nos sources, pas le signe que le passé était plus calme."
 ---
 <fieldset class="filtres" data-filtre=".frise li">
   <legend>Thème</legend>
@@ -10,6 +10,6 @@ chapo: "De 1830 à décembre 2026, avec une densité qui dit quelque chose : plu
   {% for t, nom in themes %}<button type="button" value="{{ t }}" aria-pressed="false">{{ nom }}</button>{% endfor %}
 </fieldset>
 <ol class="frise">
-{% for e in chronologie %}<li data-groupe="{{ e.theme }}"><p class="quand">{{ e.date }}</p><div><h2>{{ e.titre }}</h2><p>{{ e.texte | md | safe }}</p></div></li>
+{% for e in chronologie %}<li data-groupe="{{ e.theme }}"><p class="quand">{{ e.date }}</p><div><h2>{% if e.lien %}<a href="{{ e.lien }}">{{ e.titre }}</a>{% else %}{{ e.titre }}{% endif %}</h2><p>{{ e.texte | md | safe }}</p></div></li>
 {% endfor %}
 </ol>

@@ -12,6 +12,7 @@ fiche:
 voir:
   - ["Jürgen Conings, l'échec interne", "/affaires/conings/"]
   - ["L'arrestation au SHAPE", "/affaires/shape/"]
+  - ["1994 : le Rwanda", "/histoire/rwanda-1994/"]
   - ["Compter la surveillance", "/analyses/compter-la-surveillance/"]
 ---
 ## Un mandat plus large que son nom

@@ -10,6 +10,7 @@ fiche:
   - ["Niveau en vigueur", "3 sur 4, confirmé en septembre 2026[@rtbf-ocam]"]
 voir:
   - ["Terrorisme et extrémismes", "/menaces/terrorisme-extremismes/"]
+  - ["16 octobre 2023 : chacun avait une pièce", "/affaires/attentat-16-octobre-2023/"]
   - ["Iran", "/menaces/iran/"]
   - ["Le Comité R", "/institutions/comite-r/"]
 ---

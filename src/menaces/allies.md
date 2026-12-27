@@ -5,7 +5,8 @@ chapo: "La plus grave opération d'espionnage informatique connue en Belgique a 
 voir:
   - ["Belgacom", "/affaires/belgacom/"]
   - ["Le réseau hongrois", "/affaires/reseau-hongrois/"]
-  - ["Le réseau stay-behind et les origines du contrôle", "/chronologie/"]
+  - ["Echelon, CIA, SWIFT : trois fois informés par la presse", "/histoire/echelon-cia-swift/"]
+  - ["Les réseaux clandestins de l'après-guerre", "/histoire/reseaux-clandestins/"]
 ---
 ## Ce qui est établi
 
@@ -31,6 +32,10 @@ La Stratégie nationale de sécurité de 2026 parle de relations transatlantique
 La Belgique héberge l'OTAN, achète ses avions de combat aux États-Unis et reçoit d'eux une partie de son renseignement. Un petit pays ne peut pas surveiller sérieusement un allié dont il dépend autant, et il le sait. L'attitude réaliste n'est ni le déni ni la dénonciation : savoir de quoi l'on dépend, réduire ce qui peut l'être, et dire au Parlement ce qui ne peut pas l'être.
 :::
 
-::: ombre Un contre-espionnage envers les alliés existe-t-il ?
-Aucun document public consulté ne le dit. L'absence d'alliés dans la liste des menaces ne prouve ni leur innocence ni une directive de ne pas regarder.
+## Regarder un allié, ou pas
+
+La question a reçu une réponse, il y a vingt ans. Interrogée sur les vols de la CIA, la Sûreté a déclaré au Comité R que « la Belgique ne suit pas de la même manière active la CIA comme elle le fait pour d'autres services », parce que ses autorités politiques « ne considèrent pas les États-Unis comme une menace directe ».[@cr2006|p. 37] Le Comité R a plusieurs fois demandé que la loi charge explicitement les services de suivre l'activité des services étrangers en Belgique, amis compris.[@cr2006|p. 128] Les trois épisodes de cette époque sont racontés dans [Echelon, CIA, SWIFT](/histoire/echelon-cia-swift/).
+
+::: ombre Et depuis ?
+Cette position de 2006 a-t-elle changé après Belgacom ? Aucun document public consulté ne le dit. Les rapports de la Sûreté ne parlent pas des alliés. Cela ne prouve ni leur innocence, ni une directive de ne pas regarder.
 :::

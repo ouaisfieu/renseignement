@@ -25,6 +25,7 @@ La Sûreté distingue deux façons d'entraver. L'entrave **secondaire** consiste
 | Août 2022 | La Sûreté écrit au Comité : « Nous ne demandons pas de modification de la loi. »[@enq-entrave|p. 12] |
 | Janvier 2023 | Le Comité répond que l'entrave primaire « n'a aucun fondement » dans la loi.[@enq-entrave|p. 10] |
 | Avril 2026 | Le gouvernement approuve un avant-projet qui la prévoit.[@cm-avril2026] |
+| Décembre 2026 | Démissionnaire, il l'approuve en deuxième lecture.[@lalibre-lecture2] |
 
 Sans loi, notait le Comité, le service détermine seul ce qui est une menace, quand agir et par quel moyen, sans condition générale d'application.[@enq-entrave|p. 22] Il existe tout de même une procédure : un formulaire motivé, une évaluation par le service juridique, une décision de l'administrateur général.[@enq-entrave|p. 16 et 18]
 

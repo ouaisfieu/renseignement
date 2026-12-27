@@ -7,6 +7,7 @@ fiche:
   - ["Délai", "Trois mois au plus[@vsse-archives]"]
   - ["Documents de plus de 50 ans", "Archives générales du Royaume[@vsse-archives]"]
 voir:
+  - ["Histoire des services", "/histoire/"]
   - ["Lire un chiffre du renseignement", "/guides/lire-les-chiffres/"]
   - ["Toutes les sources de ce site", "/sources/"]
   - ["Ce qu'on ne sait pas", "/zones-d-ombre/"]

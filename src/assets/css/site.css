@@ -104,7 +104,7 @@ p,ul,ol,dl{margin:0 0 var(--e2)}
 .src-lieux{color:var(--gris)}.src-retours a{text-decoration:none}
 
 /* Tableaux et graphiques */
-.defile{overflow-x:auto;margin:var(--e3) 0}
+.defile{position:relative;overflow-x:auto;margin:var(--e3) 0}
 table{border-collapse:collapse;width:100%;font:.94rem/1.45 var(--ui);font-variant-numeric:tabular-nums}
 caption{text-align:left;font-weight:700;padding-bottom:.6rem}
 th,td{text-align:left;vertical-align:top;padding:.55rem .8rem .55rem 0;border-bottom:1px solid var(--filet)}
@@ -262,3 +262,12 @@ thead th{border-bottom:2px solid var(--filet-fort);font-weight:700}
 @media (max-width:30rem){.lien-recherche{display:none}.outils{margin-left:0}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{.entete,.sommaire,.voir,.pied,.filtres{display:none}body{background:#fff}.sources-page a[href^=http]::after{content:" <" attr(href) ">"}}
+
+.matrice{font-size:.86rem}
+.matrice th[scope=col]{width:5.6rem;font-weight:600;line-height:1.25;hyphens:auto}
+.matrice thead th:first-child{width:auto}
+.matrice tbody th{min-width:10.5rem;font-weight:500}
+.matrice-annee{display:inline-block;min-width:2.6rem;color:var(--gris)}
+.matrice td{white-space:nowrap}
+.matrice .oui>span[aria-hidden]{color:var(--analyse);font-size:1.05rem}
+.matrice tfoot th,.matrice tfoot td{border-top:2px solid var(--filet-fort);border-bottom:0;font-weight:600}

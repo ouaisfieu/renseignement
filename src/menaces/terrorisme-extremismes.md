@@ -3,6 +3,7 @@ titre: "Terrorisme et extrémismes"
 ordre: 7
 chapo: "Ce n'est pas le cœur de ce site, mais c'est encore une grande part du travail des services. Le profil a changé : plus jeune, plus isolé, moins organisé."
 voir:
+  - ["16 octobre 2023 : chacun avait une pièce", "/affaires/attentat-16-octobre-2023/"]
   - ["L'OCAM", "/institutions/ocam/"]
   - ["Jürgen Conings", "/affaires/conings/"]
 ---

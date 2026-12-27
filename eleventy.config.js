@@ -7,6 +7,7 @@ import { typographie } from "./lib/typographie.js";
 import { graphique } from "./lib/graphiques.js";
 import * as atlas from "./lib/atlas.js";
 import * as reco from "./lib/recommandations.js";
+import * as constats from "./lib/constats.js";
 
 const charge = (nom) => yaml.load(fs.readFileSync(`./src/_data/${nom}.yaml`, "utf8"));
 const BASE = process.env.PREFIXE || "/renseignement/";
@@ -69,6 +70,8 @@ export default function (cfg) {
   cfg.addShortcode("recoRepartition", (champ) => reco.repartition(charge("recommandations"), champ));
   cfg.addShortcode("recoNombre", (quoi) => reco.nombre(charge("recommandations"), quoi));
   cfg.addShortcode("recoLettres", (quoi, maj) => reco.enLettres(charge("recommandations"), quoi, maj));
+  cfg.addShortcode("matriceConstats", () => constats.matrice(charge("constats"), BASE));
+  cfg.addFilter("csvConstats", constats.csv);
   cfg.addFilter("recoDelai", (r, d) => reco.ans(reco.delai(r, d)));
   cfg.addFilter("noticeSource", noticeSource);
   cfg.addFilter("sourcesDeType", (o, t) => Object.entries(o).filter(([, s]) => s.type === t).sort((a, b) => a[1].editeur.localeCompare(b[1].editeur, "fr")));
@@ -83,7 +86,7 @@ export default function (cfg) {
     return [[g.axe || "annee", ...g.series.map((s) => s.nom)], ...g.points.map((p) => [p.x, ...g.series.map((s) => p[s.cle])])].map((l) => l.map(q).join(",")).join("\n") + "\n";
   });
 
-  for (const c of ["institutions", "droit", "menaces", "affaires", "analyses", "guides"])
+  for (const c of ["institutions", "droit", "menaces", "affaires", "analyses", "guides", "histoire"])
     cfg.addCollection(c, (api) => api.getFilteredByGlob(`src/${c}/*.md`).sort((a, b) => (a.data.ordre || 99) - (b.data.ordre || 99)));
 
   return {
