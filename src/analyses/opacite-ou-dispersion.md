@@ -13,7 +13,7 @@ Nous avons relevé les données que les documents déclarent absentes, puis nous
 | Donnée réputée introuvable | Où elle se trouve |
 |---|---|
 | Habilitations délivrées par l'ANS | Rapport VSSE 2025, page 40[@ir2025|p. 40] |
-| Effectif de la VSSE, année par année | Rapports 2020, 2023 et 2024[@ra2020|p. 6] [@ir2023|p. 5 et 34] [@ir2024|p. 38] |
+| Effectif de la VSSE, année par année | Rapports 2019, 2023 et 2024[@ra2019|p. 6] [@ir2023|p. 5 et 34] [@ir2024|p. 38] |
 | Budget de la Sûreté de 2013 à 2026 | Onze volumes de justification du budget de la Justice, dont le dernier aux pages 59 à 63[@ch-budget-justice|p. 59-63] |
 | Dotations 2025 et 2026 du Comité R | Documents de la Chambre[@ch-compta2025|p. 61] [@ch-compta2026|p. 17-18] |
 | Budget 2024 et effectif du Comité R | Son propre rapport, pages 29 et 30[@cr2024|p. 29-30] |

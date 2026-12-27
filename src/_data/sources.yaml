@@ -10,8 +10,12 @@ ir2023:
   {titre: "Intelligence Report 2023", editeur: "Sûreté de l'État (VSSE)", date: "2024", url: "https://vsse.be/sites/default/files/2025-06/ra-vsse-2023-uk-batlight-v4-pager.pdf", type: service, langue: en, acces: lu}
 ir2022:
   {titre: "Intelligence Report 2021-2022", editeur: "Sûreté de l'État (VSSE)", date: "2023", url: "https://vsse.be/sites/default/files/2025-07/ra-vsse-2022-fr-web-r2_0.pdf", type: service, acces: lu}
+ra2018:
+  {titre: "Rapport d'activité 2017-2018", editeur: "Sûreté de l'État (VSSE)", date: "2018", url: "https://vsse.be/sites/default/files/2025-08/rapport-activite-2017-2018.pdf", type: service, acces: partiel}
+ra2019:
+  {titre: "Rapport annuel 2019", editeur: "Sûreté de l'État (VSSE)", date: "2020", url: "https://vsse.be/sites/default/files/2025-08/rapport-annuel-VSSE-2019-fr.pdf", type: service, acces: partiel}
 ra2020:
-  {titre: "Annual Report 2020", editeur: "Sûreté de l'État (VSSE)", date: "2021", url: "https://vsse.be/sites/default/files/2025-07/1-ra2020-uk-version6-single-light1.pdf", type: service, langue: en, acces: lu}
+  {titre: "Rapport annuel 2020", editeur: "Sûreté de l'État (VSSE)", date: "2021", url: "https://vsse.be/sites/default/files/2025-08/rapport_annuel_VSSE_2020_fr.pdf", type: service, acces: partiel}
 vsse-orga:
   {titre: "Organisation", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/organisation", type: service, acces: lu}
 vsse-histoire:

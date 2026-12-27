@@ -21,7 +21,7 @@ La Sûreté distingue deux façons d'entraver. L'entrave **secondaire** consiste
 | Août 2016 | Après les attentats, la Sûreté demande aux députés un rôle plus actif.[@enq-entrave|p. 3] |
 | Juin 2017 | La commission d'enquête approuve, à condition qu'une loi fixe les conditions et le contrôle.[@enq-entrave|p. 4-5] |
 | Novembre 2018 | Aucune loi n'a suivi. Une note interne organise l'entrave, avec une « boîte à outils » classifiée.[@enq-entrave|p. 4 et 16] |
-| Juin 2020 | La note est mise à jour.[@enq-entrave|p. 16] |
+| 2020 | La Sûreté écrit dans son rapport annuel qu'elle est chargée « d'entraver les menaces ».[@ra2019|p. 5] La note interne est mise à jour en juin.[@enq-entrave|p. 16] |
 | Août 2022 | La Sûreté écrit au Comité : « Nous ne demandons pas de modification de la loi. »[@enq-entrave|p. 12] |
 | Janvier 2023 | Le Comité répond que l'entrave primaire « n'a aucun fondement » dans la loi.[@enq-entrave|p. 10] |
 | Avril 2026 | Le gouvernement approuve un avant-projet qui la prévoit.[@cm-avril2026] |

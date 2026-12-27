@@ -23,14 +23,14 @@ Ce n'est pas une erreur. C'est une question de définition, et elle change tout 
 
 ## Ce que disent les archives
 
-Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : elle « calcule en nombre de dossiers », un dossier pouvant contenir plusieurs méthodes.[@cr2021|p. 85] Un petit graphique accompagne la phrase, sans les chiffres. Nous en avons mesuré les points, avec une marge d'erreur de l'ordre de 2 %, et nous les avons comparés aux deux séries publiées.
+Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : elle « calcule en nombre de dossiers », un dossier pouvant contenir plusieurs méthodes.[@cr2021|p. 85] Un petit graphique accompagne la phrase, sans les chiffres. Nous en avons mesuré les points, avec une marge d'erreur de l'ordre de 2 %, et nous les avons comparés aux deux séries publiées. L'un de ces points peut être vérifié : nous lisions environ 1 040 dossiers pour 2020, et la Sûreté en a publié 1 038 dans son rapport de l'époque.[@ra2020|p. 28]
 
 {% graphique "deux-comptes" %}
 
 | Année | Dossiers | Publié par la Sûreté | Méthodes selon le Comité R |
 |---|---|---|---|
 | 2019 | environ 1 110[@cr2021|p. 85] | 1 125[@ir2023|p. 28] | 2 230[@cr2022|p. 63] |
-| 2020 | environ 1 040[@cr2021|p. 85] | 1 118[@ir2023|p. 28] | 2 140[@cr2022|p. 63] |
+| 2020 | **1 038**[@ra2020|p. 28] | 1 118[@ir2023|p. 28] | 2 140[@cr2022|p. 63] |
 | 2021 | environ 770[@cr2021|p. 85] | 1 067[@ir2023|p. 28] | 1 570[@cr2022|p. 63] |
 | 2022 | non trouvé | 1 519[@ir2023|p. 28] | 2 047[@cr2022|p. 63] |
 | 2024 | 1 144[@cr2024|p. 10] | non trouvé | 2 263[@cr2024|p. 10] |
@@ -39,7 +39,14 @@ Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : el
 ::: analyse L'unité de la Sûreté a changé en chemin
 Le rapport entre dossiers et méthodes ne bouge pas : environ deux méthodes par dossier en 2019, 2020, 2021, 2024 et 2025. C'est l'étalon.
 
-Le chiffre publié par la Sûreté, lui, glisse. En 2019, il se confond avec le nombre de dossiers. En 2021, il le dépasse de près de 40 %. En 2025, de 73 %. Le service ne compte donc plus des dossiers, et pas encore des méthodes. Le changement commence vers 2021, et aucun rapport consulté ne le signale. C'est une déduction, tirée en partie d'une lecture de graphique. Seule la Sûreté peut la confirmer.
+Le chiffre publié par la Sûreté, lui, glisse. En 2019, il se confond avec le nombre de dossiers. En 2021, il le dépasse de près de 40 %. En 2025, de 73 %. Le service ne compte donc plus des dossiers, et pas encore des méthodes. Aucun rapport consulté ne le signale.
+:::
+
+::: ecart Deux totaux de la Sûreté pour la même année
+- **Son rapport 2020** annonce 1 038 « dossiers sur les méthodes BIM », dont 756 spécifiques et 282 exceptionnels.[@ra2020|p. 28]
+- **Son rapport 2023** donne 1 118 pour cette même année 2020.[@ir2023|p. 28]
+
+Le service a donc recompté le passé avec une autre unité, sans le dire. C'est la preuve la plus nette que la courbe publiée n'est pas homogène. Ce que compte exactement le nouveau chiffre reste inconnu.
 :::
 
 ## Trois histoires avec les mêmes faits

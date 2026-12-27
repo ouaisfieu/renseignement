@@ -30,7 +30,7 @@ La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une directio
 La courbe a deux temps. Le service perd des agents après 2017, puis recrute massivement à partir de 2021. Il visait 1 000 collaborateurs pour la fin 2024.[@ir2022|p. 32-33] Le rapport 2024 écrit qu'en quatre ans, le nombre de collaborateurs « a presque doublé ».[@ir2024|p. 38]
 
 ::: ecart Un doublement qui n'en est pas un
-De 564 personnes en 2020 à 954 en 2024, la hausse est de 69 %. C'est considérable, mais ce n'est pas un doublement. Les documents de travail à l'origine de ce site donnaient d'autres repères : 627 agents en 2018 et 583 en 2021. Le premier est le chiffre de 2017[@ra2020|p. 6]. Le second ne correspond ni à l'effectif de 2020 (564) ni à celui de 2021 (660)[@ir2023|p. 34] ; il s'agit peut-être d'une photographie en cours d'année.
+De 564 personnes en 2020 à 954 en 2024, la hausse est de 69 %. C'est considérable, mais ce n'est pas un doublement. Les documents de travail à l'origine de ce site donnaient d'autres repères : 627 agents en 2018 et 583 en 2021. Le premier vient du rapport 2017-2018, qui donne 627 équivalents temps plein en janvier 2018 ;[@ra2018|p. 8] le rapport suivant range ce nombre sous l'année 2017 et en donne 620 pour 2018.[@ra2019|p. 6] Le second ne correspond ni à l'effectif de 2020 (564) ni à celui de 2021 (660)[@ir2023|p. 34] ; il s'agit peut-être d'une photographie en cours d'année.
 :::
 
 ## Combien coûte-t-elle ?
