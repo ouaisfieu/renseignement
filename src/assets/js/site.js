@@ -43,5 +43,19 @@ $("[data-filtre]").forEach((groupe) => {
     if (!b) return;
     $("button", groupe).forEach((x) => x.setAttribute("aria-pressed", x === b));
     cibles.forEach((c) => (c.hidden = b.value !== "" && c.dataset.groupe !== b.value));
+    // Une section dont tous les éléments sont masqués disparaît avec eux.
+    new Set(cibles.map((c) => c.closest("[data-section]"))).forEach((s) => s && (s.hidden = !s.querySelector("[data-groupe]:not([hidden])")));
   });
+});
+
+// Copier une référence
+$("[data-copie]").forEach((el) => {
+  if (!navigator.clipboard) return;
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "copier", textContent: "Copier" });
+  b.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(el.textContent.trim());
+    b.textContent = "Copié";
+    setTimeout(() => (b.textContent = "Copier"), 1500);
+  });
+  el.after(b);
 });

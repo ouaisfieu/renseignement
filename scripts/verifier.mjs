@@ -22,7 +22,8 @@ const cible = (url) => {
 const citees = new Set();
 for (const [page, html] of contenu) {
   if (/\[@[a-z0-9-]+/.test(html)) erreurs.push(`${page} : référence non transformée`);
-  if (/>\s*:::|\{%|\{\{/.test(html)) erreurs.push(`${page} : balise de gabarit visible`);
+  // Les notices BibTeX contiennent des accolades doublées.
+  if (/>\s*:::|\{%|\{\{/.test(html.replace(/<pre data-copie>[\s\S]*?<\/pre>/g, ""))) erreurs.push(`${page} : balise de gabarit visible`);
   if ((html.match(/<h1/g) || []).length !== 1) erreurs.push(`${page} : il faut un titre h1, et un seul`);
   const doubles = ids.get(page).filter((x, i, l) => l.indexOf(x) !== i);
   if (doubles.length) erreurs.push(`${page} : identifiants en double (${[...new Set(doubles)].join(", ")})`);

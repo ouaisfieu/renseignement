@@ -1,0 +1,15 @@
+---
+layout: large.njk
+permalink: /journal/
+titre: "Journal des modifications"
+chapo: "Ce qui a été ajouté, mis à jour ou corrigé. Une correction dit toujours ce qui était faux."
+---
+<p>Le détail de chaque changement, mot par mot, se trouve dans l'<a href="{{ site.depot }}/commits/main">historique du dépôt</a>. Ce journal se suit aussi par <a href="/journal.xml">flux Atom</a>.</p>
+{% for v in journal %}
+<h2>{{ v.titre }}</h2>
+<p class="annee-rapport"><time datetime="{{ v.iso }}">{{ v.date }}</time></p>
+<ul class="journal">
+{% for n in v.notes %}<li><span class="type type--{{ n.type }}">{{ { ajout: "Ajout", correction: "Correction" }[n.type] or "Mise à jour" }}</span><p>{{ n.texte | md | safe }}</p></li>
+{% endfor %}
+</ul>
+{% endfor %}

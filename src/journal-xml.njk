@@ -1,0 +1,21 @@
+---
+permalink: /journal.xml
+layout: false
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr-BE">
+<title>{{ site.titre }}, journal des modifications</title>
+<id>{{ site.url }}/journal/</id>
+<link href="{{ site.url }}/journal/"/>
+<link rel="self" href="{{ site.url }}/journal.xml"/>
+<updated>{{ journal[0].iso }}</updated>
+<author><name>{{ site.court }}</name></author>
+{% for v in journal %}<entry>
+<title>{{ v.titre }}</title>
+<id>{{ site.url }}/journal/#{{ v.iso }}</id>
+<link href="{{ site.url }}/journal/"/>
+<updated>{{ v.iso }}</updated>
+<content type="html">{{ v.notes | journalHtml(site.url) }}</content>
+</entry>
+{% endfor %}</feed>

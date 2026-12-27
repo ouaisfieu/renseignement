@@ -1,0 +1,369 @@
+# Enquêtes de contrôle terminées du Comité R, classées par rapport annuel qui en donne le résultat.
+# p = page du rapport selon sa propre numérotation. n = nombre d'enquêtes regroupées sur la ligne.
+# Les plaintes de particuliers sont regroupées et anonymes.
+themes:
+  terrorisme: "Terrorisme et extrémismes"
+  ingerence: "Espionnage et ingérence"
+  economie: "Économie, technologies et armes"
+  etranger: "Armée et opérations à l'étranger"
+  libertes: "Élus, vie privée et libertés"
+  interne: "Fonctionnement des services"
+  plaintes: "Plaintes et cas individuels"
+base: "https://www.comiteri.be/images/pdf/activiteitenverslagen/"
+annees:
+- an: 1994
+  fichier: AV_RA_1994_FR.pdf
+  note: "Premier rapport. Il installe l'institution et décrit les services, mais ne rend pas encore compte d'enquêtes."
+  enquetes: []
+- an: 1995
+  fichier: AV_RA_1995_FR.pdf
+  enquetes:
+  - {t: "Sécurité des systèmes d'information", p: 103, th: economie}
+  - {t: "Certificats de sécurité", p: 112, th: interne}
+  - {t: "Déménagement de la Sûreté de l'État", p: 138, th: interne}
+  - {t: "Un renseignement fourni au SGR par un informateur", p: 140, th: etranger}
+  - {t: "Les sectes, premier rapport", p: 143, th: terrorisme}
+  - {t: "Enquêtes « B » et « L »", p: 146, th: plaintes, n: 2}
+- an: 1996
+  fichier: AV_RA_1996_FR.pdf
+  enquetes:
+  - {t: "Certificats de sécurité, suite", p: 55, th: interne}
+  - {t: "Protection rapprochée par la Sûreté", p: 68, th: interne}
+  - {t: "Efficacité des services face aux sectes", p: 86, th: terrorisme}
+  - {t: "Destruction de documents par la Sûreté et le SGR", p: 97, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "Les événements du Rwanda", p: 120, th: etranger, lien: /histoire/rwanda-1994/}
+  - {t: "Statut des agents", p: 138, th: interne}
+  - {t: "Plainte d'une particulière", p: 195, th: plaintes}
+- an: 1997
+  fichier: AV_RA_1997_FR.pdf
+  enquetes:
+  - {t: "Radioscopie du SGR : écoutes, stay-behind, cellules provinciales", p: 88, th: etranger, lien: /histoire/reseaux-clandestins/}
+  - {t: "Création éventuelle d'un nouveau service militaire", p: 121, th: etranger}
+  - {t: "Le recours aux informateurs", p: 139, th: interne}
+  - {t: "Statut des agents, suite", p: 168, th: interne}
+  - {t: "Coordination des services", p: 177, th: interne}
+  - {t: "Plaintes de deux particuliers", p: "204 et 206", th: plaintes, n: 2}
+  - {t: "Destruction éventuelle de documents de la police judiciaire par le SGR", p: 210, th: libertes}
+- an: 1998
+  fichier: AV_RA_1998_FR.pdf
+  enquetes:
+  - {t: "Des parlementaires écologistes surveillés comme pacifistes ?", p: 60, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "Une nouvelle mission : protéger le potentiel scientifique et économique", p: 70, th: economie}
+  - {t: "Le service « législation en matière d'armes » de la Sûreté", p: 103, th: economie}
+  - {t: "Renseignements reçus par le SGR lors de manœuvres à l'étranger", p: 119, th: etranger}
+  - {t: "Les services et l'article 99 de la Convention de Schengen", p: 123, th: libertes}
+  - {t: "Participation à des programmes de satellites", p: 130, th: economie}
+  - {t: "La Sûreté a-t-elle omis d'informer le Comité ?", p: 178, th: interne}
+  - {t: "Cartes de service", p: 185, th: interne}
+  - {t: "Accès aux quartiers militaires", p: 201, th: etranger}
+  - {t: "Plaintes et dénonciation", p: "212, 217 et 227", th: plaintes, n: 3}
+- an: 1999
+  fichier: AV_RA_1999_FR.pdf
+  enquetes:
+  - {t: "Collecte de données sur les parlementaires", p: 13, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "Interception supposée de courrier par la Sûreté", p: 20, th: libertes}
+  - {t: "Le système américain Echelon", p: 23, th: ingerence, lien: /histoire/echelon-cia-swift/}
+  - {t: "Suivi des recommandations sur le Rwanda", p: 48, th: etranger, lien: /histoire/rwanda-1994/}
+  - {t: "Le protocole d'accord entre la Sûreté et le SGR", p: 55, th: interne}
+  - {t: "La Sûreté dans les naturalisations et les séjours", p: 59, th: libertes}
+  - {t: "Le vol d'armes de Houthulst en 1997", p: 74, th: etranger}
+  - {t: "Plaintes de trois particuliers", p: "85, 88 et 91", th: plaintes, n: 3}
+- an: 2000
+  fichier: AV_RA_2000_FR.pdf
+  enquetes:
+  - {t: "Echelon, rapport de synthèse", p: 27, th: ingerence, lien: /histoire/echelon-cia-swift/}
+  - {t: "Intrusion informatique dans un centre de recherche", p: 58, th: ingerence}
+  - {t: "Le service « législation en matière d'armes », suite", p: 66, th: economie}
+  - {t: "Les activités de l'ancien KGB en Belgique", p: 76, th: ingerence}
+  - {t: "Le SGR et le Kosovo", p: "92 et 94", th: etranger, n: 2}
+  - {t: "Autorisations de prises de vues aériennes", p: 97, th: etranger}
+  - {t: "Une manifestation syndicale de militaires surveillée ?", p: 107, th: libertes}
+  - {t: "Potentiel scientifique et économique, suite", p: 109, th: economie}
+  - {t: "Incident de sécurité dans une enceinte militaire", p: 150, th: etranger}
+  - {t: "Plaintes et dénonciation", p: "155, 158, 167 et 169", th: plaintes, n: 4}
+  - {t: "Sécurité du service d'appui policier (avec le Comité P)", p: 173, th: interne}
+- an: 2001
+  fichier: AV_RA_2001_FR.pdf
+  enquetes:
+  - {t: "La Sûreté aux réunions ILETS sur les interceptions", p: 17, th: libertes}
+  - {t: "L'information dans une affaire de terrorisme", p: 23, th: terrorisme}
+  - {t: "L'assassinat du président Laurent-Désiré Kabila", p: 31, th: etranger}
+  - {t: "La Sûreté et l'ETA", p: 36, th: terrorisme}
+  - {t: "Lernout & Hauspie, rapport intermédiaire", p: 42, th: economie}
+  - {t: "Complément sur une plainte contre le SGR", p: 58, th: plaintes}
+  - {t: "Intrusion informatique dans un centre de recherche, complément", p: 68, th: ingerence}
+  - {t: "L'islamisme extrémiste et terroriste", p: 81, th: terrorisme, lien: /histoire/naissance-du-controle/}
+  - {t: "L'abattoir islamique de Gembloux", p: 139, th: terrorisme}
+  - {t: "Une affaire de trafic d'armes", p: 147, th: economie}
+  - {t: "Une enquête de sécurité du SGR sur un gendarme", p: 159, th: interne}
+  - {t: "Plaintes de deux particuliers", p: "167 et 172", th: plaintes, n: 2}
+- an: 2002
+  fichier: AV_RA_2002_FR.pdf
+  note: "Rapport court. Les enquêtes y sont résumées par thème."
+  enquetes:
+  - {t: "Les services de renseignement privés", p: 5, th: economie}
+  - {t: "Le suivi des extrémismes", p: 7, th: terrorisme}
+  - {t: "Audit de la Sûreté", p: 11, th: interne}
+  - {t: "Les services et le mouvement antimondialiste", p: 14, th: libertes}
+  - {t: "Potentiel économique et scientifique, suite", p: 16, th: economie}
+  - {t: "Fraude aux visas et traite des êtres humains", p: 19, th: ingerence}
+- an: 2003
+  fichier: AV_RA_2003_FR.pdf
+  enquetes:
+  - {t: "Potentiel économique : services privés et publics", p: 25, th: economie}
+  - {t: "La faillite de KPNQwest", p: 130, th: economie}
+  - {t: "Une chanteuse mise en cause, une fuite dans la presse", p: 135, th: libertes}
+  - {t: "Audit de la Sûreté, troisième phase", p: 149, th: interne}
+  - {t: "Un incident pendant une mission de protection", p: 160, th: interne}
+  - {t: "Fraude aux visas et traite des êtres humains", p: 165, th: ingerence}
+  - {t: "Comportement d'un agent administratif", p: 187, th: interne}
+  - {t: "Sécurité du dépôt d'armes de Thuin", p: 192, th: etranger}
+  - {t: "Vol de données dans une entreprise de haute technologie", p: 205, th: economie}
+  - {t: "Disparition d'une personne travaillant pour la défense", p: 211, th: ingerence}
+  - {t: "Gestion d'un informateur", p: 216, th: interne}
+  - {t: "Documents transmis dans une affaire de vente d'armes", p: 218, th: economie}
+  - {t: "Le dossier Ford Genk", p: 220, th: economie}
+  - {t: "Suivi d'un réfugié palestinien", p: 224, th: terrorisme}
+  - {t: "Plaintes de particuliers, dont trois sur des naturalisations", p: "232-249", th: plaintes, n: 5}
+- an: 2004
+  fichier: AV_RA_2004_FR.pdf
+  enquetes:
+  - {t: "Un ordre de rompre avec un informateur a-t-il été enfreint ?", p: 25, th: interne}
+  - {t: "Une fondation belge et une organisation classée terroriste", p: 37, th: terrorisme}
+  - {t: "Des magistrats mis sur écoute ?", p: 44, th: libertes}
+  - {t: "Application de la loi sur les habilitations", p: 50, th: interne}
+  - {t: "Collaboration des services sur un suspect de terrorisme", p: 82, th: terrorisme}
+- an: 2005
+  fichier: AV_RA_2005_FR.pdf
+  enquetes:
+  - {t: "La firme EPSI et la prolifération", p: 11, th: economie}
+  - {t: "Un tir lors de la garde des locaux de la Sûreté", p: 30, th: interne}
+  - {t: "Un incident de sécurité au SGRS", p: 39, th: interne}
+  - {t: "Coordination contre le terrorisme (avec le Comité P)", p: 47, th: terrorisme}
+  - {t: "Plaintes de particuliers et d'un sous-officier", p: "49-59", th: plaintes, n: 4}
+- an: 2006
+  fichier: AV_RA_2006.pdf
+  enquetes:
+  - {t: "L'affaire Erdal", p: 22, th: terrorisme, lien: /histoire/erdal-kimyongur/}
+  - {t: "Les vols de la CIA", p: 32, th: ingerence, lien: /histoire/echelon-cia-swift/}
+  - {t: "L'affaire SWIFT", p: 39, th: ingerence, lien: /histoire/echelon-cia-swift/}
+  - {t: "L'affaire Kimyongür", p: 48, th: libertes, lien: /histoire/erdal-kimyongur/}
+  - {t: "Accusé à tort ? Une plainte", p: 58, th: plaintes}
+  - {t: "Mouvement religieux ou organisation sectaire nuisible ?", p: 59, th: libertes}
+- an: 2007
+  fichier: AV_RA_2007.pdf
+  enquetes:
+  - {t: "L'OCAM et la règle du service tiers", p: 6, th: terrorisme, lien: /institutions/ocam/}
+  - {t: "Le suivi de l'islamisme radical", p: 9, th: terrorisme}
+  - {t: "Les processus d'information à la Sûreté", p: 29, th: interne}
+  - {t: "Le SGRS et la sécurité militaire", p: 30, th: etranger}
+  - {t: "Plaintes de membres de la Sûreté", p: "31-32", th: plaintes, n: 2}
+  - {t: "Collision avec un véhicule prioritaire", p: 32, th: plaintes}
+  - {t: "La Sûreté dans une instruction judiciaire", p: 34, th: interne}
+  - {t: "Une mention illégitime dans une étude secrète", p: 35, th: plaintes}
+- an: 2008
+  fichier: AV_RA_2008.pdf
+  enquetes:
+  - {t: "L'alerte terroriste de la fin 2007", p: 7, th: terrorisme}
+  - {t: "Les « dossiers réservés » de la Sûreté", p: 19, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "Belliraj, rapports intermédiaires", p: 31, th: terrorisme, lien: /histoire/belliraj/}
+  - {t: "La prolifération d'armes non conventionnelles", p: 40, th: economie}
+  - {t: "Néonazis et informateurs", p: 55, th: terrorisme}
+  - {t: "L'industrie aérospatiale belge", p: 58, th: economie}
+  - {t: "Le SGRS, le Congo et la campagne électorale", p: 63, th: etranger}
+  - {t: "Plaintes contre l'OCAM et la Sûreté", p: "69-71", th: plaintes, n: 3}
+- an: 2009
+  fichier: AV_RA_2009.pdf
+  enquetes:
+  - {t: "Audit de performance de la Sûreté", p: 5, th: interne}
+  - {t: "Les notes sur Benoît de Bonvoisin", p: 24, th: libertes, lien: /histoire/circuit-parallele/}
+  - {t: "L'affaire Belliraj", p: 30, th: terrorisme, lien: /histoire/belliraj/}
+  - {t: "Une enquête de sécurité du SGRS", p: 40, th: interne}
+  - {t: "Personnes repérées près d'installations militaires", p: 43, th: libertes}
+  - {t: "La Sûreté à une perquisition", p: 44, th: interne}
+  - {t: "Une mosquée non reconnue", p: 45, th: libertes}
+  - {t: "Plaintes contre un officier du SGRS et le directeur de l'OCAM", p: 48, th: plaintes, n: 2}
+- an: 2010
+  fichier: AV_RA_2010.pdf
+  enquetes:
+  - {t: "Espionnage dans le bâtiment Juste Lipse", p: 6, th: ingerence, lien: /histoire/juste-lipse/, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/TO_2006_173_FR.pdf"}
+  - {t: "Les organisations sectaires nuisibles", p: 13, th: terrorisme}
+  - {t: "Des documents classifiés hors des sites protégés", p: 24, th: interne}
+  - {t: "Plainte contre des filatures de la Sûreté", p: 26, th: plaintes}
+  - {t: "Une exportation de haute technologie vers l'Iran", p: 27, th: economie}
+  - {t: "Plainte de deux personnes sur une déclaration de nationalité", p: 33, th: plaintes}
+  - {t: "Les émeutes à Bruxelles", p: 35, th: terrorisme}
+  - {t: "Les bâtiments des postes de province", p: 38, th: interne}
+  - {t: "La légalité d'une méthode de la Sûreté", p: 40, th: libertes}
+  - {t: "L'information au service militaire", p: 41, th: interne}
+  - {t: "Accusations contre le directeur de l'OCAM", p: 42, th: plaintes}
+- an: 2011
+  fichier: AV_RA_2011.pdf
+  enquetes:
+  - {t: "Audit du service militaire", p: 7, th: interne}
+  - {t: "Interceptions et cyberattaques étrangères", p: 14, th: ingerence}
+  - {t: "L'attentat manqué de Copenhague", p: 22, th: terrorisme}
+  - {t: "Les flux entre l'OCAM et ses services d'appui", p: 25, th: terrorisme, lien: /institutions/ocam/}
+  - {t: "Une visite de l'OCAM à l'étranger", p: 33, th: interne}
+  - {t: "Prolifération et potentiel économique", p: 37, th: economie}
+  - {t: "Plaintes d'un membre de la Sûreté et contre le SGRS", p: "40 et 45", th: plaintes, n: 2}
+  - {t: "Qui représente la Belgique aux réunions sur le terrorisme ?", p: 43, th: terrorisme}
+  - {t: "Entrer dans un lieu privé lors d'une protection", p: 45, th: libertes}
+- an: 2012
+  fichier: AV_RA_2012_FR.pdf
+  enquetes:
+  - {t: "La Sûreté et l'acquisition de la nationalité", p: 5, th: libertes}
+  - {t: "Des services étrangers surveillent leur diaspora", p: 14, th: ingerence, lien: /menaces/repression-transnationale/}
+  - {t: "Suivi d'un condamné pendant et après sa détention", p: 28, th: terrorisme}
+  - {t: "L'assistance syndicale lors d'une enquête de sécurité", p: 33, th: interne}
+  - {t: "Les évaluations de l'OCAM sur des visiteurs étrangers", p: 35, th: terrorisme}
+  - {t: "Les congés pour mission à la Sûreté", p: 37, th: interne}
+- an: 2013
+  fichier: AV_RA_2013.pdf
+  enquetes:
+  - {t: "Le SGRS en Afghanistan", p: 7, th: etranger}
+  - {t: "Des notes secrètes sur la scientologie dans la presse", p: 25, th: libertes}
+  - {t: "Un informateur au Vlaams Belang ?", p: 31, th: libertes}
+  - {t: "Le suivi de mandataires politiques", p: 37, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "Une transaction internationale d'une entreprise belge", p: 48, th: economie}
+  - {t: "Les agissements présumés d'un service étranger", p: 51, th: ingerence}
+  - {t: "Réputation, données personnelles, ordinateur volé : trois plaintes", p: "53-55", th: plaintes, n: 3}
+  - {t: "Snowden, rapports intermédiaires", p: 56, th: ingerence, lien: /menaces/allies/}
+- an: 2014
+  fichier: AV_RA_2014.pdf
+  enquetes:
+  - {t: "Les révélations de Snowden", p: 8, th: ingerence, lien: /menaces/allies/}
+  - {t: "Vie privée et captation massive de données", p: 37, th: libertes}
+  - {t: "Des données captées à l'étranger dans des procès", p: 40, th: libertes}
+  - {t: "La protection des personnes par la Sûreté", p: 45, th: interne}
+  - {t: "Plainte de l'Église de scientologie", p: 52, th: plaintes}
+  - {t: "Un élève pilote", p: 55, th: terrorisme}
+  - {t: "Un dossier de naturalisation", p: 58, th: plaintes}
+  - {t: "Le suivi d'un exportateur belge", p: 60, th: economie}
+  - {t: "Un particulier suivi par les services ?", p: 63, th: plaintes}
+- an: 2015
+  fichier: AV_RA_2015.pdf
+  enquetes:
+  - {t: "La Joint Information Box de l'OCAM", p: 7, th: terrorisme}
+  - {t: "Les fonds spéciaux", p: 11, th: interne, lien: /analyses/argent-de-la-surete/}
+  - {t: "Des extrémistes au sein de la Défense", p: 16, th: terrorisme}
+  - {t: "Les départs en Syrie, rapport intermédiaire", p: 21, th: terrorisme}
+  - {t: "Les agents et les médias sociaux", p: "25 et 30", th: interne, n: 2}
+  - {t: "Les contacts internationaux de l'OCAM", p: 33, th: interne}
+  - {t: "Suivi à tort ? Une plainte", p: 37, th: plaintes}
+  - {t: "Informations transmises à un tiers par un agent", p: 41, th: plaintes}
+  - {t: "Les congés de maladie à la Sûreté", p: 42, th: interne}
+- an: 2016
+  fichier: AV_RA_2016_FR.pdf
+  enquetes:
+  - {t: "Les combattants étrangers", p: 3, th: terrorisme}
+  - {t: "L'attentat manqué du Thalys", p: 14, th: terrorisme}
+  - {t: "Avant les attentats de Paris", p: 18, th: terrorisme}
+  - {t: "Avant les attentats de Zaventem et de Maelbeek", p: 36, th: terrorisme}
+  - {t: "Potentiel économique et révélations de Snowden", p: 52, th: economie}
+  - {t: "La Sûreté dans les prisons", p: 57, th: terrorisme}
+  - {t: "Une menace contre un visiteur étranger", p: 63, th: terrorisme}
+  - {t: "Plaintes : collègue indiscret, paiement, protection, OCAM, enquête de sécurité", p: "65-76", th: plaintes, n: 5}
+  - {t: "Les évaluations individuelles de l'OCAM", p: 70, th: terrorisme}
+  - {t: "Des dysfonctionnements à l'OCAM", p: 74, th: interne}
+- an: 2017
+  fichier: AV_RA_2017.pdf
+  enquetes:
+  - {t: "Plainte sur trois opérations du SGRS", p: 4, th: plaintes}
+  - {t: "Demandes de données bancaires et secret professionnel", p: 12, th: libertes}
+  - {t: "Usage abusif d'une carte de service", p: 14, th: interne}
+  - {t: "Plainte sur un refus d'habilitation", p: 15, th: plaintes}
+  - {t: "L'OCAM avant les attentats de Paris", p: 18, th: terrorisme}
+- an: 2018
+  fichier: AV_RA_2018.pdf
+  enquetes:
+  - {t: "La direction du contre-espionnage du SGRS", p: 2, th: ingerence, lien: /institutions/sgrs/}
+  - {t: "Le SGRS dans une zone d'opération", p: 18, th: etranger}
+  - {t: "Avant l'attentat de Liège : les services, puis l'OCAM", p: "21 et 31", th: terrorisme, n: 2}
+  - {t: "Un engagement supposé envers un tiers", p: 33, th: plaintes}
+- an: 2019
+  fichier: AV_RA_2019.pdf
+  enquetes:
+  - {t: "Les vérifications de sécurité", p: 2, th: interne}
+  - {t: "Les sources humaines du service militaire", p: 14, th: etranger}
+  - {t: "L'échange international de données sur les combattants", p: 18, th: terrorisme}
+  - {t: "Le physicien nucléaire pakistanais Kahn", p: 20, th: economie}
+  - {t: "Carles Puigdemont et des services étrangers", p: 24, th: ingerence}
+  - {t: "Le contre-espionnage du SGRS, suivi", p: 28, th: ingerence, lien: /institutions/sgrs/}
+- an: 2020
+  fichier: AV_RA_2020.pdf
+  enquetes:
+  - {t: "Les services d'appui de l'OCAM", p: 2, th: terrorisme, lien: /institutions/ocam/}
+  - {t: "Le contre-espionnage du SGRS, deuxième suivi", p: 12, th: ingerence}
+  - {t: "Le Brexit et les services britanniques", p: 14, th: interne}
+  - {t: "L'ingérence étrangère dans les élections", p: 22, th: ingerence}
+  - {t: "L'accord entre le SGRS et les services rwandais", p: 28, th: etranger}
+  - {t: "L'informatique au SGRS", p: 33, th: interne}
+  - {t: "Le suivi de l'extrême droite", p: 38, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/3_TO_2019_271_Extreme_droite_19012021.pdf"}
+  - {t: "Le coronavirus relève-t-il des services ?", p: 54, th: libertes}
+  - {t: "La concertation sociale à la Sûreté", p: 64, th: interne}
+  - {t: "Des incidents dans une zone d'opération", p: 65, th: etranger}
+- an: 2021
+  fichier: AV_RA_2021_FR.pdf
+  enquetes:
+  - {t: "Les services d'appui de l'OCAM, suivi", p: 2, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/1_F_TO_Enquete_de_suivie_recommandations_OCAM.pdf"}
+  - {t: "Les nouveaux services d'appui de l'OCAM", p: 4, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/2_TO_2020_278_Nouveaux_services_dappui_OCAM.pdf"}
+  - {t: "Informer un employeur sur un collaborateur", p: 9, th: libertes, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/4_TO_2020_279_ART_19_LRS_07_04_2021.pdf"}
+  - {t: "Dysfonctionnements graves en matière de sécurité nationale", p: 18, th: interne}
+  - {t: "Les sectes et les organisations criminelles", p: 19, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/7_ID_2021_073_FR%20_16042021.pdf"}
+  - {t: "Un collaborateur du SGRS et des citoyens russes", p: 27, th: ingerence, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/5_ID_2020_003_010_15022021_Demande_de_suivi_formule_par_monsieur_le_d%C3%A9pute_Peter_Buysrogge.pdf"}
+  - {t: "Le contrôle de sécurité du personnel de la Défense", p: 27, th: interne}
+  - {t: "Le suivi des mandataires politiques", p: 30, th: libertes, lien: /histoire/dossiers-reserves/}
+  - {t: "L'affaire Jürgen Conings : les services, puis l'OCAM", p: "36 et 49", th: terrorisme, n: 2, lien: /affaires/conings/, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/TO_2021_283_jc_01072021_FR.pdf"}
+  - {t: "Le suivi d'un commissaire du gouvernement", p: 56, th: libertes, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/TO_2021_285_I_haouach_16092021_FR.pdf"}
+  - {t: "Les Frères musulmans", p: 61, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/TO_2021_287_freres_musulmans_22032022_FR.pdf"}
+  - {t: "L'informatique au SGRS et à la Sûreté", p: 67, th: interne}
+- an: 2022
+  fichier: AV_RA_2022.pdf
+  note: "Le même fichier contient la version néerlandaise, puis la française."
+  enquetes:
+  - {t: "Le suivi des condamnés pour terrorisme", p: 2, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/eigen_publicaties/TERRO%20PRISON%20UNCLASS_FR.pdf"}
+  - {t: "Des moyens offensifs pour les services ?", p: 14, th: etranger}
+  - {t: "Crypto AG, Rubicon et Maximator", p: 21, th: ingerence, lien: /menaces/allies/}
+  - {t: "PRISM, enquête de suivi", p: 24, th: ingerence, lien: /menaces/allies/}
+  - {t: "Le logiciel espion Pegasus", p: 29, th: ingerence}
+  - {t: "Les organisations philosophiques à visées politiques", p: 34, th: libertes}
+  - {t: "Le suivi de la commission d'enquête sur les attentats", p: 39, th: terrorisme, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Eindrapport_FR_Notitienummer_2022_294.pdf"}
+  - {t: "Les tentatives d'ingérence russe dans la vie politique", p: 49, th: ingerence, lien: /menaces/russie/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/ENQ_2022_297_Note%20circonstanci%C3%A9e_FR.pdf"}
+  - {t: "L'armement d'une équipe d'intervention de la Sûreté", p: 54, th: interne}
+- an: 2023
+  fichier: AV_RA_2023_FR.pdf
+  enquetes:
+  - {t: "Les fonds spéciaux, suivi", p: 1, th: interne, lien: /analyses/argent-de-la-surete/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202020%20280%20Fonds%20sp%C3%A9ciaux%20-%20UNCLASS%20FR.pdf"}
+  - {t: "Le financement étranger des partis politiques", p: 1, th: ingerence, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Note%20juridique%20-%20Financement%20des%20partis%20politiques.pdf"}
+  - {t: "La Convention 108+ sur les données personnelles", p: 1, th: libertes, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/2023.300%20-%20Ratification%20de%20la%20Convention%20108+.pdf"}
+  - {t: "TikTok et les risques de sécurité", p: 2, th: ingerence, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/NOTE_TikTok_1304_2023.pdf"}
+  - {t: "Le suivi d'un imam bruxellois", p: 2, th: libertes, lien: /analyses/savoir-ou-agir/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%20TOJGANI_Executive%20summary.pdf"}
+  - {t: "Les contrôles de sécurité avant recrutement", p: 2, th: interne, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Enqu%C3%AAte_pr%C3%A9-screening_VSSE_DEC23_1.pdf"}
+  - {t: "Plainte de l'Exécutif des musulmans sur des fuites", p: 3, th: plaintes}
+  - {t: "L'entrave : agir au lieu d'informer", p: 3, th: libertes, lien: /analyses/savoir-ou-agir/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202022%20295%20Disruption%20-%20rapport%20FR%2020.01.2023.pdf"}
+  - {t: "Le risque d'infiltration des services", p: 3, th: ingerence}
+  - {t: "L'OCAM et une délégation iranienne à Bruxelles", p: 3, th: ingerence, lien: /menaces/iran/}
+- an: 2024
+  url: "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf"
+  enquetes:
+  - {t: "Une délégation iranienne à Bruxelles", p: 1, th: ingerence, lien: /menaces/iran/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202023.305%20-%20Rapport%20final_UNCLASS.pdf"}
+  - {t: "Les menaces liées au régime iranien", p: 1, th: ingerence, lien: /menaces/iran/, rapport: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/COMITERI_2023.307%20IRANSUIVI%20VSSE%20SGRS_rapport%20final%20UNCLASS%20FR.pdf"}
+  - {t: "L'attentat du 16 octobre 2023 : les deux services", p: 1, th: terrorisme, lien: /affaires/attentat-16-octobre-2023/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202023.311%20-%20Rapport%20definitif%20FR%20UNCLASS.pdf"}
+  - {t: "L'attentat du 16 octobre 2023 : l'OCAM", p: 1, th: terrorisme, lien: /affaires/attentat-16-octobre-2023/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/rapport_denqu%C3%AAte_relative_%C3%A0_la_position_dinformation_de_lOrgane_de_Coordination_pour_lAnalyse_de_la_Menace_OCAM_concernant_lattentat_terroriste_survenu_le_16_octobre_2023.pdf"}
+  - {t: "L'ingérence de puissances étrangères", p: 2, th: ingerence, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Rapport_final_TO_2023_Ing%C3%A9rence.pdf"}
+  - {t: "Le suivi des mandataires politiques", p: 2, th: libertes, lien: /histoire/dossiers-reserves/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202024.313%20-%20Rapport%20definitif%20FR%20UNCLASS.pdf"}
+  - {t: "La caserne d'Amay", p: 3, th: etranger}
+  - {t: "Une fuite de données", p: 3, th: libertes}
+- an: 2025
+  url: "https://www.comiteri.be/wp-content/uploads/2026/06/1785-CRI-Rapport-dactivite_FR-OPMAAK_AS.pdf"
+  enquetes:
+  - {t: "Les menaces contre les opposants politiques", p: 12, th: ingerence, lien: /menaces/repression-transnationale/, rapport: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202023.308%20IRAN%20SUIVI%20OCAM_Rapport%20final%20modifie_FR.pdf"}
+  - {t: "Le Cyber Command du SGRS", p: 14, th: etranger, lien: /institutions/sgrs/, rapport: "https://comiteri.be/images/pdf/onderzoeksverslagen/UNCLASS%20RAPPORT%20FINAL%20CYBER.pdf"}
+  - {t: "Un rapport français contesté sur les Frères musulmans", p: 17, th: terrorisme, rapport: "https://comiteri.be/images/pdf/onderzoeksverslagen/TO%20Freres%20Musulmans_UNCLASS_FR_final%20Commission.pdf"}
+- an: 2026
+  note: "Enquêtes publiées en 2026, avant le rapport annuel qui en rendra compte."
+  enquetes:
+  - {t: "Comment l'OCAM qualifie les personnes (avec le Comité P)", th: libertes, rapport: "https://comiteri.be/images/pdf/onderzoeksverslagen/Synthese%20Rapport%20Final%20OCAM.pdf"}
+  - {t: "Comment les services qualifient les personnes", th: libertes, rapport: "https://comiteri.be/images/pdf/onderzoeksverslagen/TOEC%20Methodo%20Rapport_UNCLASS.FR.pdf"}
+  - {t: "Un opposant agressé à Tirlemont", th: ingerence, lien: /affaires/tirlemont/, rapport: "https://www.comiteri.be/wp-content/uploads/2026/06/FR-TO-2025.320-TIENEN-UNCLASS.pdf"}

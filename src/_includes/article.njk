@@ -15,6 +15,7 @@
     <div class="texte">
       {{ content | safe }}
       <!--SOURCES-->
+      {% blocCiter titre, page.url, page.inputPath, site %}
     </div>
     {% set som = content | sommaire %}
     {% if som.length > 1 %}

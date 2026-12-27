@@ -261,7 +261,7 @@ thead th{border-bottom:2px solid var(--filet-fort);font-weight:700}
 }
 @media (max-width:30rem){.lien-recherche{display:none}.outils{margin-left:0}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media print{.entete,.sommaire,.voir,.pied,.filtres{display:none}body{background:#fff}.sources-page a[href^=http]::after{content:" <" attr(href) ">"}}
+@media print{.citer,.entete,.sommaire,.voir,.pied,.filtres{display:none}body{background:#fff}.sources-page a[href^=http]::after{content:" <" attr(href) ">"}}
 
 .matrice{font-size:.86rem}
 .matrice th[scope=col]{width:5.6rem;font-weight:600;line-height:1.25;hyphens:auto}
@@ -271,3 +271,30 @@ thead th{border-bottom:2px solid var(--filet-fort);font-weight:700}
 .matrice td{white-space:nowrap}
 .matrice .oui>span[aria-hidden]{color:var(--analyse);font-size:1.05rem}
 .matrice tfoot th,.matrice tfoot td{border-top:2px solid var(--filet-fort);border-bottom:0;font-weight:600}
+
+/* Citer, bibliothèque, journal */
+.citer{margin-top:var(--e3);padding-top:var(--e2);border-top:1px solid var(--filet-fort);font:.95rem/1.5 var(--ui)}
+.citer ul{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;list-style:none;padding:0;margin:.75rem 0 0}
+.citer summary,.citee summary{cursor:pointer;color:var(--lien);font-weight:600}
+.citer details[open]>summary{margin-bottom:.75rem}
+.citer p{margin:0 0 .75rem;max-width:44rem;overflow-wrap:anywhere}
+.citer pre{margin:0 0 .75rem;padding:.75rem;background:var(--papier);border:1px solid var(--filet);border-radius:4px;overflow-x:auto;font-size:.82rem;line-height:1.45}
+.citer .copier{font:600 .85rem var(--ui);color:var(--lien);background:none;border:1px solid var(--filet-fort);border-radius:4px;padding:.25rem .6rem;margin:0 0 1rem;cursor:pointer}
+.citee{margin-top:.2rem;font-size:.9rem}.citee summary{font-weight:500}.citee p{margin:.25rem 0 0}
+.periodes{font-family:var(--ui);font-size:.95rem;max-width:52rem}
+.periodes td{white-space:nowrap;font-variant-numeric:tabular-nums}
+.jauge{display:inline-block;vertical-align:middle;height:.7rem;width:calc(var(--part)*.6);min-width:2px;margin-right:.5rem;background:var(--s1);border-radius:0 3px 3px 0}
+.annee{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:.25rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--filet-fort);max-width:60rem}
+.annee[hidden]{display:none}
+.annee h3{font-size:1.5rem}
+.annee-rapport{font:.95rem/1.5 var(--ui);margin:.2rem 0 .5rem}
+.enquetes{list-style:none;padding:0;margin:0}
+.enquetes li{padding:.3rem 0;border-top:1px solid var(--filet);line-height:1.4}
+.enquete-infos{font:.88rem var(--ui);color:var(--gris);margin-left:.35rem}
+.enquete-infos>*+*::before{content:"·";display:inline-block;margin:0 .4rem;color:var(--gris)}
+.journal{list-style:none;padding:0;margin:0 0 var(--e3)}
+.journal li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.25rem 1rem;padding:.5rem 0;border-top:1px solid var(--filet)}
+.journal .type{font:600 .85rem/1.9 var(--ui);color:var(--gris)}
+.journal .type--correction{color:var(--ecart)}
+.journal p{margin:0}
+@media (max-width:40rem){.annee{grid-template-columns:1fr}.journal li{grid-template-columns:1fr}}
