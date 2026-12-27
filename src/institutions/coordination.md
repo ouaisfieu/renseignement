@@ -18,10 +18,10 @@ Cette description est celle que publie la police.[@police-cns] Le CCRS rend auss
 
 ## L'héritage du 22 mars 2016
 
-Après les attentats de Bruxelles et de Zaventem, une commission d'enquête parlementaire a examiné l'architecture de sécurité. Son rapport final date du 23 octobre 2017 et demande une commission chargée de suivre ses recommandations.[@ch-attentats|p. 5] Sa leçon principale portait moins sur l'absence d'information que sur sa circulation.
+Après les attentats de Bruxelles et de Zaventem, une commission d'enquête parlementaire a examiné l'architecture de sécurité. Son rapport final date du 23 octobre 2017 et demande une commission chargée de suivre ses recommandations.[@ch-attentats|p. 5] Sa leçon principale portait moins sur l'absence d'information que sur sa circulation. En 2022, le ministre de la Justice déclarait finalisées 36 % des demandes adressées à la Sûreté. Le SGRS en annonçait 28 % pour lui-même.[@enq-attentats|p. 83-84]
 
 ::: analyse Dix ans après, la même phrase
-En juin 2026, le Comité R a publié un rapport sur l'agression d'un opposant congolais à Tirlemont. Il y constate que la VSSE disposait d'informations mal traitées et qu'il n'existait pas de base centralisée.[@rtbf-luwara] Le sujet est différent, la phrase presque identique. Les comités et les plateformes règlent la question de savoir qui se parle. Ils ne règlent pas celle de savoir ce qui se perd avant la réunion.
+En juin 2026, le Comité R a publié un rapport sur l'agression d'un opposant congolais à Tirlemont. Il y constate que la VSSE disposait d'informations mal traitées et que le SGRS n'a toujours pas de base de données centralisée.[@enq-tirlemont|p. 24] Le sujet est différent, la phrase presque identique. Les comités et les plateformes règlent la question de savoir qui se parle. Ils ne règlent pas celle de savoir ce qui se perd avant la réunion.
 :::
 
 ## La Stratégie nationale de sécurité 2026

@@ -12,6 +12,7 @@
 - {date: "23 octobre 2017", titre: "Rapport final de la commission attentats", texte: "Il demande une commission de suivi des recommandations.[@ch-attentats|p. 5]", theme: controle}
 - {date: "1er avril 2018", titre: "Arrestation d'un officier chinois en Belgique", texte: "Yanjun Xu est extradé vers les États-Unis en octobre.[@doj-xu]", theme: affaires}
 - {date: "octobre 2018", titre: "Belgacom : le parquet désigne le GCHQ", texte: "Londres refuse son aide judiciaire.[@bt-belgacom]", theme: affaires}
+- {date: "novembre 2018", titre: "La Sûreté s'organise pour entraver", texte: "Une note interne fixe la procédure, sans loi. Le Comité R juge en 2023 que l'entrave directe n'a « aucun fondement » légal.[@enq-entrave|p. 4 et 10]", theme: droit}
 - {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification.[@cc-41-2019]", theme: droit}
 - {date: "février 2021", titre: "Condamnation d'Assadollah Assadi", texte: "Vingt ans de prison à Anvers pour tentative d'attentat terroriste.[@cc-36-2023]", theme: affaires}
 - {date: "mai 2021", titre: "Disparition de Jürgen Conings", texte: "Le Comité R relève ensuite des erreurs « à tous les niveaux du SGRS ».[@rtbf-conings]", theme: affaires}

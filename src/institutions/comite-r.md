@@ -9,6 +9,7 @@ fiche:
   - ["Budget 2025", "6 393 778 €, dont 1 125 013 € non dépensés[@cri2025|p. 88]"]
   - ["Dotation 2026", "4 118 000 €[@ch-compta2026|p. 18]"]
 voir:
+  - ["Ce que sont devenues ses recommandations", "/recommandations/"]
   - ["Un contrôle devenu réactif ?", "/analyses/controle-reactif/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
   - ["La Commission BIM", "/institutions/commission-bim/"]
@@ -55,6 +56,6 @@ Le contrôleur rend des comptes à des députés qui ont peu de temps pour les l
 
 Le Comité a un accès étendu aux dossiers belges. Il bute sur la [règle du tiers service](/menaces/allies/) quand l'information vient d'un partenaire étranger. Il demande aussi un accès complet aux données, aux modèles et aux journaux des outils d'intelligence artificielle que la réforme autoriserait.[@avis2026|p. 11]
 
-::: ombre Et le suivi des recommandations ?
-Nous n'avons pas trouvé de taux chiffré de mise en œuvre des recommandations du Comité. C'est l'indicateur qui dirait si le contrôle change quelque chose.
-:::
+## Est-il écouté ?
+
+Le Comité ne publie pas de taux de mise en œuvre de ses recommandations. C'est pourtant l'indicateur qui dirait si le contrôle change quelque chose. La dernière liste publiée compte 99 demandes encore ouvertes en 2017.[@cr2017|p. 128-152] Nous avons suivi [trente et une de ses recommandations](/recommandations/) depuis 1994. {% recoLettres "appliquee", true %} sont appliquées, avec un délai médian de {% recoNombre "mediane" %} ans.

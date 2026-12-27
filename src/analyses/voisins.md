@@ -1,6 +1,6 @@
 ---
 titre: "Les voisins font-ils mieux ?"
-ordre: 11
+ordre: 12
 chapo: "Comparer des services secrets est presque impossible. Comparer ce que leurs contrôleurs publient l'est beaucoup moins, et la Belgique n'a pas à rougir partout."
 voir:
   - ["Compter la surveillance", "/analyses/compter-la-surveillance/"]

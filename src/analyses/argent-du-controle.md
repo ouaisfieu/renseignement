@@ -1,6 +1,6 @@
 ---
 titre: "L'argent du contrôle"
-ordre: 7
+ordre: 8
 chapo: "La dotation du Comité R baisse de 20 % en 2026, alors que ses recours augmentent de 84 %. La réalité est moins simple, et le vrai problème viendra dans les budgets suivants."
 voir:
   - ["Le Comité R", "/institutions/comite-r/"]

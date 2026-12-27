@@ -1,0 +1,44 @@
+---
+layout: large.njk
+permalink: /recommandations/
+titre: "Ce que sont devenues les recommandations"
+chapo: "Le Comité R recommande, mais il ne peut presque rien imposer. Nous avons suivi trente et une de ses demandes d'un rapport à l'autre, de 1994 à 2026, pour voir lesquelles ont été entendues et en combien de temps."
+---
+<div class="large">
+<p>{% recoLettres "appliquee", true %} sont appliquées. Le délai médian est de {% recoNombre "mediane" %} ans, et le plus long de vingt. {% recoLettres "partielle", true %} n'ont reçu qu'une réponse partielle. Pour les {% recoLettres "attente" %} dernières, nous n'avons trouvé aucune suite publique. Celles qui restent ouvertes le sont depuis {% recoNombre "mediane-ouvertes" %} ans en médiane.</p>
+<p>La loi oblige le Comité à prévenir le Parlement quand une recommandation reste sans réponse « au terme d'un délai qu'il estime raisonnable ».[@cr2012|p. 3] La dernière liste complète qu'il ait publiée date de 2017 : <strong>99 recommandations</strong> des années 2006 à 2016, pas encore mises en œuvre.[@cr2017|p. 128-152] Une mise à jour jusqu'en 2021 a été préparée pour la Chambre,[@enq-attentats|p. 86] mais nous ne l'avons pas trouvée en ligne. En 2019, deux députés ont proposé d'obliger les ministres à tenir un tableau de bord permanent. La proposition n'a pas été retenue.[@cr2020|p. 162]</p>
+</div>
+<h2 id="delais">Trente ans de demandes</h2>
+<p class="large">Une barre va de la première demande à la réponse. Les points blancs sont les années où le Comité a répété sa demande. Les hachures indiquent une demande encore ouverte.</p>
+<fieldset class="filtres" data-filtre=".delais section, .reco">
+  <legend>Afficher</legend>
+  <button type="button" value="" aria-pressed="true">Tout</button>
+  {% for v, s in recommandations.statuts %}<button type="button" value="{{ v }}" aria-pressed="false">{{ s.nom }}</button>{% endfor %}
+</fieldset>
+{% recoFrise %}
+<p><a href="/donnees/recommandations.csv" download>Télécharger le tableau (CSV)</a></p>
+<h2 id="qui">Ce qui passe, ce qui bloque</h2>
+{% recoRepartition "groupe" %}
+{% recoRepartition "acteur" %}
+<aside class="strate strate--analyse large"><p class="strate-nom">Analyse <span>Les outils passent mieux que les garanties</span></p>
+<p>Quand le Comité demande un cadre ou un outil, il finit le plus souvent par l'obtenir. Quand il demande une règle qui protège les personnes ou organise un échange, la réponse est rare et souvent incomplète. Nous développons cette lecture, et ses limites, dans <a href="/analyses/recommandations-sans-reponse/">Quatre-vingt-dix-neuf demandes en suspens</a>.</p></aside>
+{% for cle, nom in recommandations.groupes %}
+<section class="recos"><h2 id="{{ cle }}">{{ nom }}</h2>
+{% for r in recommandations.liste | ou("groupe", cle) %}<article class="reco" id="{{ r.id }}" data-groupe="{{ r.statut }}">
+<h3>{{ r.titre }}</h3>
+<p class="reco-etat"><span class="verdict verdict--reco-{{ r.statut }}">{{ recommandations.statuts[r.statut].nom }}</span> {% if r.statut == "appliquee" %}Demandée en {{ r.depuis }}, appliquée en {{ r.fin }}{% else %}Demandée en {{ r.depuis }}, ouverte depuis {{ r | recoDelai(recommandations) }}{% endif %}</p>
+<p><strong>La demande</strong>, adressée {{ recommandations.acteurs[r.acteur] }}. {{ r.demande | md | safe }}</p>
+<p><strong>La suite.</strong> {{ r.suite | md | safe }}{% if r.lien %} <a href="{{ r.lien }}">Voir le contexte</a>{% endif %}</p>
+</article>
+{% endfor %}</section>
+{% endfor %}
+<h2 id="methode-suivi">Comment lire ce suivi</h2>
+<div class="large">
+<p>Le choix des trente et une demandes est le nôtre. Nous avons retenu celles qui touchent aux droits, aux pouvoirs ou à l'organisation des services, et dont la trace se suit dans plusieurs rapports. Nous avons lu pour cela les rapports annuels et les rapports d'enquête que le Comité publie sur son site. Les demandes techniques ou ponctuelles, bien plus nombreuses, n'y sont pas.</p>
+<ul>
+<li>L'année de départ est celle du premier rapport où nous avons trouvé la demande. Elle peut être plus ancienne.</li>
+<li>« Appliquée » veut dire que la mesure demandée existe. Cela ne dit pas qu'elle est suffisante.</li>
+<li>« Sans suite connue » veut dire que nous n'avons rien trouvé de public. Une mesure interne et secrète peut exister.</li>
+<li>Une loi votée après une recommandation ne l'a pas forcément été à cause d'elle.</li>
+</ul>
+</div>

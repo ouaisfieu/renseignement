@@ -60,6 +60,42 @@ cr2011:
   {titre: "Rapport d'activités 2011", editeur: "Comité permanent R", date: "2012", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2011.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
 cr2010:
   {titre: "Rapport d'activités 2010", editeur: "Comité permanent R", date: "2011", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2010.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr1995:
+  {titre: "Rapport d'activités 1995", editeur: "Comité permanent R", date: "1995", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1995_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr1996:
+  {titre: "Rapport d'activités 1996", editeur: "Comité permanent R", date: "1997", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1996_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr1997:
+  {titre: "Rapport d'activités 1997", editeur: "Comité permanent R", date: "1998", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1997_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2001:
+  {titre: "Rapport d'activités 2001", editeur: "Comité permanent R", date: "2002", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2001_FR.pdf", type: controle, acces: partiel, note: "Lu : les propositions de mesures."}
+cr2003:
+  {titre: "Rapport d'activités 2003", editeur: "Comité permanent R", date: "2004", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2003_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2005:
+  {titre: "Rapport d'activités 2005", editeur: "Comité permanent R", date: "2006", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2005_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2006:
+  {titre: "Rapport d'activités 2006", editeur: "Comité permanent R", date: "2007", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2006.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : les recommandations."}
+cr2007:
+  {titre: "Rapport d'activités 2007", editeur: "Comité permanent R", date: "2008", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2007.pdf", type: controle, acces: partiel, note: "Lu : le suivi des recommandations."}
+cr2008:
+  {titre: "Rapport d'activités 2008", editeur: "Comité permanent R", date: "2009", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2008.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : les recommandations."}
+cr2009:
+  {titre: "Rapport d'activités 2009", editeur: "Comité permanent R", date: "2010", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2009.pdf", type: controle, acces: partiel, note: "Lu : les recommandations."}
+enq-108:
+  {titre: "Ratification de la Convention 108+, rapport d'enquête 2023.300", editeur: "Comité permanent R", date: "2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/2023.300%20-%20Ratification%20de%20la%20Convention%20108+.pdf", type: controle, acces: lu}
+enq-tirlemont:
+  {titre: "La position d'information des services de renseignement sur l'agression d'un opposant politique, enquête 2025.320", editeur: "Comité permanent R/I", date: "15 juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/FR-TO-2025.320-TIENEN-UNCLASS.pdf", type: controle, acces: lu, note: "Version déclassifiée. La chronologie des informations reçues par les services reste secrète."}
+enq-cyber:
+  {titre: "La cybercapacité au sein du service de renseignement militaire, enquête 2025.317", editeur: "Comité permanent R/I", date: "5 février 2026", url: "https://comiteri.be/images/pdf/onderzoeksverslagen/UNCLASS%20RAPPORT%20FINAL%20CYBER.pdf", type: controle, acces: partiel, note: "Version déclassifiée."}
+enq-mandataires:
+  {titre: "La collecte d'informations sur des mandataires politiques, enquête 2024.313", editeur: "Comité permanent R", date: "2024", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202024.313%20-%20Rapport%20definitif%20FR%20UNCLASS.pdf", type: controle, acces: lu, note: "Version déclassifiée."}
+enq-fonds:
+  {titre: "Suivi des recommandations sur les fonds spéciaux, enquête 2020.280", editeur: "Comité permanent R", date: "31 janvier 2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202020%20280%20Fonds%20sp%C3%A9ciaux%20-%20UNCLASS%20FR.pdf", type: controle, acces: partiel, note: "Version déclassifiée."}
+enq-attentats:
+  {titre: "Le suivi des recommandations de la commission d'enquête sur les attentats, enquête 2022.294", editeur: "Comité permanent R", date: "2022", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Eindrapport_FR_Notitienummer_2022_294.pdf", type: controle, acces: partiel}
+enq-entrave:
+  {titre: "Analyse juridique de la « disruption » par les services de renseignement, rapport 2022.295", editeur: "Comité permanent R", date: "20 janvier 2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202022%20295%20Disruption%20-%20rapport%20FR%2020.01.2023.pdf", type: controle, acces: lu}
+enq-prisons:
+  {titre: "Le suivi des détenus condamnés pour terrorisme ou radicalisés, pendant et après leur détention, enquête 2019.273", editeur: "Comité permanent R", date: "31 mai 2022", url: "https://www.comiteri.be/images/pdf/eigen_publicaties/TERRO%20PRISON%20UNCLASS_FR.pdf", type: controle, acces: partiel}
 tib2025:
   {titre: "AIVD en MIVD gaan te ver (rapport annuel 2025 de la TIB)", editeur: "Security.NL", date: "14 avril 2026", url: "https://www.security.nl/posting/932617/Toetsingscommissie+Inzet+Bevoegdheden%3A+AIVD+en+MIVD+gaan+te+ver", type: presse, langue: nl, acces: lu}
 ctivd2025:
@@ -171,6 +207,12 @@ cm-loi:
   {titre: "Mise à jour de la loi organique des services de renseignement et de sécurité", editeur: "news.belgium.be", date: "24 avril 2026", url: "https://news.belgium.be/fr/mise-jour-de-la-loi-organique-des-services-de-renseignement-et-de-securite", type: gouvernement, acces: lu}
 vsse-cadre:
   {titre: "Le cadre légal", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/le-cadre-legal", type: service, acces: lu}
+statut-2024:
+  {titre: "Statut unifié pour le personnel des services de renseignement et de sécurité", editeur: "Conseil des ministres", date: "17 mai 2024", url: "https://news.belgium.be/fr/statut-unifie-pour-le-personnel-des-services-de-renseignement-et-de-securite", type: gouvernement, acces: lu}
+statut-2026:
+  {titre: "Statut du personnel de la Sûreté de l'État", editeur: "Conseil des ministres", date: "18 juillet 2026", url: "https://news.belgium.be/fr/node/44358/pdf", type: gouvernement, acces: lu}
+police-vsse2020:
+  {titre: "La Police fédérale et la Sûreté de l'État signent un protocole de coopération relatif à l'échange international", editeur: "Police fédérale", date: "10 septembre 2020", url: "https://www.police.be/5998/fr/node/25834", type: gouvernement, acces: lu}
 
 # --- Presse et analyses
 lalibre-ocam2015:
@@ -261,3 +303,5 @@ wiki-staybehind:
   {titre: "Stay-behind en Belgique", editeur: "Wikipédia", date: "consulté en 2025", url: "https://fr.wikipedia.org/wiki/Stay-behind_en_Belgique", type: reference, acces: lu, note: "Source secondaire, utilisée pour une synthèse du rapport du Sénat de 1991."}
 wiki-2026:
   {titre: "2026 in Belgium", editeur: "Wikipédia", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/2026_in_Belgium", type: reference, langue: en, acces: lu, note: "Source secondaire, utilisée comme index de presse."}
+lalibre-accord2016:
+  {titre: "Un besoin urgent d'un accord entre la police et la Sûreté de l'État", editeur: "La Libre", date: "18 novembre 2016", url: "https://www.lalibre.be/belgique/2016/11/18/un-besoin-urgent-dun-accord-entre-la-police-et-la-surete-de-letat-Y5YUSICHFNFJROJANLCFO5HK2Y/", type: presse, acces: lu}

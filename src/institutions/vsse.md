@@ -67,7 +67,7 @@ Sur 6 005 notes sortantes, 3 939 partent à l'étranger, soit 65,6 %. Deux notes
 
 La législature précédente finançait des recrutements. L'actuelle finance des outils : le rapport 2025 annonce la première désignation d'un *Chief Technology Officer* et des moyens venus de la provision interdépartementale pour étendre la collecte et le traitement de données.[@ir2025|p. 35] Le 28 novembre 2025, le Conseil des ministres a approuvé un marché public pour un outil d'interception des communications.[@cm-outil] La ministre de la Justice a présenté l'achat en rappelant le contrôle de trois magistrats et en annonçant un budget en hausse de 10 %, sans préciser la base de calcul.[@verlinden-outil]
 
-L'autre changement est doctrinal. Le rapport 2025 décrit une mission qui consiste à analyser les menaces mais aussi à les « entraver activement ».[@ir2025|p. 5 et 37] La loi ne le prévoit pas encore : c'est l'objet de la [réforme de 2026](/droit/reforme-2026/), en suspens depuis la chute du gouvernement.
+L'autre changement est doctrinal. Le rapport 2025 décrit une mission qui consiste à analyser les menaces mais aussi à les « entraver activement ».[@ir2025|p. 5 et 37] La loi ne le prévoit pas : c'est l'objet de la [réforme de 2026](/droit/reforme-2026/), en suspens depuis la chute du gouvernement. La pratique, elle, [existe depuis 2018](/analyses/savoir-ou-agir/), sur la base de notes internes.[@enq-entrave|p. 4]
 
 ::: ombre Ce que nous n'avons pas trouvé
 Le budget réalisé en 2018, le coût de l'outil d'interception, l'effectif de fin 2025, la part des postes techniques et le montant reçu de la provision interdépartementale.

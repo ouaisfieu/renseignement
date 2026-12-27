@@ -1,0 +1,330 @@
+# Une entrée par recommandation du Comité R.
+# depuis : année du premier rapport où nous l'avons trouvée ; rappels : autres rapports qui la répètent (liste non exhaustive)
+# statut : appliquee (fin = année de la mise en œuvre), partielle (fin = année de la première réponse), attente (rien trouvé)
+# acteur : loi (Parlement), gouvernement (ministres, Conseil national de sécurité), services
+fin_periode: 2026
+statuts:
+  appliquee: {nom: "Appliquée", pluriel: "Appliquées"}
+  partielle: {nom: "En partie", pluriel: "En partie"}
+  attente: {nom: "Sans suite connue", pluriel: "Sans suite connue"}
+acteurs: {loi: "au Parlement", gouvernement: "au gouvernement", services: "aux services"}
+groupes:
+  cadre: "Donner un cadre légal"
+  personnes: "Protéger les personnes"
+  cooperer: "Organiser les échanges"
+  proteger: "Protéger l'économie et les réseaux"
+  gerer: "Gérer les services"
+liste:
+  - id: loi-organique
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Donner une loi aux services de renseignement"
+    depuis: 1994
+    fin: 1998
+    demande: "Dès son premier rapport, le Comité insiste sur « l'absolue nécessité » d'ancrer les services dans une loi.[@cr2006|p. 2] La Sûreté de l'État existe alors depuis plus de cent soixante ans.[@vsse-histoire]"
+    suite: "Loi organique du 30 novembre 1998."
+  - id: habilitations
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Régler par la loi les habilitations de sécurité, avec un recours"
+    depuis: 1995
+    rappels: [1998]
+    fin: 1998
+    demande: "Des citoyens sont écartés d'un emploi sur la base de directives internes. « Ce problème doit d'urgence être réglé par une base légale. »[@cr1995|p. 125 du PDF]"
+    suite: "Deux lois du 11 décembre 1998, l'une sur la procédure, l'autre sur l'organe de recours.[@cr2006|p. 2-3]"
+  - id: methodes
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Autoriser et encadrer les écoutes et les méthodes intrusives"
+    depuis: 1996
+    rappels: [1997, 2001, 2006]
+    fin: 2010
+    demande: "Les services n'ont « aucune possibilité de procéder légalement à des écoutes ». Le Comité approuve l'idée de les y autoriser, à condition de « garanties rigoureuses ».[@cr1996|p. 212 du PDF] Il le répète en 2001 et en 2006.[@cr2001|p. 201] [@cr2006|p. 129]"
+    suite: "Loi du 4 février 2010, en vigueur le 1er septembre.[@cr2010|p. 2]"
+    lien: /droit/methodes/
+  - id: informateurs
+    groupe: cadre
+    acteur: loi
+    statut: partielle
+    titre: "Une loi sur les informateurs"
+    depuis: 1997
+    rappels: [2001, 2006, 2009, 2017]
+    fin: 2022
+    demande: "Recrutement, limites, infractions tolérées, protection : le Comité demande une loi dès 1997.[@cr1997|p. 163 du PDF] En 2009, il ajoute les civils que l'on envoie infiltrer un groupe.[@cr2009|p. 84-86] La demande figure encore dans sa liste de 2017.[@cr2017|p. 131]"
+    suite: "Des notes internes ont suivi.[@cr2015|p. 3-4] Une loi du 14 juillet 2022 règle les infractions commises par les sources.[@cr2022|p. 86] L'infiltration civile n'a toujours pas de régime propre. En 2026, le Comité demande en plus d'interdire la provocation.[@avis2026|p. 14-15]"
+  - id: services-etrangers
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Surveiller les services étrangers actifs en Belgique"
+    depuis: 2006
+    rappels: [2008, 2011, 2012, 2014]
+    fin: 2016
+    demande: "Aucune loi ne charge la Sûreté ou le SGRS de suivre les services étrangers sur le sol belge, amis compris. Le Comité le relève après l'affaire des vols de la CIA.[@cr2006|p. 128] Il le rappelle en 2011 et en 2012.[@cr2011|p. 112] [@cr2012|p. 3]"
+    suite: "Loi du 29 janvier 2016.[@cr2016|p. 177] Elle impose aussi aux deux services un accord pour se répartir la tâche. Le Comité ne le trouve ni en 2019,[@cr2019|p. 25] ni en juin 2026.[@enq-tirlemont|p. 23]"
+    lien: /menaces/allies/
+  - id: methodes-etranger
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Trancher sur l'usage des méthodes à l'étranger"
+    depuis: 2013
+    rappels: [2014, 2016]
+    fin: 2017
+    demande: "Les méthodes particulières s'arrêtent à la frontière, même pour des Belges partis combattre en Syrie. Le Comité demande au législateur d'ouvrir le débat.[@cr2016|p. 172]"
+    suite: "Loi du 30 mars 2017."
+  - id: cartes-prepayees
+    groupe: cadre
+    acteur: loi
+    statut: appliquee
+    titre: "Régler le cas des cartes téléphoniques anonymes"
+    depuis: 2016
+    fin: 2016
+    demande: "Après l'attentat manqué du Thalys, le Comité cite les cartes prépayées anonymes parmi les obstacles concrets.[@cr2016|p. 173]"
+    suite: "Réglé dans l'année.[@cr2016|p. 173] C'est la réponse la plus rapide de cette liste."
+  - id: dossier-personnel
+    groupe: personnes
+    acteur: loi
+    statut: partielle
+    titre: "Permettre à une personne lésée de consulter son dossier"
+    depuis: 1997
+    rappels: [2001, 2006]
+    fin: 2018
+    demande: "Celui qui subit un préjudice vraisemblable devrait pouvoir consulter les informations qui le concernent. Et le refus ne devrait pas dépendre du seul service.[@cr1997|p. 263 et 272 du PDF] [@cr2006|p. 4]"
+    suite: "L'accès reste indirect. Depuis la loi de 2018 sur les données, le Comité vérifie à la place du citoyen et lui répond seulement que « les vérifications nécessaires ont été effectuées ».[@cr2018|p. 82 et 86]"
+    lien: /droit/notification/
+  - id: anciens-agents
+    groupe: personnes
+    acteur: loi
+    statut: appliquee
+    titre: "Entendre les anciens agents sous serment"
+    depuis: 2009
+    fin: 2011
+    demande: "Dans l'enquête sur le dossier de Bonvoisin, le Comité ne peut contraindre que les agents en fonction.[@cr2009|p. 88]"
+    suite: "Loi du 9 février 2011.[@cr2010|p. 2-3]"
+  - id: destruction-dossiers
+    groupe: personnes
+    acteur: gouvernement
+    statut: appliquee
+    titre: "Fixer quand un dossier doit être détruit"
+    depuis: 2008
+    rappels: [2013]
+    fin: 2016
+    demande: "La loi de 1998 interdit de garder des données sans limite de temps, mais renvoie les délais à un arrêté. En 2008, il n'existe pas. Le Comité « insiste ».[@cr2008|p. 30 et 107]"
+    suite: "Arrêté royal du 3 juillet 2016,[@cr2016|p. 178] dix-huit ans après la loi qu'il exécute."
+  - id: mandataires
+    groupe: personnes
+    acteur: services
+    statut: appliquee
+    titre: "Des règles claires pour les dossiers sur des élus"
+    depuis: 2008
+    rappels: [2013, 2021]
+    fin: 2022
+    demande: "Quand un service peut-il collecter des données sur un élu, et qui doit le savoir ? Le Comité demande des directives écrites aux deux services.[@cr2008|p. 106-107] [@cr2013|p. 112] En 2021, il « réitère avec insistance » sa demande au SGRS.[@cr2021|p. 194]"
+    suite: "La Sûreté applique une instruction depuis le 1er janvier 2018,[@cr2018|p. 70-71] le SGRS depuis le 1er janvier 2022. Leurs règles sont alignées depuis janvier 2024.[@enq-mandataires|p. 6-8] Il reste deux trous. Le SGRS n'envoie pas au Comité l'aperçu trimestriel promis,[@enq-mandataires|p. 9] et la loi elle-même ne prévoit aucune protection propre aux élus.[@cri2025|p. 42]"
+    lien: /institutions/comite-r/
+  - id: avertir
+    groupe: personnes
+    acteur: gouvernement
+    statut: attente
+    titre: "Dire quand il faut avertir une personne menacée"
+    depuis: 2012
+    rappels: [2021, 2026]
+    demande: "La loi permet aux services de prévenir quelqu'un qui est menacé. Elle ne dit pas quand. En 2012, le Comité veut des critères « d'ici fin 2013 ».[@cr2012|p. 94] En 2021, il demande une directive du Conseil national de sécurité dans les six mois.[@cr2021|p. 193]"
+    suite: "En mars 2025, la Sûreté annonce un projet pour l'année. En août, un opposant congolais est agressé à Tirlemont, sans avoir été prévenu. En juin 2026, le texte n'existe toujours pas, et le Comité le demande une fois de plus.[@enq-tirlemont|p. 22 et 25]"
+    lien: /affaires/tirlemont/
+  - id: classification
+    groupe: personnes
+    acteur: loi
+    statut: partielle
+    titre: "Pouvoir corriger une classification abusive"
+    depuis: 2006
+    rappels: [2008, 2017]
+    fin: 2023
+    demande: "Un service qui classe un document à tort échappe à la critique publique. Le Comité demande qu'une autre autorité puisse lever le secret.[@cr2006|p. 133] [@cr2008|p. 107-108] [@cr2017|p. 129]"
+    suite: "Une loi du 7 avril 2023 impose une révision périodique, éventuellement sur ordre d'un organe de contrôle. Trois ans plus tard, aucun organe n'a été désigné.[@avis2026|p. 43-44]"
+    lien: /analyses/opacite-ou-dispersion/
+  - id: identifications
+    groupe: personnes
+    acteur: services
+    statut: attente
+    titre: "Dire pourquoi l'on identifie des milliers d'abonnés"
+    depuis: 2017
+    rappels: [2018, 2020, 2022]
+    demande: "Depuis 2016, identifier l'abonné d'un numéro ne demande plus d'autorisation particulière, et le nombre a explosé. Le Comité veut savoir quelles menaces le justifient et si des services étrangers sont derrière.[@cr2017|p. 103]"
+    suite: "En 2018, aucune réponse du SGRS, « aucune réponse adéquate » de la Sûreté.[@cr2018|p. 61] Le Comité ne reçoit que le nombre, alors que la loi prévoit une liste.[@cr2018|p. 43 et 52] [@cr2022|p. 82]"
+    lien: /analyses/bond-de-2016/
+  - id: convention-108
+    groupe: personnes
+    acteur: loi
+    statut: attente
+    titre: "Ratifier la Convention 108+ sur les données"
+    depuis: 2023
+    demande: "C'est le seul traité sur la protection des données qui couvre la sécurité nationale. La Belgique l'a signé le 10 octobre 2018.[@cr2020|p. 122] En 2023, le Comité invite les ministres à le ratifier.[@enq-108|conclusion] [@cr2023|p. 1-2]"
+    suite: "Nous n'avons trouvé aucune loi d'assentiment. En 2024, le Comité notait que cette ratification ne semblait pas être une priorité pour la plupart des pays qu'il rencontre.[@cr2024|p. 32]"
+  - id: donnees-etranger
+    groupe: cooperer
+    acteur: gouvernement
+    statut: partielle
+    titre: "Fixer les règles d'envoi de données à l'étranger"
+    depuis: 2001
+    rappels: [2003, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2019]
+    fin: 2016
+    demande: "La loi de 1998 charge les ministres de définir les conditions de la coopération avec les services étrangers. En 2001, rien n'est fait.[@cr2001|p. 201-202] Le Comité le répète presque chaque année. En 2009, l'absence de directive rend ces envois « légalement discutable[s] »,[@cr2009|p. 4] en 2015 elle n'est « plus acceptable ».[@cr2015|p. 5]"
+    suite: "Une directive existe depuis le 26 septembre 2016. Elle est confidentielle, et le Comité juge que l'envoi de données personnelles y est traité « très sommairement ».[@cr2017|p. 129] Elle ne dit pas si un ministre doit donner son accord.[@cr2022|p. 26]"
+    lien: /menaces/allies/
+  - id: directives
+    groupe: cooperer
+    acteur: loi
+    statut: partielle
+    titre: "Communiquer au contrôleur les directives des ministres"
+    depuis: 2005
+    rappels: [2006, 2007, 2008]
+    fin: 2010
+    demande: "Le Comité vérifie que les services respectent des directives qu'on ne lui montre pas.[@cr2005|p. 19 du PDF] [@cr2006|p. 132]"
+    suite: "Depuis 2010, il peut les demander en motivant sa demande. C'est l'autorité concernée qui juge s'il est pertinent de les donner.[@cr2010|p. 5]"
+  - id: accord-police
+    groupe: cooperer
+    acteur: services
+    statut: partielle
+    titre: "Un accord entre le renseignement et la police"
+    depuis: 2005
+    rappels: [2006, 2007, 2009, 2011, 2014, 2015, 2017]
+    fin: 2020
+    demande: "En 2005, le protocole en préparation n'est « toujours pas finalisé ».[@cr2005|p. 19 du PDF] En 2011, son absence est « sans aucun doute une défaillance dans notre système de sécurité ».[@cr2011|p. 112]"
+    suite: "Après les attentats de 2016, le ministre de la Justice renvoyait à d'autres textes, comme la banque de données commune et une circulaire.[@lalibre-accord2016] Le 10 septembre 2020, la police fédérale et la Sûreté ont signé un protocole. Il ne porte que sur les officiers de liaison à l'étranger.[@police-vsse2020] Un autre accord règle l'usage du système d'information Schengen depuis 2019.[@enq-attentats|p. 28] Nous n'avons pas trouvé d'accord général."
+  - id: prisons
+    groupe: cooperer
+    acteur: services
+    statut: appliquee
+    titre: "Un nouveau protocole avec les prisons"
+    depuis: 2016
+    rappels: [2022]
+    fin: 2022
+    demande: "Le protocole entre la Sûreté et les établissements pénitentiaires est « dépassé ».[@cr2016|p. 174] Six ans plus tard, un nouveau texte est toujours en discussion. Le Comité le veut avant la fin de 2022.[@enq-prisons|p. 15 et 35]"
+    suite: "Dans son rapport 2021-2022, la Sûreté cite un accord qui règle la circulation de l'information avec les prisons.[@ir2022|p. 4] Elle n'en donne pas la date. Nous supposons qu'il s'agit du nouveau texte."
+  - id: institutions-ue
+    groupe: cooperer
+    acteur: services
+    statut: attente
+    titre: "Un accord avec les institutions européennes"
+    depuis: 2010
+    rappels: [2017]
+    demande: "Des micros avaient été découverts en 2003 dans le bâtiment du Conseil à Bruxelles. Le Comité en tire une recommandation : un protocole entre la Sûreté et les institutions européennes.[@cr2010|p. 102] Elle figure encore dans la liste de 2017.[@cr2017|p. 144]"
+    suite: "La Sûreté avait écrit au Conseil et à la Commission. Ni l'un ni l'autre n'a donné suite.[@cr2010|p. 102]"
+  - id: pse
+    groupe: proteger
+    acteur: gouvernement
+    statut: appliquee
+    titre: "Définir le potentiel économique à protéger"
+    depuis: 2001
+    rappels: [2003]
+    fin: 2007
+    demande: "La loi de 1998 charge la Sûreté de protéger le « potentiel scientifique et économique », dans une définition que les ministres doivent donner. En 2001, ils ne l'ont pas fait.[@cr2001|p. 202]"
+    suite: "Définition approuvée, « finalement », selon le rapport 2007.[@cr2007|p. 3]"
+  - id: investissements
+    groupe: proteger
+    acteur: loi
+    statut: appliquee
+    titre: "Filtrer les investissements étrangers"
+    depuis: 2003
+    rappels: [2008, 2017]
+    fin: 2023
+    demande: "Le Comité propose un mécanisme de contrôle dans les secteurs stratégiques, « à l'instar de l'exemple français », et veut y associer la Sûreté.[@cr2003|p. 143 du PDF] [@cr2017|p. 131]"
+    suite: "Le comité de filtrage fonctionne depuis le 1er juillet 2023. La Sûreté y rend un avis.[@cr2023|p. 21]"
+    lien: /institutions/filtrage-investissements/
+  - id: cyber-agence
+    groupe: proteger
+    acteur: gouvernement
+    statut: appliquee
+    titre: "Créer une agence de cybersécurité"
+    depuis: 2011
+    fin: 2014
+    demande: "Il est « indispensable » de créer une agence capable de coordonner la sécurité de l'information.[@cr2011|p. 109]"
+    suite: "Le Centre pour la cybersécurité Belgique est créé fin 2014,[@cr2014|p. 2] un an après la révélation du piratage de Belgacom."
+    lien: /institutions/cyber-ccb/
+  - id: cyber-riposte
+    groupe: proteger
+    acteur: loi
+    statut: partielle
+    titre: "Défendre d'autres réseaux que ceux de l'armée"
+    depuis: 2011
+    rappels: [2017]
+    fin: 2022
+    demande: "Le SGRS peut neutraliser une cyberattaque et riposter, mais seulement si elle vise la Défense. Le Comité demande la même possibilité pour les autres services publics et les infrastructures critiques.[@cr2011|p. 109] [@cr2017|p. 131]"
+    suite: "Depuis 2022, le SGRS peut aussi agir sur d'autres réseaux, mais seulement « dans le cadre d'une crise nationale de cybersécurité ».[@cr2022|p. 62] [@enq-cyber|p. 30] L'avant-projet de 2026 va beaucoup plus loin, au-delà de la « simple contre-attaque ». Le Comité demande des limites plus nettes.[@avis2026|p. 32]"
+    lien: /droit/reforme-2026/
+  - id: pes-plateforme
+    groupe: proteger
+    acteur: gouvernement
+    statut: appliquee
+    titre: "Une plateforme commune sur l'espionnage économique"
+    depuis: 2016
+    fin: 2020
+    demande: "Après les révélations d'Edward Snowden, le Comité veut réunir services, régions, entreprises et chercheurs.[@cr2016|p. 173]"
+    suite: "Une plateforme de coordination existe, présidée par la Sûreté. Le Centre pour la cybersécurité y participe depuis décembre 2020.[@cr2022|p. 25]"
+  - id: rapport-annuel
+    groupe: gerer
+    acteur: services
+    statut: appliquee
+    titre: "Publier un rapport annuel"
+    depuis: 1997
+    rappels: [1998, 2006]
+    fin: 2009
+    demande: "Les Néerlandais le font, ce qui « donnerait une plus grande transparence ».[@cr1997|p. 45 du PDF]"
+    suite: "La Sûreté rédige son premier rapport en 2009, « pour la première fois de son existence ».[@cr2009|p. 3]"
+    lien: /institutions/vsse/
+  - id: suppleants-bim
+    groupe: gerer
+    acteur: gouvernement
+    statut: appliquee
+    titre: "Nommer des suppléants à la Commission BIM"
+    depuis: 2011
+    fin: 2012
+    demande: "Trois magistrats autorisent les méthodes, et personne ne les remplace pendant les congés.[@cr2011|p. 108]"
+    suite: "Arrêté royal du 20 septembre 2012.[@cr2012|p. 2]"
+    lien: /institutions/commission-bim/
+  - id: statut-personnel
+    groupe: gerer
+    acteur: gouvernement
+    statut: partielle
+    titre: "Un statut unique pour le personnel"
+    depuis: 2009
+    rappels: [2011, 2017, 2022]
+    fin: 2024
+    demande: "Agents de terrain, analystes, civils et militaires ont des carrières différentes pour un même métier.[@cr2009|p. 17] [@cr2011|p. 106]"
+    suite: "Un premier projet d'arrêté passe en Conseil des ministres le 17 mai 2024, pour la Sûreté d'abord.[@statut-2024] Un nouveau projet y revient le 18 juillet 2026 et part au Conseil d'État.[@statut-2026]"
+  - id: bases-sgrs
+    groupe: gerer
+    acteur: services
+    statut: partielle
+    titre: "Mettre de l'ordre dans les bases de données du SGRS"
+    depuis: 2005
+    rappels: [2008, 2010, 2011, 2015, 2016, 2017, 2021, 2026]
+    fin: 2022
+    demande: "Des « carences persistantes », signalées dès novembre 2005.[@cr2015|p. 6] Elles reviennent dans l'enquête sur l'affaire Conings.[@cr2021|p. 36-49]"
+    suite: "« Progrès insuffisants » en 2022, « en l'absence d'un système informatique intégral unique ».[@cr2022|p. 25] En juin 2026, le même constat « doit malheureusement à nouveau être posé », « plus de vingt ans plus tard ».[@enq-tirlemont|p. 13]"
+    lien: /affaires/tirlemont/
+  - id: fonds-speciaux
+    groupe: gerer
+    acteur: gouvernement
+    statut: partielle
+    titre: "Contrôler les fonds secrets"
+    depuis: 2015
+    rappels: [2017]
+    fin: 2018
+    demande: "Une partie du budget des services échappe aux règles ordinaires. Le Comité demande un cadre légal précis et le même contrôle externe pour les deux services.[@cr2015|p. 102]"
+    suite: "La Cour des comptes contrôle les fonds de la Sûreté depuis 2018 et ceux du SGRS depuis 2020.[@cr2023|p. 1] Le Comité salue des « progrès évidents » et ne trouve aucun indice de détournement. Mais aucun texte ne dit à quoi ces fonds peuvent servir, et ceux du SGRS n'apparaissent pas dans le budget voté par la Chambre.[@enq-fonds|p. 9, 14 et 19]"
+    lien: /analyses/argent-de-la-surete/
+  - id: deontologie
+    groupe: gerer
+    acteur: services
+    statut: attente
+    titre: "Un code de déontologie à la Sûreté"
+    depuis: 2011
+    rappels: [2015, 2017]
+    demande: "Un arrêté royal de 2006 le prévoit. Le Comité demande qu'il soit écrit et soumis au ministre.[@cr2011|p. 113] [@cr2015|p. 103-104] [@cr2017|p. 143]"
+    suite: "Nous n'avons trouvé aucune trace publique de son adoption."

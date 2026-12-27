@@ -1,14 +1,40 @@
 ---
 titre: "Savoir ou agir ? L'entrave"
-ordre: 8
-chapo: "Un service de renseignement informe ceux qui décident. La réforme de 2026 veut qu'il puisse agir lui-même. Le mot choisi, « entraver », est vague, et c'est là que se joue l'essentiel."
+ordre: 9
+chapo: "Un service de renseignement informe ceux qui décident. La réforme de 2026 veut inscrire dans la loi qu'il peut aussi agir. Il s'y autorise déjà depuis 2018, sans base légale selon son contrôleur."
 voir:
   - ["La réforme de 2026", "/droit/reforme-2026/"]
   - ["Russie", "/menaces/russie/"]
 ---
-## Le changement
+## Le changement annoncé
 
-Jusqu'ici, pour empêcher quelque chose, la Sûreté devait passer par d'autres : la police, un juge, un ministre. L'avant-projet ajoute à ses missions « la possibilité d'entraver une menace ».[@ir2025|p. 37] La presse parle de « neutraliser ».[@ba-neutraliser]
+La loi donne à la Sûreté une mission : rechercher, analyser et traiter le renseignement. Pour empêcher quelque chose, elle doit en principe passer par d'autres, comme la police, un juge ou un ministre. L'avant-projet ajoute à ses missions « la possibilité d'entraver une menace ».[@ir2025|p. 37] La presse parle de « neutraliser ».[@ba-neutraliser]
+
+## Une pratique plus ancienne que la réforme
+
+Ce pouvoir est souvent présenté comme nouveau, et ce site l'a d'abord fait aussi. Il ne l'est pas. Un rapport juridique du Comité R, de janvier 2023, raconte comment il est né.[@enq-entrave]
+
+La Sûreté distingue deux façons d'entraver. L'entrave **secondaire** consiste à informer un partenaire, qui agit avec ses propres pouvoirs : l'Office des étrangers pour l'accès au territoire, un gouverneur pour le port d'armes. L'entrave **primaire** est celle qu'elle mène seule, par exemple en allant parler à une personne ou à son patron.[@enq-entrave|p. 6 et 11-12]
+
+| Date | Ce qui se passe |
+|---|---|
+| Août 2016 | Après les attentats, la Sûreté demande aux députés un rôle plus actif.[@enq-entrave|p. 3] |
+| Juin 2017 | La commission d'enquête approuve, à condition qu'une loi fixe les conditions et le contrôle.[@enq-entrave|p. 4-5] |
+| Novembre 2018 | Aucune loi n'a suivi. Une note interne organise l'entrave, avec une « boîte à outils » classifiée.[@enq-entrave|p. 4 et 16] |
+| Juin 2020 | La note est mise à jour.[@enq-entrave|p. 16] |
+| Août 2022 | La Sûreté écrit au Comité : « Nous ne demandons pas de modification de la loi. »[@enq-entrave|p. 12] |
+| Janvier 2023 | Le Comité répond que l'entrave primaire « n'a aucun fondement » dans la loi.[@enq-entrave|p. 10] |
+| Avril 2026 | Le gouvernement approuve un avant-projet qui la prévoit.[@cm-avril2026] |
+
+Sans loi, notait le Comité, le service détermine seul ce qui est une menace, quand agir et par quel moyen, sans condition générale d'application.[@enq-entrave|p. 22] Il existe tout de même une procédure : un formulaire motivé, une évaluation par le service juridique, une décision de l'administrateur général.[@enq-entrave|p. 16 et 18]
+
+::: analyse La réforme n'ouvre pas une porte, elle la régularise
+Cela change la discussion. Le gouvernement présente l'entrave comme une adaptation à des menaces nouvelles. C'est aussi la mise en ordre d'une pratique vieille de huit ans, que le contrôleur juge sans fondement légal. Le Parlement ne devrait donc pas seulement demander ce que le service pourra faire. Il devrait demander ce qu'il a déjà fait.
+:::
+
+::: ombre Combien d'entraves, et contre qui ?
+Le rapport de 2023 ne donne aucun nombre. Le Comité précise qu'il n'a « pas examiné » comment le service met sa théorie en pratique.[@cr2022|p. 60] Nous n'avons trouvé aucun chiffre dans ses rapports suivants, ni dans ceux de la Sûreté. Pourtant chaque entrave primaire donne lieu à un formulaire, soumis à l'administrateur général. Le compte est donc possible.
+:::
 
 ## De quoi parle-t-on concrètement ?
 
@@ -22,8 +48,8 @@ Ces exemples ont un point commun : ils agissent sur l'esprit de la cible. Faire 
 
 | Acte possible | Gravité | Alternative existante en Belgique |
 |---|---|---|
-| Prévenir une personne qu'elle est approchée | Faible | Déjà pratiqué |
-| Faire savoir à un agent qu'il est repéré | Faible | Zone grise |
+| Prévenir une personne qu'elle est approchée | Faible | Oui, la loi permet d'informer une personne menacée[@enq-tirlemont|p. 22] |
+| Faire savoir à un agent qu'il est repéré | Faible | Prévu par des notes internes, sans base légale selon le Comité R[@enq-entrave|p. 11-12] |
 | Refuser un visa, retirer une accréditation | Moyenne | Oui, par le ministre compétent |
 | Couper un serveur utilisé pour une attaque | Élevée | Non, sauf enquête pénale |
 | Saboter du matériel, tromper une cible | Très élevée | Non |
