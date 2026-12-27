@@ -1,0 +1,24 @@
+{
+  "name": "renseignement-belge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Le renseignement et le contre-espionnage en Belgique, pièces à l'appui. Site statique entièrement sourcé.",
+  "type": "module",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "rm -rf _site && eleventy && pagefind --site _site --silent",
+    "verifier": "node scripts/verifier.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@fontsource-variable/archivo": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.1",
+    "js-yaml": "^5.6.1",
+    "markdown-it": "^15.2.2",
+    "markdown-it-container": "^4.0.0",
+    "pagefind": "^1.6.0"
+  }
+}

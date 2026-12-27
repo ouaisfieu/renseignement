@@ -1,0 +1,10 @@
+---
+layout: large.njk
+permalink: /zones-d-ombre/
+titre: "Ce qu'on ne sait pas"
+chapo: "Des questions précises, avec la personne ou l'institution qui a la réponse et un moyen de l'obtenir. Elles sont libres d'emploi pour un député, un journaliste ou un chercheur."
+---
+<ol class="frise">
+{% for z in zones %}<li><p class="quand">Réponse chez :<br>{{ z.qui }}</p><div><h2>{{ z.question }}</h2><p>{{ z.pourquoi }}</p><p><strong>Comment l'obtenir.</strong> {{ z.piste }} <a href="{{ z.lien }}">Voir le contexte</a></p></div></li>
+{% endfor %}
+</ol>

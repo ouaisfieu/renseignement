@@ -1,0 +1,7 @@
+---
+pagination: {data: graphiques, size: 1, resolve: keys, alias: id}
+permalink: "/donnees/{{ id }}.csv"
+eleventyExcludeFromCollections: true
+layout: false
+---
+{{ graphiques[id] | csv | safe }}

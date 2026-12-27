@@ -1,0 +1,8 @@
+---
+layout: large.njk
+permalink: /donnees/
+titre: "Données"
+chapo: "Toutes les séries utilisées sur ce site, avec leur source et leurs limites. Chacune se télécharge en CSV."
+---
+<p>Le corpus entier (sources, chronologie, glossaire, séries, contrôle des documents) est aussi disponible en un seul fichier : <a href="/donnees/corpus.json" download>corpus.json</a>. Les données sont réutilisables librement ; merci de citer la source d'origine avant ce site.</p>
+{% for id, g in graphiques %}{% graphique id %}{% endfor %}

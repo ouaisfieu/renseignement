@@ -1,0 +1,11 @@
+{% extends "base.njk" %}
+{% block contenu %}
+<div class="page page--large" data-pagefind-body>
+  <header class="page-tete">
+    <h1>{{ titre }}</h1>
+    {% if chapo %}<p class="chapo">{{ chapo }}</p>{% endif %}
+  </header>
+  {{ content | safe }}
+  <!--SOURCES-->
+</div>
+{% endblock %}

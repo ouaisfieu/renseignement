@@ -1,0 +1,5 @@
+corrige: {nom: "Corrigé", pluriel: "corrigées"}
+perime: {nom: "Dépassé", pluriel: "dépassées"}
+nuance: {nom: "Nuancé", pluriel: "nuancées"}
+confirme: {nom: "Confirmé", pluriel: "confirmées"}
+ouvert: {nom: "Non tranché", pluriel: "non tranchées"}

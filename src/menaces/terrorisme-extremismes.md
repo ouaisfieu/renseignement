@@ -1,0 +1,30 @@
+---
+titre: "Terrorisme et extrémismes"
+ordre: 7
+chapo: "Ce n'est pas le cœur de ce site, mais c'est encore une grande part du travail des services. Le profil a changé : plus jeune, plus isolé, moins organisé."
+voir:
+  - ["L'OCAM", "/institutions/ocam/"]
+  - ["Jürgen Conings", "/affaires/conings/"]
+---
+## Ce que disent les chiffres de 2025
+
+- 80 % des dossiers discutés entre services, police et parquet concernent la mouvance djihadiste. L'âge médian est de 22 ans, la plus jeune personne en avait 12, et environ un tiers étaient mineures.[@ir2025|p. 19]
+- L'extrême droite représente 6 % de ces dossiers, avec un âge médian de 18 ans.[@ir2025|p. 28]
+- La Sûreté juge un terrorisme d'extrême gauche « invraisemblable », tout en notant davantage de violences.[@ir2025|p. 25-26]
+- Elle décrit pour la première fois un extrémisme « nihiliste », lié à des réseaux en ligne qui exploitent des mineurs. Une dizaine d'auteurs ont été identifiés.[@ir2025|p. 30-31]
+
+::: ecart 6 % ou 13 % ?
+La Sûreté compte 6 % de dossiers d'extrême droite[@ir2025|p. 28], l'OCAM 13 % de signalements.[@lalibre-ocam] Les deux ont raison. L'un compte des dossiers retenus pour un suivi commun, l'autre tout ce qui remonte. L'écart suggère que les signalements d'extrême droite débouchent moins souvent sur un dossier, sans dire si c'est parce qu'ils sont moins graves ou moins bien pris en charge.
+:::
+
+## Les Frères musulmans, une évaluation mesurée
+
+La Sûreté y voit un risque d'ingérence et de polarisation, pas de violence. Elle compte moins de dix organisations liées structurellement et une centaine de personnes activement engagées.[@ir2025|p. 23-24] Sa directrice a ajouté que la Belgique n'est « pas le carrefour de l'Europe pour les Frères musulmans ».[@rtbf-bostyn]
+
+::: analyse Un chiffre contre un climat
+Le sujet revient régulièrement à la Chambre, souvent à partir de rapports étrangers. Une centaine de personnes n'est pas rien. Ce n'est pas non plus une prise de contrôle. C'est l'un des cas où la publication d'un ordre de grandeur par un service calme un débat plutôt qu'elle ne l'alimente.
+:::
+
+::: analyse Des mineurs dans des fichiers
+Quand un tiers des personnes concernées sont mineures, la question devient aussi celle des traces laissées. En mars 2026, la Cour constitutionnelle a partiellement annulé la loi sur la banque de données commune. Elle exige qu'un magistrat intervienne pour les enfants de 12 et 13 ans et que le plaignant soit mieux informé.[@cc-30-2026]
+:::

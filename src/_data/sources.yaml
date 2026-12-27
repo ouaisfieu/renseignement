@@ -1,0 +1,205 @@
+# Registre des sources. Champs : titre, editeur, date, url, type, langue (défaut fr), acces (lu | partiel | reprise), note
+# types : service, controle, parlement, justice, gouvernement, loi, international, presse, societe, reference
+
+# --- Services de renseignement
+ir2025:
+  {titre: "Intelligence Report 2025", editeur: "Sûreté de l'État (VSSE)", date: "janvier 2026", url: "https://vsse.be/sites/default/files/2026-01/IR25-FR_0.pdf", type: service, acces: lu}
+ir2024:
+  {titre: "Intelligence Report 2024", editeur: "Sûreté de l'État (VSSE)", date: "2025", url: "https://vsse.be/sites/default/files/2025-07/vsse_intelligence_report_2024_fr.pdf", type: service, acces: lu}
+ir2023:
+  {titre: "Intelligence Report 2023", editeur: "Sûreté de l'État (VSSE)", date: "2024", url: "https://vsse.be/sites/default/files/2025-06/ra-vsse-2023-uk-batlight-v4-pager.pdf", type: service, langue: en, acces: lu}
+ir2022:
+  {titre: "Intelligence Report 2021-2022", editeur: "Sûreté de l'État (VSSE)", date: "2023", url: "https://vsse.be/sites/default/files/2025-07/ra-vsse-2022-fr-web-r2_0.pdf", type: service, acces: lu}
+ra2020:
+  {titre: "Annual Report 2020", editeur: "Sûreté de l'État (VSSE)", date: "2021", url: "https://vsse.be/sites/default/files/2025-07/1-ra2020-uk-version6-single-light1.pdf", type: service, langue: en, acces: lu}
+vsse-orga:
+  {titre: "Organisation", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/organisation", type: service, acces: lu}
+vsse-histoire:
+  {titre: "Historique", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/historique", type: service, acces: lu}
+sgrs2025:
+  {titre: "Rapport annuel 2025", editeur: "Service général du renseignement et de la sécurité (SGRS)", date: "avril 2026", url: "https://www.sgrs.be/wp-content/uploads/RA25FR.pdf", type: service, acces: lu}
+sgrs2024:
+  {titre: "Rapport annuel 2024", editeur: "Service général du renseignement et de la sécurité (SGRS)", date: "avril 2025", url: "https://www.sgrs.be/wp-content/uploads/20250402_RA24.pdf", type: service, acces: lu}
+sgrs-shape:
+  {titre: "Espionnage sur le territoire national : un suspect placé sous mandat d'arrêt", editeur: "SGRS", date: "25 juillet 2026", url: "https://www.sgrs.be/2026/07/25/espionnage-sur-le-territoire-national-un-suspect-place-sous-mandat-darret/", type: service, acces: lu}
+
+# --- Contrôle
+cri2025:
+  {titre: "Activiteitenverslag 2025", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/Comite-RI-Activiteitenverslag-2025_NL.pdf", type: controle, langue: nl, acces: reprise}
+cr2024:
+  {titre: "Rapport d'activités 2024", editeur: "Comité permanent R", date: "2025", url: "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf", type: controle, acces: lu}
+cr2023:
+  {titre: "Rapport d'activités 2023", editeur: "Comité permanent R", date: "2024", url: "https://comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2023_FR.pdf", type: controle, acces: lu}
+cr-retro2025:
+  {titre: "Rétrospective 2025", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/RI-Retrospective-2025_FR.def_.pdf", type: controle, acces: lu}
+avis2026:
+  {titre: "Avis 2026/007 sur l'avant-projet modifiant la loi organique des services de renseignement", editeur: "Comité permanent R/I", date: "3 juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/FINAL_SIGNED_Avis-2026-007-FR.pdf", type: controle, acces: partiel, note: "Pages 1 à 30 consultées sur 45. La suite est citée d'après la RTBF et le résumé du Comité."}
+avis2026-page:
+  {titre: "Avis juridique (résumé de l'avis du 3 juin 2026)", editeur: "Comité permanent R/I", date: "juin 2026", url: "https://www.comiteri.be/avis-juridique-7/", type: controle, acces: reprise}
+tib2025:
+  {titre: "AIVD en MIVD gaan te ver (rapport annuel 2025 de la TIB)", editeur: "Security.NL", date: "14 avril 2026", url: "https://www.security.nl/posting/932617/Toetsingscommissie+Inzet+Bevoegdheden%3A+AIVD+en+MIVD+gaan+te+ver", type: presse, langue: nl, acces: lu}
+ctivd2025:
+  {titre: "CTIVD jaarverslag 2025", editeur: "CTIVD (Pays-Bas)", date: "16 avril 2026", url: "https://www.ctivd.nl/actueel/nieuws/2026/04/16/ctivd-jaarverslag-2025", type: controle, langue: nl, acces: lu}
+ctivd-docs:
+  {titre: "Documenten (rapports n° 84 et 86, juillet et septembre 2026)", editeur: "CTIVD (Pays-Bas)", date: "2026", url: "https://www.ctivd.nl/documenten", type: controle, langue: nl, acces: reprise}
+cnctr2025:
+  {titre: "10e rapport d'activité de la CNCTR, 2025", editeur: "Vie-publique (France)", date: "2026", url: "https://www.vie-publique.fr/rapport/303861-10e-rapport-d-activite-de-la-cnctr-2025", type: controle, acces: lu}
+
+# --- Parlement
+ch-cr2025:
+  {titre: "Rapport d'activités 2025 du Comité R, rapport de la commission de suivi (DOC 56 0549/003)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/0549/56K0549003.pdf", type: parlement, acces: lu}
+ch-cr2024:
+  {titre: "Rapport d'activités 2024 du Comité R, rapport de la commission de suivi (DOC 56 0549/002)", editeur: "Chambre des représentants", date: "18 septembre 2025", url: "https://www.lachambre.be/FLWB/PDF/56/0549/56K0549002.pdf", type: parlement, acces: lu}
+ch-cr2023:
+  {titre: "Rapport d'activités 2023 du Comité R, rapport de la commission de suivi (DOC 55 4028/001)", editeur: "Chambre des représentants", date: "2024", url: "https://www.dekamer.be/FLWB/pdf/55/4028/55K4028001.pdf", type: parlement, acces: lu}
+ch-cr2019:
+  {titre: "Rapport d'activités 2019 du Comité R, rapport de la commission de suivi (DOC 55 1689/001)", editeur: "Chambre des représentants", date: "décembre 2020", url: "https://www.dekamer.be/FLWB/Pdf/55/1689/55K1689001.pdf", type: parlement, acces: lu}
+ch-cr2022:
+  {titre: "Rapport d'activités 2022 du Comité R, rapport de la commission de suivi (DOC 55 3542/001)", editeur: "Chambre des représentants", date: "2023", url: "https://www.lachambre.be/FLWB/PDF/55/3542/55K3542001.pdf", type: parlement, acces: lu}
+ch-cr2021:
+  {titre: "Rapport d'activités 2021 du Comité R, rapport de la commission de suivi (DOC 55 2745/001)", editeur: "Chambre des représentants", date: "2022", url: "https://www.lachambre.be/FLWB/PDF/55/2745/55K2745001.pdf", type: parlement, acces: lu}
+ch-compta2026:
+  {titre: "Comptes 2024 et budgets 2026 des institutions à dotation (DOC 56 0983/002)", editeur: "Chambre des représentants, commission de la Comptabilité", date: "5 janvier 2026", url: "https://www.lachambre.be/FLWB/PDF/56/0983/56K0983002.pdf", type: parlement, acces: lu}
+ch-compta2025:
+  {titre: "Comptes 2023 et budgets 2025 des institutions à dotation (DOC 56 0502/001)", editeur: "Chambre des représentants, commission de la Comptabilité", date: "2024", url: "https://www.lachambre.be/FLWB/PDF/56/0502/56K0502001.pdf", type: parlement, acces: lu}
+ch-attentats:
+  {titre: "Commission d'enquête sur les attentats du 22 mars 2016, rapport final (DOC 54 1752/010)", editeur: "Chambre des représentants", date: "23 octobre 2017", url: "https://www.lachambre.be/FLWB/pdf/54/1752/54K1752010.pdf", type: parlement, acces: lu}
+ch-budget-justice:
+  {titre: "Justification du budget général des dépenses 2026 (DOC 56 1281/005)", editeur: "Chambre des représentants", date: "2026", url: "https://www.dekamer.be/FLWB/PDF/56/1281/56K1281005.pdf", type: parlement, acces: partiel}
+
+# --- Droit
+loi1998:
+  {titre: "Loi organique des services de renseignement et de sécurité, 30 novembre 1998", editeur: "Moniteur belge (via etaamb)", date: "version consultée en décembre 2026", url: "https://etaamb.openjustice.be/fr/loi-du-30-novembre-1998_n1998007272.html", type: loi, acces: partiel}
+loi-ibis:
+  {titre: "Secret d'État : infractions pénales en cas de divulgation (loi du 28 mars 2024)", editeur: "Polinfo, Wolters Kluwer", date: "2024", url: "https://polinfo.kluwer.be/NewsView.aspx?contentdomains=POLINFO&id=VS301083641&lang=fr", type: loi, acces: lu}
+cp-mapping:
+  {titre: "Code pénal 2026, table de correspondance ancien/nouveau", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/mapping", type: reference, acces: lu, note: "Outil privé. Les correspondances y sont assorties d'un degré de confiance ; le texte officiel fait foi."}
+cp-niv3:
+  {titre: "Code pénal 2026, infractions de niveau 3", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/niveau/3", type: reference, acces: lu}
+cp-niv5:
+  {titre: "Code pénal 2026, infractions de niveau 5", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/niveau/5", type: reference, acces: lu}
+cc-41-2019:
+  {titre: "Arrêt n° 41/2019 du 14 mars 2019", editeur: "Cour constitutionnelle", date: "14 mars 2019", url: "https://fr.const-court.be/41/2019.pdf", type: justice, acces: lu}
+cc-145-2011:
+  {titre: "Arrêt n° 145/2011 du 22 septembre 2011", editeur: "Cour constitutionnelle", date: "22 septembre 2011", url: "https://fr.const-court.be/public/f/2011/2011-145f.pdf", type: justice, acces: partiel}
+cc-36-2023:
+  {titre: "Arrêt n° 36/2023, note informative", editeur: "Cour constitutionnelle", date: "3 mars 2023", url: "https://www.const-court.be/public/f/2023/2023-036f-info.pdf", type: justice, acces: lu}
+cc-14-2026:
+  {titre: "Arrêt n° 14/2026 du 29 janvier 2026", editeur: "Cour constitutionnelle (via Curia)", date: "29 janvier 2026", url: "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/2026-014f.pdf", type: justice, acces: partiel}
+cc-30-2026:
+  {titre: "Arrêt n° 30/2026 du 12 mars 2026, résumé", editeur: "Cour constitutionnelle (via Curia)", date: "12 mars 2026", url: "https://curia.europa.eu/site/jcms/p1_1000082236/fr/cour-constitutionnelle-belgique-arret-n-30/2026-du-12-mars-2026", type: justice, acces: lu}
+ldh-14-2026:
+  {titre: "La Cour constitutionnelle freine les atteintes aux libertés dans le nouveau Code pénal", editeur: "Ligue des droits humains", date: "janvier 2026", url: "https://www.liguedh.be/justice/la-cour-constitutionnelle-freine-les-atteintes-aux-libertes-dans-le-nouveau-code-penal/", type: societe, acces: lu, note: "La Ligue était partie requérante."}
+doj-xu:
+  {titre: "Chinese Government Intelligence Officer Sentenced to 20 Years in Prison", editeur: "Département de la Justice (États-Unis)", date: "16 novembre 2022", url: "https://www.justice.gov/opa/pr/chinese-government-intelligence-officer-sentenced-20-years-prison-espionage-crimes-attempting", type: justice, langue: en, acces: lu}
+
+# --- Gouvernement
+sns2026:
+  {titre: "Stratégie nationale de sécurité 2026", editeur: "Premier ministre", date: "avril 2026", url: "https://premier.be/sites/default/files/2026-04/Strategie-Nationale-de-Securite_2026.pdf", type: gouvernement, acces: lu}
+cm-avril2026:
+  {titre: "Conseil des ministres du 24 avril 2026", editeur: "news.belgium.be", date: "24 avril 2026", url: "https://news.belgium.be/fr/node/43628/pdf", type: gouvernement, acces: lu}
+cm-outil:
+  {titre: "Marché public pour la Sûreté de l'État", editeur: "news.belgium.be", date: "2 décembre 2025", url: "https://news.belgium.be/fr/marche-public-pour-la-surete-de-letat", type: gouvernement, acces: lu}
+verlinden-outil:
+  {titre: "Feu vert pour l'acquisition de nouvelles technologies pour la Sûreté de l'État", editeur: "Cabinet de la ministre de la Justice", date: "2 décembre 2025", url: "https://verlinden.belgium.be/fr/actualites/feu-vert-pour-lacquisition-de-nouvelles-technologies-pour-la-surete-de-letat", type: gouvernement, acces: lu}
+
+police-cns:
+  {titre: "Les décisions liées à la sécurité nationale : le CNS et l'OCAM", editeur: "Police intégrée", date: "13 septembre 2021", url: "https://www.police.be/5337/node/18789", type: gouvernement, acces: lu}
+ccb-10ans:
+  {titre: "Dix ans du CCB", editeur: "Centre pour la Cybersécurité Belgique", date: "décembre 2025", url: "https://ccb.belgium.be/sites/default/files/2025-12/251204_CCB_Publicatie_10j_FR.pdf", type: gouvernement, acces: lu}
+ccb-orga:
+  {titre: "Organisation", editeur: "Centre pour la Cybersécurité Belgique", date: "consulté en décembre 2026", url: "https://ccb.belgium.be/organisation", type: gouvernement, langue: en, acces: lu}
+cm-loi:
+  {titre: "Mise à jour de la loi organique des services de renseignement et de sécurité", editeur: "news.belgium.be", date: "24 avril 2026", url: "https://news.belgium.be/fr/mise-jour-de-la-loi-organique-des-services-de-renseignement-et-de-securite", type: gouvernement, acces: lu}
+vsse-cadre:
+  {titre: "Le cadre légal", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/le-cadre-legal", type: service, acces: lu}
+
+# --- Presse et analyses
+lalibre-ocam2015:
+  {titre: "À quoi sert l'Ocam ?", editeur: "La Libre", date: "25 novembre 2015", url: "https://www.lalibre.be/belgique/2015/11/25/a-quoi-sert-locam-M2W7UBHUEBAEVBJRYAJMTLQCOQ/", type: presse, acces: lu}
+rtbf-bim2024:
+  {titre: "L'écoute téléphonique reste la méthode la plus utilisée par les services belges de renseignement", editeur: "RTBF", date: "8 juillet 2025", url: "https://www.rtbf.be/article/l-ecoute-telephonique-reste-la-methode-la-plus-utilisee-par-les-services-belges-de-renseignement-11573466", type: presse, acces: lu}
+vrt-bim2018:
+  {titre: "Les services de renseignement n'ont jamais eu autant recours aux méthodes particulières", editeur: "VRT NWS", date: "18 décembre 2019", url: "https://www.vrt.be/vrtnws/fr/2019/12/18/les-services-de-renseignement-n-ont-jamais-eu-autant-recours-aux/", type: presse, acces: lu}
+rtbf-reserves:
+  {titre: "Faut-il élargir les compétences des services de renseignement belges ? Le Comité R émet quelques réserves", editeur: "RTBF", date: "30 juin 2026", url: "https://www.rtbf.be/article/faut-il-elargir-les-competences-des-services-de-renseignement-belges-le-comite-r-emet-quelques-reserves-11749568", type: presse, acces: lu}
+ba-neutraliser:
+  {titre: "Les services de renseignement belges seront autorisés à neutraliser activement les menaces", editeur: "Business AM", date: "23 décembre 2026", url: "https://fr.businessam.be/les-services-de-renseignement-belges-seront-autorises-non-seulement-a-detecter-les-menaces-mais-aussi-a-les-neutraliser-activement-a-lavenir/", type: presse, acces: lu}
+avenir-demission:
+  {titre: "Le roi Philippe a accepté la démission du Premier ministre Bart De Wever", editeur: "L'Avenir", date: "12 décembre 2026", url: "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/", type: presse, acces: lu}
+lalibre-1217:
+  {titre: "Bart De Wever ouvre la voie vers des élections anticipées", editeur: "La Libre", date: "17 décembre 2026", url: "https://www.lalibre.be/belgique/politique-belge/2026/12/17/bart-de-wever-ouvre-la-voie-vers-des-elections-anticipees-mais-garde-un-tout-petit-espoir-de-relancer-larizona-GEJMYWNGUVFS5B5473KA55DRZQ/", type: presse, acces: lu}
+rtbf-elections:
+  {titre: "De nouvelles élections ? Pas si sûr…", editeur: "RTBF", date: "18 décembre 2026", url: "https://www.rtbf.be/article/de-nouvelles-elections-pas-si-sur-11832075", type: presse, acces: lu}
+rtbf-cp2023:
+  {titre: "Les espions risquent de plus lourdes peines en Belgique avec le nouveau Code pénal", editeur: "RTBF", date: "5 janvier 2023", url: "https://www.rtbf.be/article/les-espions-risquent-de-plus-lourdes-peines-en-belgique-avec-le-nouveau-code-penal-11131671", type: presse, acces: lu}
+rtbf-cp2024:
+  {titre: "L'espionnage et l'ingérence étrangère vont être davantage punis en Belgique", editeur: "RTBF", date: "31 janvier 2024", url: "https://www.rtbf.be/article/l-espionnage-et-l-ingerence-etrangere-vont-etre-davantage-punis-en-belgique-11322185", type: presse, acces: lu}
+rtbf-creyelman:
+  {titre: "L'ancien parlementaire Frank Creyelman ne sera pas poursuivi devant le tribunal", editeur: "RTBF", date: "9 mars 2026", url: "https://www.rtbf.be/article/l-ancien-parlementaire-frank-creyelman-soupconne-de-liaisons-clandestines-avec-la-chine-ne-sera-pas-poursuivi-devant-le-tribunal-11690671", type: presse, acces: lu}
+rtbf-creyelman2024:
+  {titre: "Espionnage chinois : le parquet fédéral a ouvert une enquête", editeur: "RTBF", date: "janvier 2024", url: "https://www.rtbf.be/article/espionnage-chinois-le-parquet-federal-a-ouvert-une-enquete-a-l-encontre-de-l-ancien-parlementaire-frank-creyelman-11310880", type: presse, acces: partiel}
+lalibre-qatargate:
+  {titre: "Les inculpés échouent à faire tomber l'enquête Qatargate", editeur: "La Libre", date: "19 février 2026", url: "https://www.lalibre.be/belgique/judiciaire/2026/02/19/les-inculpes-echouent-a-faire-tomber-lenquete-qatargate-YFPIAIRHFJEG5NO7AFB3FSMY7Q/", type: presse, acces: partiel}
+avenir-qatargate:
+  {titre: "Qatargate : la poursuite de la procédure validée", editeur: "L'Avenir", date: "20 février 2026", url: "https://www.lavenir.net/actu/belgique/politique/2026/02/20/qatargate-validee-la-poursuite-de-la-procedure-validee-les-reproches-souleves-par-les-inculpes-ont-ete-ecartes-QNRDCKOW7FDB7N4V36ZLB4EANM/", type: presse, acces: lu}
+euronews-huawei:
+  {titre: "European Parliament lifts immunity of Italian MEP embroiled in Huawei corruption scandal", editeur: "Euronews", date: "16 juin 2026", url: "https://www.euronews.com/my-europe/2026/06/16/european-parliament-lifts-immunity-of-italian-mep-investigated-for-huawei-corruption-scand", type: presse, langue: en, acces: lu}
+euinsider-huawei:
+  {titre: "Parliament Shields Three of Its Own in the Huawei Bribery Probe", editeur: "EU Insider", date: "septembre 2026", url: "https://euinsider.eu/news/huawei-meps-immunity-parliament-bribery-2026", type: presse, langue: en, acces: lu}
+tnw-huawei:
+  {titre: "EU Parliament shields MEPs from Huawei corruption probe", editeur: "The Next Web", date: "4 juin 2026", url: "https://thenextweb.com/news/eu-parliament-huawei-immunity-vote", type: presse, langue: en, acces: lu}
+lalibre-belgan:
+  {titre: "Belgan a-t-il été ruiné à cause d'espions chinois ?", editeur: "La Libre", date: "7 septembre 2026", url: "https://www.lalibre.be/economie/entreprises-startup/2026/09/07/belgan-entreprise-belge-de-puces-a-t-elle-ete-ruinee-a-cause-despionnage-chinois-L3RATYZPRNGI3B4P7T4IPUULCI/", type: presse, acces: partiel}
+dh-belgan:
+  {titre: "Un ancien cadre de Belgan soupçonné d'espionnage au profit de la Chine", editeur: "La DH / Belga", date: "7 septembre 2026", url: "https://www.dhnet.be/actu/belgique/2026/09/07/un-ancien-cadre-de-belgan-soupconne-despionnage-au-profit-de-la-chine-4CK5I5WSTRF67ILOUN552JCTBM/", type: presse, acces: lu}
+pc-shape:
+  {titre: "La surveillance électronique ordonnée pour une suspecte d'espionnage en Belgique", editeur: "La Presse Canadienne (Le Canada Français)", date: "25 novembre 2026", url: "https://www.canadafrancais.com/nouvelles-nationales/la-surveillance-electronique-ordonnee-pour-une-suspecte-despionnage-en-belgique/", type: presse, acces: lu}
+rtbf-policier:
+  {titre: "Un policier bruxellois soupçonné d'espionnage pour le compte de la Chine et de la Russie", editeur: "RTBF", date: "10 octobre 2025", url: "https://www.rtbf.be/article/un-policier-bruxellois-soupconne-d-espionnage-pour-le-compte-de-la-chine-et-de-la-russie-11614112", type: presse, acces: lu}
+rtbf-luwara:
+  {titre: "Agression en Belgique d'un opposant congolais : les services auraient dû mieux traiter et échanger leurs informations", editeur: "RTBF", date: "24 juin 2026", url: "https://www.rtbf.be/article/agression-en-belgique-d-un-opposant-congolais-les-services-de-renseignements-auraient-du-mieux-traiter-et-echanger-leurs-informations-11745329", type: presse, acces: lu}
+bx1-opposants:
+  {titre: "L'OCAM doit disposer d'un cadre pour analyser l'activité d'opposants étrangers en Belgique", editeur: "BX1", date: "1er avril 2025", url: "https://bx1.be/categories/news/locam-doit-disposer-dun-cadre-pour-analyser-lactivite-dopposants-etrangers-en-belgique/?theme=classic", type: presse, acces: lu}
+bt-iran:
+  {titre: "Iran behind attacks of Jewish sites in Liège and Antwerp, says Belgian intelligence agency", editeur: "The Brussels Times", date: "25 septembre 2026", url: "https://www.brusselstimes.com/belgium/2333715/iran-behind-attacks-of-jewish-sites-in-liege-and-antwerp-says-belgian-intelligence-agency", type: presse, langue: en, acces: lu}
+rtbf-ocam:
+  {titre: "La Belgique, toujours au niveau 3 de la menace selon l'OCAM", editeur: "RTBF", date: "24 septembre 2026", url: "https://www.rtbf.be/article/la-belgique-toujours-au-niveau-3-de-la-menace-selon-l-ocam-le-contexte-geopolitique-joue-un-role-11789724", type: presse, acces: lu}
+lalibre-ocam:
+  {titre: "L'OCAM fait le point : voici le nombre de signalements en 2025", editeur: "La Libre", date: "6 février 2026", url: "https://www.lalibre.be/belgique/societe/2026/02/06/locam-fait-le-point-sur-les-menaces-terroristes-ou-extremistes-en-belgique-voici-le-nombre-de-signalements-en-2025-BOG2WZLSCZDAVH3EPOQM5PJ5M4/", type: presse, acces: lu}
+rtbf-bostyn:
+  {titre: "Survols de drones, espionnage, ingérence étrangère et extrémisme : la patronne de la Sûreté de l'État épingle les défis", editeur: "RTBF", date: "15 janvier 2026", url: "https://www.rtbf.be/article/survols-de-drones-espionnage-ingerence-etrangere-et-extremisme-la-patronne-de-la-surete-de-l-etat-epingle-les-defis-de-la-securite-en-belgique-11661350", type: presse, acces: lu}
+bt-belgacom:
+  {titre: "British intelligence hacked Belgacom then sabotaged investigation", editeur: "The Brussels Times", date: "25 octobre 2018", url: "https://www.brusselstimes.com/51476/british-intelligence-hacked-belgacom-then-sabotaged-investigation", type: presse, langue: en, acces: lu}
+datapanik-belgacom:
+  {titre: "Britten saboteerden onderzoek hacking Belgacom", editeur: "Datapanik, d'après De Standaard et De Tijd", date: "25 octobre 2018", url: "https://www.datapanik.org/2018/10/25/britten-saboteerden-onderzoek-hacking-belgacom/", type: presse, langue: nl, acces: lu}
+rtbf-conings:
+  {titre: "« Des erreurs (graves) ont été commises » : rapport accablant du Comité R sur l'affaire Conings", editeur: "RTBF", date: "6 juillet 2021", url: "https://www.rtbf.be/info/belgique/detail_des-erreurs-graves-ont-ete-commises-rapport-accablant-du-comite-r-sur-l-affaire-conings?id=10799221", type: presse, acces: lu}
+conings-mort:
+  {titre: "Jürgen Conings retrouvé mort : retour sur un mois de recherches et de questionnements", editeur: "RTBF", date: "20 juin 2021", url: "https://www.rtbf.be/article/jurgen-conings-retrouve-mort-retour-sur-un-mois-de-recherches-et-de-questionnements-10787577", type: presse, acces: lu}
+bx1-expulsions:
+  {titre: "La Belgique expulse plusieurs diplomates de l'ambassade de Russie à Bruxelles", editeur: "BX1", date: "29 mars 2022", url: "https://bx1.be/categories/news/invasion-de-lukraine-la-belgique-expulse-plusieurs-diplomates-de-lambassade-de-russie-a-bruxelles/", type: presse, acces: lu}
+presse-voe:
+  {titre: "Soupçons d'ingérence russe : perquisitions au Parlement européen", editeur: "La Presse", date: "29 mai 2024", url: "https://www.lapresse.ca/international/europe/2024-05-29/soupcons-d-ingerence-russe-perquisitions-au-parlement-europeen.php", type: presse, acces: lu}
+lalibre-hongrie:
+  {titre: "Le gouvernement hongrois de Viktor Orbán a tissé un réseau d'espionnage visant les institutions européennes", editeur: "La Libre", date: "9 octobre 2025", url: "https://www.lalibre.be/international/europe/2025/10/09/le-gouvernement-hongrois-de-viktor-orban-a-tisse-un-reseau-despionnage-visant-les-institutions-europeennes-F2UHAB3XBVFJFKPRMIF73ECLBA/", type: presse, acces: lu}
+euronews-varhelyi:
+  {titre: "L'UE blanchit le Hongrois Várhelyi dans l'enquête d'espionnage à Bruxelles", editeur: "Euronews", date: "8 mai 2026", url: "https://fr.euronews.com/2026/05/08/lue-blanchit-le-hongrois-varhelyi-dans-lenquete-despionnage-a-bruxelles", type: presse, acces: lu}
+aca-drones:
+  {titre: "Drone Incursions in Belgium Spark Probes, NATO-EU Response", editeur: "Arms Control Today", date: "décembre 2025", url: "https://www.armscontrol.org/act/2025-12/news/drone-incursions-belgium-spark-probes-nato-eu-response", type: presse, langue: en, acces: lu}
+tv5-defense:
+  {titre: "Les renseignements militaires avertissent des entreprises du secteur de la défense de menaces imminentes", editeur: "TV5 Monde (via Yahoo)", date: "24 décembre 2026", url: "https://fr.news.yahoo.com/belgique-renseignements-militaires-avertissent-entreprises-193336916.html", type: presse, acces: lu}
+dronexl-defense:
+  {titre: "Belgian Drone Dealer and FN Herstal Warned of Drone or Arson Threat", editeur: "DroneXL", date: "25 décembre 2026", url: "https://dronexl.co/2026/12/25/belgium-defense-firms-drone-arson-threat-fn-herstal-aerial-solutions", type: presse, langue: en, acces: lu}
+lalibre-echange:
+  {titre: "Olivier Vandecasteele est libre : un échange avec le diplomate iranien Assadi a été effectué à Oman", editeur: "La Libre", date: "26 mai 2023", url: "https://www.lalibre.be/belgique/2023/05/26/olivier-vandecasteele-est-libre-un-echange-avec-le-diplomate-iranien-assadi-a-ete-effectue-a-oman-ZOZQMDYGJJBXZJKUYLZ7GG4QMM/", type: presse, acces: partiel}
+avenir-echange:
+  {titre: "« Ce n'est pas un échange, c'est un accord », souligne Hadja Lahbib", editeur: "L'Avenir", date: "26 mai 2023", url: "https://www.lavenir.net/actu/belgique/2023/05/26/liberation-dolivier-vandecasteele-ce-nest-pas-un-echange-cest-un-accord-souligne-hadja-lahbib-M6KGHZAATBBAPHZEA25Q3NEHQM/", type: presse, acces: partiel}
+ey-ide:
+  {titre: "Navigating the Belgian investment screening regime (rapport annuel 2025-2026 du CFI)", editeur: "EY Law", date: "2026", url: "https://www.eylaw.be/insights/navigating-the-belgian-investment-screening-regime-insights-from-the-interfederal-screening-committees-latest-annual-report-2025-2026", type: reference, langue: en, acces: lu}
+lalibre-ide:
+  {titre: "Près de 200 investissements étrangers passés au crible par la Belgique", editeur: "La Libre", date: "22 septembre 2026", url: "https://www.lalibre.be/economie/conjoncture/2026/09/22/pres-de-200-investissements-etrangers-passes-au-crible-par-la-belgique-WXKS3VSNLJHN5KRS5SVZUWFLDA/", type: presse, acces: lu}
+wiki-staybehind:
+  {titre: "Stay-behind en Belgique", editeur: "Wikipédia", date: "consulté en 2025", url: "https://fr.wikipedia.org/wiki/Stay-behind_en_Belgique", type: reference, acces: lu, note: "Source secondaire, utilisée pour une synthèse du rapport du Sénat de 1991."}
+wiki-2026:
+  {titre: "2026 in Belgium", editeur: "Wikipédia", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/2026_in_Belgium", type: reference, langue: en, acces: lu, note: "Source secondaire, utilisée comme index de presse."}

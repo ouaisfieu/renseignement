@@ -1,0 +1,15 @@
+titre: "Renseignement belge, pièces à l'appui"
+court: "Renseignement belge"
+description: "Qui sont les services de renseignement belges, que peuvent-ils faire, qui les contrôle et que disent vraiment les sources ? Un corpus public, sourcé et vérifiable."
+etat: "27 décembre 2026"
+depot: "https://github.com/ouaisfieu/renseignement"
+url: "https://ouaisfieu.github.io/renseignement"
+nav:
+  - {titre: "Institutions", url: "/institutions/"}
+  - {titre: "Droit", url: "/droit/"}
+  - {titre: "Menaces", url: "/menaces/"}
+  - {titre: "Affaires", url: "/affaires/"}
+  - {titre: "Analyses", url: "/analyses/"}
+  - {titre: "Données", url: "/donnees/"}
+  - {titre: "Chronologie", url: "/chronologie/"}
+  - {titre: "Sources", url: "/sources/"}

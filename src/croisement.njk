@@ -1,0 +1,20 @@
+---
+layout: large.njk
+permalink: /croisement/
+titre: "Contrôle des documents de départ"
+chapo: "Ce site est né de trois notes d'analyse rédigées en décembre 2026. Nous avons vérifié leurs affirmations principales dans les sources d'origine. Voici le résultat, y compris quand il leur donne raison."
+---
+<p>CR désigne la note sur le Comité R, RB celle sur le renseignement belge, CE celle sur le contre-espionnage. {{ croisement | compte }} affirmations ont été contrôlées : {% for v, n in verdicts %}{{ croisement | ou("verdict", v) | compte }} {{ n.pluriel }}{{ ", " if not loop.last }}{% endfor %}.</p>
+<fieldset class="filtres" data-filtre=".audit tbody tr">
+  <legend>Afficher</legend>
+  <button type="button" value="" aria-pressed="true">Tout</button>
+  {% for v, n in verdicts %}<button type="button" value="{{ v }}" aria-pressed="false">{{ n.nom }}</button>{% endfor %}
+</fieldset>
+<div class="defile"><table class="audit">
+<thead><tr><th scope="col">Verdict</th><th scope="col">Ce que dit le document</th><th scope="col">Ce que dit la source</th><th scope="col">Page</th></tr></thead>
+<tbody>
+{% for c in croisement %}<tr data-groupe="{{ c.verdict }}"><td><span class="verdict verdict--{{ c.verdict }}">{{ verdicts[c.verdict].nom }}</span><br><small>{{ c.doc }}</small></td><td>{{ c.dit }}</td><td>{{ c.source | md | safe }}</td><td><a href="{{ c.lien }}">{{ c.theme }}</a></td></tr>
+{% endfor %}
+</tbody></table></div>
+<aside class="strate strate--analyse"><p class="strate-nom">Analyse <span>D'où viennent les erreurs</span></p>
+<p>Peu d'entre elles portent sur des faits inventés. Elles suivent trois schémas. Une absence dans le texte lu devient une absence tout court (« non publié »). Une partie d'un document est prise pour l'ensemble, par exemple les arguments du gouvernement pour l'arrêt de la Cour. Un chiffre est repris sans son unité. Ces trois réflexes sont ceux de n'importe quel lecteur pressé, humain ou machine. Ce site n'y échappe sans doute pas partout : la page <a href="/methode/">Méthode</a> explique comment nous signaler une erreur.</p></aside>

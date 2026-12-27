@@ -1,0 +1,16 @@
+{% extends "base.njk" %}
+{% block contenu %}
+<div class="page page--large" data-pagefind-body>
+  <header class="page-tete">
+    <h1>{{ titre }}</h1>
+    <p class="chapo">{{ chapo }}</p>
+  </header>
+  {{ content | safe }}
+  <ul class="liste">
+    {% for p in collections[cle] %}
+    <li><a href="{{ p.url | url }}"><h2>{{ p.data.titre }}</h2><p>{{ p.data.chapo }}</p></a></li>
+    {% endfor %}
+  </ul>
+  <!--SOURCES-->
+</div>
+{% endblock %}
