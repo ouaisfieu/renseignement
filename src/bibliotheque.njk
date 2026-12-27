@@ -1,0 +1,37 @@
+---
+layout: large.njk
+permalink: /sources/bibliotheque/
+titre: "La bibliothèque du contrôle"
+chapo: "Trente ans d'enquêtes du Comité R, une par une, avec la page où les lire. C'est la meilleure source publique sur les services belges, et nous n'en avons trouvé aucun index."
+---
+<p>Le Comité R publie un rapport par an depuis 1994. Ses enquêtes y sont résumées, et les plus récentes sont aussi publiées en entier. Nous avons ouvert les {% enquetesNombre "rapports" %} rapports et relevé {% enquetesNombre "enquetes" %} enquêtes terminées, dont {% enquetesNombre "publies" %} lignes mènent au rapport complet. <a href="/donnees/enquetes.csv" download>Télécharger l'index en CSV</a>.</p>
+
+<h2 id="trente-ans">Ce que le contrôleur a regardé</h2>
+{% enquetesPeriodes %}
+<aside class="strate strate--analyse"><p class="strate-nom">Analyse <span>Un sujet a presque disparu</span></p>
+<p>L'attention du contrôle a suivi l'actualité. Les enquêtes sur le terrorisme augmentent à chaque période. Celles sur l'espionnage et l'ingérence ont plus que doublé après 2016, avec la Russie, l'Iran et les logiciels espions.</p>
+<p>Un thème fait le chemin inverse : l'économie, les technologies et les armes. Il occupait seize enquêtes jusqu'en 2005. Il n'en reste que deux depuis 2016, et la dernière date du rapport de 2019. Or protéger le potentiel économique et scientifique est une mission légale de la Sûreté, et c'est là qu'elle décrit aujourd'hui <a href="/menaces/chine/">la menace chinoise</a>. Depuis 2023, elle rend en plus des avis sur les <a href="/institutions/filtrage-investissements/">investissements étrangers</a>. Aucune enquête terminée n'a encore examiné comment elle le fait.</p>
+<p>Les enquêtes nées d'une plainte passent de 23 à 9, alors que les plaintes se sont multipliées : quinze en 2009, 72 en 2018, 63 en 2025.[@cr2009|p. 5] [@cr2018|p. 1] [@cri2025|p. 48] Depuis 2016, le Comité a simplifié leur traitement. En 2018, il en a rejeté 68 sur 72 après une brève vérification.[@cr2018|p. 1] Une plainte reçoit donc une réponse plus vite, mais elle laisse moins souvent une trace publique.</p>
+</aside>
+<aside class="strate strate--ombre"><p class="strate-nom">Zone d'ombre <span>Ce que cet index ne montre pas</span></p>
+<p>Le classement par thème est le nôtre, et une enquête peut en toucher plusieurs. Une enquête figure sous l'année du rapport qui en donne le résultat, pas sous celle où elle a commencé. Certaines apparaissent deux fois, quand le Comité a publié un rapport intermédiaire ou un suivi. Les rapports publics sont des versions expurgées : ce qui a été retiré n'est pas signalé partout.</p>
+</aside>
+
+<h2 id="index">Toutes les enquêtes, année par année</h2>
+<fieldset class="filtres" data-filtre=".enquetes li">
+  <legend>Thème</legend>
+  <button type="button" value="" aria-pressed="true">Tout</button>
+  {% for t, nom in enquetes.themes %}<button type="button" value="{{ t }}" aria-pressed="false">{{ nom }}</button>{% endfor %}
+</fieldset>
+{% for a in enquetes.annees | reverse %}{% set u = a | urlRapport(enquetes) %}
+<section class="annee" data-section>
+<h3 id="r{{ a.an }}">{{ a.an }}</h3>
+<div>
+<p class="annee-rapport">{% if u %}<a href="{{ u }}" rel="external">Rapport d'activités {{ a.an }}</a> (PDF){% endif %}{% if a.note %} {{ a.note }}{% endif %}</p>
+{% if a.enquetes.length %}<ul class="enquetes">
+{% for e in a.enquetes %}<li data-groupe="{{ e.th }}"><span class="enquete-titre">{{ e.t }}</span> <span class="enquete-infos">{% if e.p %}<span>p. {{ e.p }}</span>{% endif %}{% if e.n %}<span>{{ e.n }} enquêtes</span>{% endif %}{% if e.rapport %}<a href="{{ e.rapport }}" rel="external" aria-label="Rapport complet : {{ e.t }}">rapport complet</a>{% endif %}{% if e.lien %}<a href="{{ e.lien }}" aria-label="Notre page sur : {{ e.t }}">notre page</a>{% endif %}</span></li>
+{% endfor %}</ul>{% endif %}
+</div>
+</section>
+{% endfor %}
+<p>Les pages renvoient à la numérotation imprimée des rapports. Dans plusieurs éditions, le fichier contient d'abord la version néerlandaise, puis la française. Les avis du Comité sur les projets de loi sont publiés <a href="https://www.comiteri.be/publications/avis-juridiques/" rel="external">à part</a>.</p>

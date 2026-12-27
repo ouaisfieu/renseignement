@@ -9,11 +9,12 @@ chapo: "Le registre complet. Chaque source porte une étiquette qui dit comment 
   <li><strong>Consultée en partie</strong> : abonnement, longueur ou extrait ; la citation porte sur la partie accessible.</li>
   <li><strong>Reprise</strong> : information connue par un document de travail qui cite cette source. À recontrôler.</li>
 </ul>
+<p>Le registre se télécharge en <a href="/donnees/sources.bib" download>BibTeX</a>, en <a href="/donnees/sources.json" download>CSL-JSON</a> (pour Zotero) et en <a href="/donnees/sources.csv" download>CSV</a>. Les rapports annuels et les enquêtes du Comité R ont leur propre page, la <a href="/sources/bibliotheque/">bibliothèque du contrôle</a>.</p>
 {% for t, nom in types %}
 {% set liste = sources | sourcesDeType(t) %}
 <h2 id="{{ t }}">{{ nom }} ({{ liste.length }})</h2>
 <ul class="registre">
-{% for id, s in liste %}<li id="{{ id }}">{{ s | noticeSource | safe }}{% if s.note %}<small>{{ s.note }}</small>{% endif %}</li>
+{% for id, s in liste %}<li id="{{ id }}">{{ s | noticeSource | safe }}{% if s.note %}<small>{{ s.note }}</small>{% endif %}<!--CITEE:{{ id }}--></li>
 {% endfor %}
 </ul>
 {% endfor %}

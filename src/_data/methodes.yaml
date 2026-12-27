@@ -1,0 +1,194 @@
+# Méthodes de renseignement, article par article, telles que publiées par le Comité R dans ses rapports annuels.
+# Une colonne par année, de 2010 à 2025. ~ = non publié ou sans objet. 2010 : du 1er septembre au 31 décembre.
+annees: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+# Où se trouvent les tableaux : source et pages imprimées
+renvois:
+  2010: [cr2010, "62-63"]
+  2011: [cr2011, "54-57"]
+  2012: [cr2012, "46-50"]
+  2013: [cr2013, "69-73"]
+  2014: [cr2014, "72-77"]
+  2015: [cr2015, "50-54"]
+  2016: [cr2016, "83-89"]
+  2017: [cr2017, "26-32"]
+  2018: [cr2018, "45-50"]
+  2019: [cr2019, "43-48"]
+  2020: [cr2020, "80-86"]
+  2021: [cr2021, "92-102"]
+  2022: [cr2022, "64-70 et 82-86"]
+  2023: [cr2023, "11-15"]
+  2024: [cr2024, "10-13"]
+  2025: [cri2025, "27-37"]
+
+familles:
+  ordinaire: {nom: "Méthodes ordinaires « plus »", qui: "Le service décide seul. Le Comité R en est informé après coup et peut interdire d'utiliser certaines données."}
+  specifique: {nom: "Méthodes spécifiques", qui: "Le chef du service décide. La Commission BIM doit être avertie avant l'exécution et peut suspendre."}
+  exceptionnelle: {nom: "Méthodes exceptionnelles", qui: "La Commission BIM doit donner son accord avant l'exécution."}
+
+articles:
+  identification-ordinaire:
+    article: "16/2"
+    famille: ordinaire
+    nom: "Demander à un opérateur à qui appartient un numéro ou une adresse IP"
+    dit: "Une méthode spécifique jusqu'au 29 février 2016, sans contrôle préalable depuis. 2016 : à partir de mars."
+    vsse: [~, ~, ~, ~, ~, ~, 2203, 4327, 6482, 5674, 5123, 4080, 5310, 4417, 5543, 6439]
+    sgrs: [~, ~, ~, ~, ~, ~, 216, 257, 502, 442, 433, 420, 601, 509, 432, 571]
+  pnr:
+    article: "16/3, puis 16/3/1"
+    famille: ordinaire
+    nom: "Chercher un nom dans la base des passagers aériens"
+    dit: "Régime annulé par la Cour constitutionnelle le 12 octobre 2023, rétabli le 15 juillet 2024. Les comparaisons automatiques avec les listes des services ne sont pas comptées ici."
+    vsse: [~, ~, ~, ~, ~, ~, ~, ~, 7, 27, 30, 98, 221, 318, 74, 207]
+    sgrs: [~, ~, ~, ~, ~, ~, ~, ~, 18, 38, 28, 29, 33, 51, 7, 21]
+  cameras-archives:
+    article: "16/4 § 2"
+    famille: ordinaire
+    nom: "Revoir les images enregistrées par les caméras de la police"
+    dit: "Après coup, et non en direct. Le Comité R a estimé que cet accès peut être plus intrusif que certaines méthodes spécifiques, à cause de la lecture automatique des plaques."
+    vsse: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 46, 55, 51, 76, 53]
+    sgrs: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 15, 24, 40, 18, 22]
+  comptes-identification:
+    article: "16/6"
+    famille: ordinaire
+    nom: "Savoir quels comptes possède une personne"
+    dit: "Seulement l'existence des comptes et de leurs titulaires, pas les mouvements. Possible depuis août 2022."
+    vsse: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 20, 135, 229, 330]
+    sgrs: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 9, 38, 23, 27]
+  observation:
+    article: "18/4"
+    famille: specifique
+    nom: "Observer dans l'espace public avec une caméra ou un autre moyen technique"
+    dit: "Par exemple une caméra orientée vers l'entrée d'un immeuble. Une simple filature à l'œil nu est une méthode ordinaire, qui n'est pas comptée."
+    vsse: [18, 89, 75, 109, 86, 86, 125, 121, 236, 311, 245, 195, 231, 142, 245, 328]
+    sgrs: [14, 7, 8, 14, 7, 4, 2, 7, 8, 12, 6, 12, 38, 22, 47, 45]
+  cameras-direct:
+    article: "18/4 § 3"
+    famille: specifique
+    nom: "Regarder en direct les caméras de la police"
+    dit: "Compté à part depuis 2023. En 2024, la VSSE ne le distinguait pas des autres observations."
+    vsse: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 0, ~, 2]
+    sgrs: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, 14, 22, 20]
+  inspection:
+    article: "18/5"
+    famille: specifique
+    nom: "Fouiller un lieu accessible au public ou un objet fermé"
+    dit: "Presque jamais utilisé : sept fois en seize ans, deux services confondus."
+    vsse: [0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    sgrs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 2]
+  poste-metadonnees:
+    article: "18/6"
+    famille: specifique
+    nom: "Savoir qui écrit à qui par la poste"
+    dit: "L'expéditeur et le destinataire, sans ouvrir l'envoi."
+    vsse: [0, 4, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+    sgrs: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  voyages:
+    article: "18/6/1"
+    famille: specifique
+    nom: "Obtenir des données de voyage d'un transporteur"
+    dit: "Demande adressée à un fournisseur privé de transport ou de voyage. À ne pas confondre avec la base des passagers aériens (PNR)."
+    vsse: [~, ~, ~, ~, ~, ~, ~, 54, 81, 48, 70, 33, 23, 23, 70, 22]
+    sgrs: [~, ~, ~, ~, ~, ~, ~, 0, 1, 0, 2, 0, 0, 0, 2, 0]
+  identification:
+    article: "18/7"
+    famille: specifique
+    nom: "Identifier l'abonné ou le moyen de communication"
+    dit: "Jusqu'en février 2016, toutes les identifications. Depuis, seulement celles faites avec un moyen technique ou à partir du paiement : le reste est devenu une méthode ordinaire. En 2011 et 2012, le chiffre compte des dossiers et non des méthodes."
+    vsse: [15, 355, 254, 613, 554, 663, 215, 49, 55, 50, 46, 24, 42, 50, 58, 86]
+    sgrs: [8, 23, 25, 66, 67, 55, 12, 4, 5, 0, 2, 6, 14, 12, 18, 25]
+  appels:
+    article: "18/8, 1°"
+    famille: specifique
+    nom: "Obtenir le relevé des appels et des connexions"
+    dit: "Qui a contacté qui, et quand. Pas le contenu."
+    vsse: [30, 237, 147, 136, 88, 33, 622, 708, 882, 700, 650, 491, 595, 577, 634, 617]
+    sgrs: [7, 17, 30, 15, 12, 12, 42, 36, 45, 63, 69, 75, 100, 202, 137, 154]
+  localisation:
+    article: "18/8, 2°"
+    famille: specifique
+    nom: "Localiser un téléphone"
+    dit: "Où se trouvait un appareil. Depuis 2016, presque toujours demandé avec le relevé des appels."
+    vsse: [6, 46, 176, 244, 248, 361, 596, 680, 776, 672, 617, 477, 567, 577, 623, 617]
+    sgrs: [7, 13, 4, 36, 28, 16, 32, 32, 43, 63, 67, 73, 100, 198, 132, 148]
+  observation-privee:
+    article: "18/11"
+    famille: exceptionnelle
+    nom: "Observer dans un lieu privé"
+    dit: "Par exemple une caméra cachée à l'intérieur d'un local fermé, et l'entrée nécessaire pour la poser. En 2023, quatre accès en direct à des caméras de police sont inclus pour le SGRS."
+    vsse: [~, 2, 8, 6, 9, 6, 7, 9, 13, 26, 9, 13, 37, 5, 21, 22]
+    sgrs: [~, 0, 1, 1, 1, 3, 1, 7, 0, 3, 2, 3, 20, 19, 30, 43]
+  perquisition-discrete:
+    article: "18/12"
+    famille: exceptionnelle
+    nom: "Fouiller un lieu privé à l'insu de l'occupant"
+    dit: "La loi parle d'« inspection ». C'est une fouille discrète."
+    vsse: [~, 3, 6, 6, 21, 8, 18, 22, 25, 13, 8, 11, 23, 26, 31, 18]
+    sgrs: [~, 0, 0, 0, 1, 0, 0, 10, 1, 3, 0, 2, 10, 14, 16, 24]
+  courrier:
+    article: "18/14"
+    famille: exceptionnelle
+    nom: "Ouvrir le courrier"
+    dit: "Ouvrir un envoi et en lire le contenu, qu'il soit confié ou non à un opérateur postal."
+    vsse: [~, 4, 12, 6, 18, 5, 8, 15, 5, 12, 11, 13, 22, 25, 25, 17]
+    sgrs: [~, 0, 0, 0, 0, 0, 1, 0, 1, 2, 0, 2, 4, 6, 12, 18]
+  banque:
+    article: "18/15"
+    famille: exceptionnelle
+    nom: "Consulter les comptes et les transactions bancaires"
+    dit: "Obtenir des relevés, ou suivre les transactions en temps réel."
+    vsse: [~, 10, 16, 11, 8, 6, 6, 10, 80, 95, 186, 73, 108, 45, 59, 82]
+    sgrs: [~, 5, 7, 5, 5, 3, 11, 2, 12, 20, 6, 8, 19, 14, 11, 11]
+  intrusion:
+    article: "18/16"
+    famille: exceptionnelle
+    nom: "S'introduire dans un ordinateur ou un téléphone"
+    dit: "Le piratage légal d'un système informatique."
+    vsse: [~, 3, 10, 12, 18, 16, 27, 35, 40, 48, 74, 61, 67, 65, 117, 101]
+    sgrs: [~, 0, 2, 0, 3, 3, 4, 1, 1, 8, 4, 14, 24, 40, 68, 84]
+  ecoutes:
+    article: "18/17"
+    famille: exceptionnelle
+    nom: "Écouter et enregistrer des communications"
+    dit: "Conversations téléphoniques, échanges par application, données mobiles."
+    vsse: [~, 11, 50, 81, 86, 87, 123, 119, 181, 255, 223, 192, 330, 183, 380, 473]
+    sgrs: [~, 2, 14, 17, 26, 25, 16, 1, 13, 40, 39, 60, 95, 128, 177, 175]
+
+# Totaux imprimés dans les rapports, pour vérification automatique (npm run verifier)
+totaux:
+  specifique:
+    vsse: [69, 731, 655, 1102, 976, 1143, 1558, 1612, 1971, 1781, 1629, 1220, 1460, 1369, 1630, 1673]
+    sgrs: [36, 60, 67, 131, 114, 87, 88, 79, 102, 138, 146, 166, 253, 448, 360, 394]
+  exceptionnelle:
+    vsse: [~, 33, 102, 122, 156, 128, 189, 210, 344, 449, 511, 350, 587, 349, 633, 713]
+    sgrs: [~, 7, 24, 23, 36, 34, 33, 22, 28, 76, 51, 87, 172, 221, 314, 355]
+
+# Écarts constatés entre la somme des lignes et le total imprimé : les deux chiffres viennent du même Comité.
+ecarts_connus: ["specifique vsse 2018", "specifique vsse 2022", "exceptionnelle vsse 2014", "exceptionnelle vsse 2021", "exceptionnelle sgrs 2017", "exceptionnelle sgrs 2021"]
+
+# Menaces invoquées dans les autorisations. Tableau publié de 2010 à 2022, puis remplacé par une phrase.
+# 2011-2012 : une autorisation peut viser plusieurs menaces et couvrir plusieurs méthodes. 2013 : chiffres révisés dans les rapports 2014 et 2016.
+menaces:
+  annees: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022]
+  renvois:
+    2010: [cr2010, "64"]
+    2011: [cr2011, "55 et 58"]
+    2012: [cr2012, "48 et 51"]
+    2013: [cr2016, "87 et 91"]
+    2014: [cr2016, "87 et 91"]
+    2015: [cr2016, "87 et 91"]
+    2016: [cr2016, "87 et 91"]
+    2017: [cr2017, "30 et 34"]
+    2018: [cr2018, "48 et 51"]
+    2019: [cr2019, "46 et 49"]
+    2020: [cr2020, "84 et 88"]
+    2021: [cr2021, "98 et 103"]
+    2022: [cr2022, "69 et 71"]
+  lignes:
+    terrorisme: {nom: "Terrorisme et radicalisation", vsse: [54, 371, 288, 580, 499, 812, 684, 678, 1159, 1118, 998, 690, 715], sgrs: [~, 10, 3, 6, 7, 4, 5, 16, 26, 6, 19, 9, 0]}
+    espionnage: {nom: "Espionnage", vsse: [5, 193, 243, 359, 319, 253, 209, 308, 815, 777, 816, 478, 612], sgrs: [~, 54, 78, 94, 123, 101, 55, 77, 85, 165, 139, 120, 309]}
+    ingerence: {nom: "Ingérence", vsse: [2, 3, 10, 8, 10, 10, 15, 9, 24, 87, 27, 121, 325], sgrs: [~, 0, 2, 1, 0, 4, 0, 4, 18, 38, 19, 16, 4]}
+    extremisme: {nom: "Extrémisme", vsse: [18, 319, 177, 246, 267, 171, 67, 63, 312, 291, 296, 279, 362], sgrs: [~, 3, 3, 24, 15, 13, 6, 4, 1, 5, 20, 82, 95]}
+    proliferation: {nom: "Prolifération des armes", vsse: [0, 17, 28, 15, 33, 30, 6, 4, 5, 2, 3, 2, 4], sgrs: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~]}
+    sectes: {nom: "Organisations sectaires nuisibles", vsse: [2, 4, 7, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0], sgrs: [~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~, ~]}
+    crime: {nom: "Organisations criminelles", vsse: [0, 3, 5, 9, 8, 0, 0, 0, 0, 0, 0, 0, 29], sgrs: [~, 0, 1, 16, 2, 0, 0, 0, ~, ~, ~, 26, 16]}

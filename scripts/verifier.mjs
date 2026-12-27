@@ -22,7 +22,8 @@ const cible = (url) => {
 const citees = new Set();
 for (const [page, html] of contenu) {
   if (/\[@[a-z0-9-]+/.test(html)) erreurs.push(`${page} : référence non transformée`);
-  if (/>\s*:::|\{%|\{\{/.test(html)) erreurs.push(`${page} : balise de gabarit visible`);
+  // Les notices BibTeX contiennent des accolades doublées.
+  if (/>\s*:::|\{%|\{\{/.test(html.replace(/<pre data-copie>[\s\S]*?<\/pre>/g, ""))) erreurs.push(`${page} : balise de gabarit visible`);
   if ((html.match(/<h1/g) || []).length !== 1) erreurs.push(`${page} : il faut un titre h1, et un seul`);
   const doubles = ids.get(page).filter((x, i, l) => l.indexOf(x) !== i);
   if (doubles.length) erreurs.push(`${page} : identifiants en double (${[...new Set(doubles)].join(", ")})`);
@@ -42,6 +43,17 @@ for (const [id, s] of Object.entries(sources)) {
   for (const champ of ["titre", "editeur", "date", "url", "type", "acces"]) if (!s[champ]) erreurs.push(`source ${id} : champ ${champ} manquant`);
   if (!citees.has(id)) console.warn(`Avertissement : la source ${id} n'est citée nulle part`);
 }
+
+// Les lignes de l'atlas doivent retomber sur les totaux imprimés, sauf écarts déjà signalés au lecteur.
+const m = yaml.load(fs.readFileSync("src/_data/methodes.yaml", "utf8"));
+for (const [famille, services] of Object.entries(m.totaux))
+  for (const [service, totaux] of Object.entries(services))
+    totaux.forEach((total, i) => {
+      if (total == null) return;
+      const somme = Object.values(m.articles).filter((a) => a.famille === famille).reduce((t, a) => t + (a[service][i] || 0), 0);
+      const nom = `${famille} ${service} ${m.annees[i]}`;
+      if ((somme !== total) !== m.ecarts_connus.includes(nom)) erreurs.push(`atlas : ${nom}, somme ${somme}, total imprimé ${total}`);
+    });
 
 console.log(`${pages.length} pages, ${citees.size} sources citées sur ${Object.keys(sources).length}.`);
 if (erreurs.length) {

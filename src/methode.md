@@ -30,7 +30,7 @@ Toute personne poursuivie est présumée innocente jusqu'à une condamnation dé
 Les recherches, la rédaction, les graphiques et le code ont été réalisés par Claude, un modèle d'Anthropic, à la demande et sous la direction du propriétaire du dépôt. Cela a deux conséquences pour le lecteur.
 
 - **Les erreurs possibles sont particulières.** Un modèle peut résumer un texte de façon plausible et fausse. C'est pourquoi chaque affirmation renvoie à une source que vous pouvez ouvrir. Le rapport 2025 du Comité R, son avis de juin 2026 et le budget de la Sûreté ont été lus en entier. D'autres longs documents l'ont été par extraits, ce que leur notice indique.
-- **Une vérification humaine reste nécessaire** avant de citer ce site dans un article, un mémoire ou une procédure. Citez la source d'origine, pas nous.
+- **Une vérification humaine reste nécessaire** avant de citer ce site dans un article, un mémoire ou une procédure. Pour un fait, citez la source d'origine, pas nous.
 
 ## Les erreurs que nous avons déjà trouvées dans notre propre travail
 
@@ -41,9 +41,7 @@ Avant publication, les chiffres et les pages cités ont été comparés aux docu
 - Le budget de la Sûreté était annoncé comme introuvable. Il est public.[@ch-budget-justice|p. 59-63]
 - Nous reprenions les hausses de 300 % et 250 % des recherches dans les données de voyage. Le calcul donne 200 % et 180 %.[@cri2025|p. 31 et 37]
 
-Après la mise en ligne, une cinquième erreur a été trouvée et corrigée.
-
-- Nous écrivions que recevoir un secret d'État n'était plus puni du tout. L'infraction a bien été annulée en janvier 2026, mais la Chambre l'a réécrite en mars, avec une condition d'intention.[@ch-1160-pleniere] Le site est resté faux sur ce point du 27 décembre 2026 jusqu'à cette correction.
+Depuis la mise en ligne, chaque erreur corrigée est notée dans le [journal des modifications](/journal/), avec ce qui était faux et ce qui le remplace.
 
 Il en reste sans doute.
 

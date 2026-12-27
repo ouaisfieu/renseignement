@@ -1,6 +1,6 @@
 ---
 titre: "Les voisins font-ils mieux ?"
-ordre: 9
+ordre: 12
 chapo: "Comparer des services secrets est presque impossible. Comparer ce que leurs contrôleurs publient l'est beaucoup moins, et la Belgique n'a pas à rougir partout."
 voir:
   - ["Compter la surveillance", "/analyses/compter-la-surveillance/"]
@@ -29,7 +29,7 @@ Le tableau par article de loi que publie le Comité R est d'une précision rare 
 
 ## Là où elle est en retard
 
-- **Le nombre de personnes.** La France le donne, la Belgique non.
+- **Le nombre de personnes.** La France le donne au public. En Belgique, la loi impose au Comité R de l'indiquer à la Chambre,[@cr2021|p. 83] mais aucun rapport public ne le reprend.
 - **La technologie.** L'organe néerlandais de contrôle a mis en ligne en 2026 des rapports sur les grands ensembles de données et l'intelligence artificielle.[@ctivd-docs] Le Comité R en est à demander l'accès aux modèles et aux journaux.[@avis2026|p. 11]
 - **Le ton.** Aux Pays-Bas, la commission d'autorisation écrit en public que les services « vont trop loin ».[@tib2025] En Belgique, il faut lire un compte rendu de commission pour deviner un désaccord.
 

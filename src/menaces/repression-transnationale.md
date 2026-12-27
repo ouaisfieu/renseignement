@@ -14,7 +14,7 @@ La Sûreté décrit des régimes autoritaires qui surveillent et intimident leur
 
 En 2025, les Comités P et R ont constaté que l'OCAM n'avait pas de cadre pour évaluer la menace contre des opposants. En deux ans, il n'avait mené que six évaluations de ce type. La police en avait signalé cinq en 2023.[@bx1-opposants]
 
-En août 2025, un journaliste et opposant congolais a été agressé à [Tirlemont](/affaires/tirlemont/). Le Comité R a conclu que la Sûreté disposait d'informations qu'elle avait mal traitées, que le SGRS n'avait pas eu de documentaliste attitré pour ce pays de fin 2023 à 2025, et qu'il manquait une gestion centralisée de l'information.[@rtbf-luwara]
+En août 2025, un journaliste et opposant congolais a été agressé à [Tirlemont](/affaires/tirlemont/). Le Comité R a conclu que la Sûreté disposait d'informations qu'elle avait mal traitées, que le SGRS n'avait pas eu de documentaliste attitré pour ce pays de fin 2023 à 2025, et qu'il manquait une gestion centralisée de l'information.[@enq-tirlemont|p. 16 et 24] Une règle disant quand avertir une personne menacée est demandée [depuis 2012](/recommandations/#avertir). Elle n'existe pas.
 
 ::: analyse Pourquoi ces affaires passent sous le radar
 Une menace contre une entreprise ou une ambassade a un propriétaire : quelqu'un appelle, quelqu'un répond. Un réfugié menacé doit convaincre une police locale que son pays d'origine le fait suivre. S'il n'y parvient pas, son dossier n'entre jamais dans le circuit du renseignement. Le chiffre de cinq signalements en un an mesure moins la menace que la difficulté de la signaler.

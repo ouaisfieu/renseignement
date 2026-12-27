@@ -1,0 +1,23 @@
+# Constats officiels répétés d'une affaire à l'autre. Une case = un document officiel fait ce constat dans ce dossier.
+defauts:
+  - {id: partage, court: "Info non partagée", nom: "L'information existait, mais ailleurs"}
+  - {id: ecart, court: "Section écartée", nom: "Ceux qui savaient ont été tenus à l'écart"}
+  - {id: ecrit, court: "Pas d'écrit", nom: "Rien n'est écrit"}
+  - {id: fait, court: "Doute effacé", nom: "Une supposition devient un fait"}
+  - {id: loi, court: "Hors mission", nom: "On confie aux services, ou ils font, ce que la loi ne prévoit pas"}
+  - {id: allie, court: "Allié non suivi", nom: "On ne regarde pas les alliés"}
+  - {id: controle, court: "Contrôle freiné", nom: "Le contrôleur n'obtient pas tout"}
+dossiers:
+  - {annee: "1981", nom: "Circuit parallèle", lien: "/histoire/circuit-parallele/", constats: {ecart: "[@cr2009|p. 28 et 30]", ecrit: "[@cr2009|p. 28]", fait: "[@cr2009|p. 29]", controle: "[@cr2009|p. 26-27]"}}
+  - {annee: "1982", nom: "WNP", lien: "/histoire/wnp/", constats: {ecart: "[@enq-1990|p. 286]", ecrit: "[@enq-1990|p. 286]", controle: "[@enq-1990|p. 373]"}}
+  - {annee: "1990", nom: "Réseau Gladio", lien: "/histoire/reseaux-clandestins/", constats: {controle: "[@senat-gladio]"}}
+  - {annee: "1994", nom: "Rwanda", lien: "/histoire/rwanda-1994/", constats: {partage: "[@cr1996|p. 130-131 du PDF]", fait: "[@cr1996|p. 131 du PDF]", controle: "[@cr1996|p. 131 du PDF]"}}
+  - {annee: "2002", nom: "Islamisme après le 11 septembre", lien: "/histoire/naissance-du-controle/", constats: {partage: "[@cr2002|p. 11]"}}
+  - {annee: "2003", nom: "Juste Lipse", lien: "/histoire/juste-lipse/", constats: {partage: "[@cr2010|p. 12]", ecart: "[@cr2010|p. 10 et 12]", ecrit: "[@cr2010|p. 13]", controle: "[@cr2010|p. 8]"}}
+  - {annee: "2006", nom: "Erdal et Kimyongür", lien: "/histoire/erdal-kimyongur/", constats: {ecrit: "[@cr2006|p. 25]", fait: "[@cr2006|p. 50]", loi: "[@cr2006|p. 31 et 57]"}}
+  - {annee: "2006", nom: "CIA et SWIFT", lien: "/histoire/echelon-cia-swift/", constats: {allie: "[@cr2006|p. 37]", controle: "[@cr2006|p. 36]"}}
+  - {annee: "2008", nom: "Belliraj", lien: "/histoire/belliraj/", constats: {partage: "[@cr2009|p. 37]", fait: "[@cr2009|p. 36-37]"}}
+  - {annee: "2010", nom: "Attentat manqué de Copenhague", constats: {partage: "[@cr2011|p. 25]", ecrit: "[@cr2011|p. 23-24]"}}
+  - {annee: "2018", nom: "Entrave sans loi", lien: "/analyses/savoir-ou-agir/", constats: {loi: "[@enq-entrave|p. 4 et 10]"}}
+  - {annee: "2023", nom: "Attentat du 16 octobre", lien: "/affaires/attentat-16-octobre-2023/", constats: {partage: "[@enq-lassoued-ocam|p. 11]"}}
+  - {annee: "2025", nom: "Tirlemont", lien: "/affaires/tirlemont/", constats: {partage: "[@enq-tirlemont|p. 19]"}}

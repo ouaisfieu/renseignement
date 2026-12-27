@@ -1,10 +1,25 @@
-- {date: "1830", titre: "Naissance de la Sûreté publique", texte: "Le Gouvernement provisoire crée l'administration dont la VSSE est l'héritière.[@vsse-histoire]", theme: institutions}
+- {date: "15 octobre 1830", titre: "Naissance de la Sûreté publique", texte: "Onze jours après l'indépendance, le Gouvernement provisoire crée l'administration dont la VSSE est l'héritière.[@enq-1990|p. 279-280]", theme: institutions, lien: /histoire/origines/}
 - {date: "1915", titre: "Premier service de renseignement militaire", texte: "Il naît pendant la Première Guerre mondiale.[@vsse-histoire]", theme: institutions}
-- {date: "1929", titre: "Une direction « Sûreté de l'État »", texte: "Elle est créée après le scandale des « Faux d'Utrecht ».[@vsse-histoire]", theme: institutions}
+- {date: "1929", titre: "L'armée perd son contre-espionnage", texte: "Un faux document vendu à Utrecht fait scandale. La Sûreté militaire est dissoute, et la direction « Sûreté de l'État » naît à la Justice.[@ucl-utrecht] [@vsse-histoire]", theme: institutions}
 - {date: "1940-1945", titre: "Reconstitution à Londres", texte: "L'occupant dissout le service ; le gouvernement en exil le rétablit.[@vsse-histoire]", theme: institutions}
-- {date: "1991", titre: "Rapport du Sénat sur les réseaux stay-behind", texte: "Il paraît dans le sillage des révélations italiennes sur Gladio.[@wiki-staybehind]", theme: controle}
-- {date: "1991", titre: "Création du Comité R", texte: "Le contrôle externe des services commence.[@vsse-histoire]", theme: controle}
+- {date: "18 août 1950", titre: "Assassinat de Julien Lahaut", texte: "Le président du Parti communiste est abattu chez lui. Une étude de 2015 l'attribue à un réseau anticommuniste privé.[@lahaut]", theme: affaires}
+- {date: "17 janvier 1961", titre: "Assassinat de Patrice Lumumba", texte: "Une commission de la Chambre conclura en 2001 à une responsabilité morale de certains ministres belges.[@lumumba]", theme: affaires, lien: /histoire/congo-1960/}
+- {date: "1981", titre: "Un circuit parallèle à la Sûreté", texte: "Des notes non vérifiées sont remises à un ministre. L'État devra s'en excuser, quarante-deux ans plus tard.[@cr2009|p. 28-30] [@lalibre-bonvoisin]", theme: affaires, lien: /histoire/circuit-parallele/}
+- {date: "1981-1984", titre: "La Sûreté et le WNP", texte: "Un commissaire donne des cours de filature à un groupe clandestin d'extrême droite.[@enq-1990|p. 282 et 373]", theme: affaires, lien: /histoire/wnp/}
+- {date: "30 avril 1990", titre: "La commission sur le banditisme réclame une loi", texte: "Elle juge le contrôle de la Sûreté « insuffisant, voire, dans certains cas, inexistant ».[@enq-1990|p. 292]", theme: controle}
+- {date: "23 novembre 1990", titre: "Dissolution du réseau stay-behind", texte: "Décision du Conseil des ministres.[@cr1997|p. 108 du PDF]", theme: institutions}
+- {date: "18 juillet 1991", titre: "Une loi crée le Comité R", texte: "Le contrôle externe des services commence, sept ans avant la loi sur les services eux-mêmes.[@vsse-histoire]", theme: controle, lien: /histoire/naissance-du-controle/}
+- {date: "1er octobre 1991", titre: "Rapport du Sénat sur Gladio", texte: "Les responsables du réseau refusent de donner les noms de ses membres.[@senat-gladio]", theme: controle, lien: /histoire/reseaux-clandestins/}
+- {date: "7 avril 1994", titre: "Dix Casques bleus belges assassinés à Kigali", texte: "Les services avaient des informations, qui n'ont pas été réunies.[@cr1996|p. 130-131 du PDF] [@senat-rwanda]", theme: affaires, lien: /histoire/rwanda-1994/}
+- {date: "20 février 1997", titre: "Premier protocole entre les deux services", texte: "Il ne couvrira pas l'islamisme, constate le Comité R en 2002.[@cr1997|p. 180 du PDF] [@cr2002|p. 11]", theme: institutions}
 - {date: "30 novembre 1998", titre: "Loi organique des services", texte: "Première base légale d'ensemble pour la Sûreté et le SGRS.[@loi1998]", theme: droit}
+- {date: "19 mars 2003", titre: "Des micros au Conseil de l'Union européenne", texte: "La presse révèle des dispositifs d'écoute dans le bâtiment Juste Lipse.[@cr2010|p. 6]", theme: affaires, lien: /histoire/juste-lipse/}
+- {date: "27 février 2006", titre: "Fuite de Fehriye Erdal", texte: "Elle échappe à la filature de la Sûreté, qui n'aurait pas dû en être chargée.[@cr2006|p. 28 et 31]", theme: affaires, lien: /histoire/erdal-kimyongur/}
+- {date: "23 juin 2006", titre: "L'affaire SWIFT", texte: "Les États-Unis consultent des virements traités par une société belge. Les services l'apprennent par la presse.[@cr2006|p. 39 et 44]", theme: affaires, lien: /histoire/echelon-cia-swift/}
+- {date: "10 juillet 2006", titre: "Loi créant l'OCAM", texte: "Un organe commun analyse désormais la menace terroriste et extrémiste.[@cr2010|p. 6]", theme: institutions, lien: /institutions/ocam/}
+- {date: "février 2008", titre: "Arrestation d'Abdelkader Belliraj au Maroc", texte: "La justice belge rendra un non-lieu en 2015.[@cr2009|p. 30] [@telquel-belliraj]", theme: affaires, lien: /histoire/belliraj/}
+- {date: "4 février 2010", titre: "Loi sur les méthodes particulières", texte: "Écoutes, observations et intrusions reçoivent un cadre et un contrôleur. En vigueur le 1er septembre.[@cr2010|p. 2]", theme: droit, lien: /droit/methodes/}
+- {date: "9 février 2011", titre: "Les anciens agents doivent témoigner", texte: "Deux anciens chefs de la Sûreté avaient refusé de répondre au Comité R.[@cr2010|p. 8]", theme: controle}
 - {date: "22 septembre 2011", titre: "Arrêt 145/2011", texte: "La Cour constitutionnelle censure le régime de notification sur demande.[@cc-145-2011] [@cc-41-2019|B.13]", theme: droit}
 - {date: "2013", titre: "Piratage de Belgacom", texte: "L'intrusion est rendue publique en septembre.[@bt-belgacom]", theme: affaires}
 - {date: "22 mars 2016", titre: "Attentats de Bruxelles et de Zaventem", texte: "La menace est portée au niveau 4.[@rtbf-ocam] Une commission d'enquête examine l'architecture de sécurité.[@ch-attentats]", theme: menaces}
@@ -12,6 +27,7 @@
 - {date: "23 octobre 2017", titre: "Rapport final de la commission attentats", texte: "Il demande une commission de suivi des recommandations.[@ch-attentats|p. 5]", theme: controle}
 - {date: "1er avril 2018", titre: "Arrestation d'un officier chinois en Belgique", texte: "Yanjun Xu est extradé vers les États-Unis en octobre.[@doj-xu]", theme: affaires}
 - {date: "octobre 2018", titre: "Belgacom : le parquet désigne le GCHQ", texte: "Londres refuse son aide judiciaire.[@bt-belgacom]", theme: affaires}
+- {date: "novembre 2018", titre: "La Sûreté s'organise pour entraver", texte: "Une note interne fixe la procédure, sans loi. Le Comité R juge en 2023 que l'entrave directe n'a « aucun fondement » légal.[@enq-entrave|p. 4 et 10]", theme: droit}
 - {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification.[@cc-41-2019]", theme: droit}
 - {date: "février 2021", titre: "Condamnation d'Assadollah Assadi", texte: "Vingt ans de prison à Anvers pour tentative d'attentat terroriste.[@cc-36-2023]", theme: affaires}
 - {date: "mai 2021", titre: "Disparition de Jürgen Conings", texte: "Le Comité R relève ensuite des erreurs « à tous les niveaux du SGRS ».[@rtbf-conings]", theme: affaires}
@@ -19,7 +35,10 @@
 - {date: "29 mars 2022", titre: "Expulsion de 21 diplomates russes", texte: "Ils sont soupçonnés d'espionnage et d'opérations d'influence.[@bx1-expulsions]", theme: menaces}
 - {date: "3 mars 2023", titre: "Arrêt 36/2023 sur le traité avec l'Iran", texte: "Le traité est validé, à condition d'informer les victimes.[@cc-36-2023]", theme: droit}
 - {date: "26 mai 2023", titre: "Assadi rendu à l'Iran", texte: "Un humanitaire belge est libéré le même jour, à Oman.[@lalibre-echange]", theme: affaires}
+- {date: "16 octobre 2023", titre: "Attentat à Bruxelles", texte: "Deux supporters suédois sont tués. Le ministre de la Justice démissionne le 20 octobre, à cause d'une demande d'extradition jamais traitée.[@enq-lassoued-r|p. 3] [@lalibre-vq]", theme: menaces, lien: /affaires/attentat-16-octobre-2023/}
+- {date: "23 novembre 2023", titre: "L'État condamné à s'excuser pour une note de 1981", texte: "Arrêt de la cour d'appel de Liège dans le dossier de Bonvoisin.[@lalibre-bonvoisin]", theme: droit}
 - {date: "1er janvier 2024", titre: "L'ANS rejoint la VSSE", texte: "[@ir2025|p. 39]", theme: institutions}
+- {date: "27 mars 2024", titre: "Francisca Bostyn nommée à la tête de la Sûreté", texte: "La fonction était exercée à titre provisoire depuis mai 2022.[@lalibre-bostyn] [@cr2022|p. 148]", theme: institutions}
 - {date: "8 avril 2024", titre: "L'ingérence devient une infraction", texte: "Entrée en vigueur des dispositions sur le secret d'État et l'ingérence.[@loi-ibis]", theme: droit}
 - {date: "29 mai 2024", titre: "Voice of Europe : perquisitions", texte: "Elles visent un collaborateur du Parlement européen.[@presse-voe]", theme: affaires}
 - {date: "septembre 2024", titre: "Première demande d'avis préjudiciel", texte: "Elle vient de la chambre des mises en accusation, dans le Qatargate.[@ch-cr2024|p. 5]", theme: controle}
@@ -45,4 +64,5 @@
 - {date: "1er septembre 2026", titre: "Nouveau Code pénal", texte: "L'ingérence passe à l'article 546.[@cp-mapping]", theme: droit}
 - {date: "24 septembre 2026", titre: "L'OCAM met en cause l'Iran", texte: "Son directeur s'exprime à la RTBF ; le niveau 3 est maintenu.[@bt-iran] [@rtbf-ocam]", theme: menaces}
 - {date: "12 décembre 2026", titre: "Démission du gouvernement De Wever", texte: "La réforme du renseignement n'est pas votée.[@avenir-demission]", theme: institutions}
+- {date: "22 décembre 2026", titre: "La réforme approuvée en deuxième lecture", texte: "Le gouvernement démissionnaire valide l'avant-projet. Il reste à le déposer et à le voter.[@lalibre-lecture2]", theme: droit}
 - {date: "24 décembre 2026", titre: "Alerte dans l'industrie de défense", texte: "Le SGRS avertit plusieurs entreprises d'une menace de drones ou d'incendie.[@tv5-defense]", theme: menaces}

@@ -23,14 +23,14 @@ Ce n'est pas une erreur. C'est une question de définition, et elle change tout 
 
 ## Ce que disent les archives
 
-Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : elle « calcule en nombre de dossiers », un dossier pouvant contenir plusieurs méthodes.[@cr2021|p. 85] Un petit graphique accompagne la phrase, sans les chiffres. Nous en avons mesuré les points, avec une marge d'erreur de l'ordre de 2 %, et nous les avons comparés aux deux séries publiées.
+Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : elle « calcule en nombre de dossiers », un dossier pouvant contenir plusieurs méthodes.[@cr2021|p. 85] Un petit graphique accompagne la phrase, sans les chiffres. Nous en avons mesuré les points, avec une marge d'erreur de l'ordre de 2 %, et nous les avons comparés aux deux séries publiées. L'un de ces points peut être vérifié : nous lisions environ 1 040 dossiers pour 2020, et la Sûreté en a publié 1 038 dans son rapport de l'époque.[@ra2020|p. 28]
 
 {% graphique "deux-comptes" %}
 
 | Année | Dossiers | Publié par la Sûreté | Méthodes selon le Comité R |
 |---|---|---|---|
 | 2019 | environ 1 110[@cr2021|p. 85] | 1 125[@ir2023|p. 28] | 2 230[@cr2022|p. 63] |
-| 2020 | environ 1 040[@cr2021|p. 85] | 1 118[@ir2023|p. 28] | 2 140[@cr2022|p. 63] |
+| 2020 | **1 038**[@ra2020|p. 28] | 1 118[@ir2023|p. 28] | 2 140[@cr2022|p. 63] |
 | 2021 | environ 770[@cr2021|p. 85] | 1 067[@ir2023|p. 28] | 1 570[@cr2022|p. 63] |
 | 2022 | non trouvé | 1 519[@ir2023|p. 28] | 2 047[@cr2022|p. 63] |
 | 2024 | 1 144[@cr2024|p. 10] | non trouvé | 2 263[@cr2024|p. 10] |
@@ -39,7 +39,14 @@ Deux ans plus tôt, le même Comité décrivait la même Sûreté autrement : el
 ::: analyse L'unité de la Sûreté a changé en chemin
 Le rapport entre dossiers et méthodes ne bouge pas : environ deux méthodes par dossier en 2019, 2020, 2021, 2024 et 2025. C'est l'étalon.
 
-Le chiffre publié par la Sûreté, lui, glisse. En 2019, il se confond avec le nombre de dossiers. En 2021, il le dépasse de près de 40 %. En 2025, de 73 %. Le service ne compte donc plus des dossiers, et pas encore des méthodes. Le changement commence vers 2021, et aucun rapport consulté ne le signale. C'est une déduction, tirée en partie d'une lecture de graphique. Seule la Sûreté peut la confirmer.
+Le chiffre publié par la Sûreté, lui, glisse. En 2019, il se confond avec le nombre de dossiers. En 2021, il le dépasse de près de 40 %. En 2025, de 73 %. Le service ne compte donc plus des dossiers, et pas encore des méthodes. Aucun rapport consulté ne le signale.
+:::
+
+::: ecart Deux totaux de la Sûreté pour la même année
+- **Son rapport 2020** annonce 1 038 « dossiers sur les méthodes BIM », dont 756 spécifiques et 282 exceptionnels.[@ra2020|p. 28]
+- **Son rapport 2023** donne 1 118 pour cette même année 2020.[@ir2023|p. 28]
+
+Le service a donc recompté le passé avec une autre unité, sans le dire. C'est la preuve la plus nette que la courbe publiée n'est pas homogène. Ce que compte exactement le nouveau chiffre reste inconnu.
 :::
 
 ## Trois histoires avec les mêmes faits
@@ -64,7 +71,7 @@ Pour 2023, le Comité a repris « pour la première fois » les chiffres fournis
 
 {% graphique "bim-services" %}
 
-De 2013 à 2018, dans les années des attentats, la Sûreté passe de 1 224 à 2 315 méthodes. Après un creux en 2021, elle est revenue à ce niveau : 2 386 en 2025. Le SGRS a fait le chemin inverse : stable jusqu'en 2018, avec 130 méthodes, il en déploie 749 en 2025.[@cr2022|p. 63] [@cri2025|p. 25]
+De 2013 à 2018, dans les années des attentats, la Sûreté passe de 1 224 à 2 315 méthodes. Et encore, ce chiffre officiel cache l'essentiel de la hausse, parce qu'une catégorie entière est sortie du décompte en 2016 : voir [Le bond que la statistique a masqué](/analyses/bond-de-2016/). Après un creux en 2021, elle est revenue à ce niveau : 2 386 en 2025. Le SGRS a fait le chemin inverse : stable jusqu'en 2018, avec 130 méthodes, il en déploie 749 en 2025.[@cr2022|p. 63] [@cri2025|p. 25]
 
 ::: analyse Selon l'année de départ, le responsable change
 Depuis 2018, neuf méthodes supplémentaires sur dix sont militaires : 619 sur 690. Depuis 2013, c'est l'inverse, deux sur trois sont civiles. Aucun des deux calculs n'est faux. Une évolution présentée sans justifier l'année de départ mérite donc la même méfiance qu'un chiffre présenté sans son unité.
@@ -75,7 +82,7 @@ Le SGRS n'a ouvert que 237 dossiers en 2025, avec 3,2 méthodes chacun, contre d
 ## Ce que nous ne pouvons pas dire
 
 ::: ombre Combien de personnes ?
-Ni les dossiers, ni les opérations, ni les méthodes ne disent combien de personnes ont été surveillées. Le Comité R précise d'ailleurs qu'une seule autorisation peut viser plusieurs personnes, lieux ou objets.[@cr2021|p. 86] La France le publie : 25 332 en 2025.[@cnctr2025] Ce chiffre manque en Belgique, et il répondrait mieux que tous les autres à la question que se pose un citoyen.
+Ni les dossiers, ni les opérations, ni les méthodes ne disent combien de personnes ont été surveillées. Le Comité R précise d'ailleurs qu'une seule autorisation peut viser plusieurs personnes, lieux ou objets.[@cr2021|p. 86] La France le publie : 25 332 en 2025.[@cnctr2025] En Belgique, la loi impose au Comité R de l'indiquer à la Chambre, mais aucun rapport public ne le donne. Voir [Ce que le contrôleur ne publie plus](/analyses/indicateurs-disparus/).
 :::
 
 **La correction tient en une phrase**, que la Sûreté pourrait ajouter à son prochain rapport : « Une utilisation correspond à… ». Une [question parlementaire](/zones-d-ombre/) suffirait à l'obtenir.

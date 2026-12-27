@@ -7,5 +7,6 @@
   </header>
   {{ content | safe }}
   <!--SOURCES-->
+  {% if not eleventyExcludeFromCollections %}{% blocCiter titre, page.url, page.inputPath, site %}{% endif %}
 </div>
 {% endblock %}

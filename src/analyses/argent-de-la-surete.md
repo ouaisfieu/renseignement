@@ -1,6 +1,6 @@
 ---
 titre: "L'argent est arrivé cinq ans après"
-ordre: 4
+ordre: 7
 chapo: "Nous avons reconstitué treize ans de budget de la Sûreté de l'État. En 2020, quatre ans après les attentats de Bruxelles, elle disposait du même pouvoir d'achat qu'en 2013. Le doublement est venu ensuite."
 voir:
   - ["La Sûreté de l'État", "/institutions/vsse/"]
@@ -24,14 +24,14 @@ L'inflation aggrave le tableau.
 En euros de 2025, la Sûreté dispose de 61,3 millions en 2013 et de 61,2 millions en 2020. Sept ans, deux vagues d'attentats, une commission d'enquête, et un budget ordinaire immobile.
 
 ::: analyse L'urgence en provisions, la structure en attente
-De l'argent est pourtant arrivé. Mais il est passé par une autre porte. La Sûreté publie pour elle-même des montants plus élevés que les nôtres : 48,7 millions en 2017, 63,4 en 2018, 58,9 en 2019.[@ra2020|p. 6] L'écart dépasse cinq millions en 2019. Le service en donne la raison : une provision interdépartementale contre le terrorisme, dont la baisse, écrit-il, marque « *the end of the terro-budget* ».[@ra2020|p. 6]
+De l'argent est pourtant arrivé. Mais il est passé par une autre porte. La Sûreté publie pour elle-même des montants plus élevés que les nôtres : 48,7 millions en 2017, 63,4 en 2018, 58,9 en 2019.[@ra2019|p. 6] L'écart dépasse cinq millions en 2019. Le service en donne la raison : une provision interdépartementale contre le terrorisme, dont la réduction, écrit-il, marque la « fin de l'enveloppe "terrorisme" ».[@ra2019|p. 6]
 
-Cet argent a servi à de l'informatique et à des embauches. Mais une provision se rediscute chaque année : elle ne construit pas un service. Les effectifs le montrent : 627 personnes en 2017, 564 en 2020.[@ra2020|p. 6] [@ir2023|p. 34] Après les attentats, la Sûreté a grandi un an, puis rétréci trois ans.
+Cet argent a servi à de l'informatique et à des embauches. Mais une provision se rediscute chaque année : elle ne construit pas un service. Les effectifs le montrent : 627 personnes en 2017, 564 en 2020.[@ra2019|p. 6] [@ir2023|p. 34] Après les attentats, la Sûreté a grandi un an, puis rétréci trois ans.
 :::
 
 ## Ce que le service disait alors
 
-En 2019, la VSSE demande publiquement le triplement de son budget et le doublement de son personnel. Elle écrit que, faute de moyens, certaines menaces ne sont pas suffisamment couvertes.[@ra2020|p. 5]
+En 2019, la VSSE demande publiquement le triplement de son budget et le doublement de son personnel. Elle écrit que, faute de moyens, certaines menaces ne sont pas suffisamment couvertes.[@ra2019|p. 5]
 
 La réponse vient avec le gouvernement suivant. De 2020 à 2024, le budget passe de 49,5 à 105,2 millions. Même inflation déduite, il augmente de trois quarts.
 

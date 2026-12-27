@@ -1,0 +1,27 @@
+# Du plus récent au plus ancien. type : ajout, mise-a-jour ou correction. Une correction dit ce qui était faux.
+- date: "27 décembre 2026"
+  iso: "2026-12-27T18:00:00+01:00"
+  titre: "Le site devient un ouvrage de référence"
+  notes:
+    - {type: ajout, texte: "Treize pages d'[histoire](/histoire/), de 1830 à 2010, et la liste des [dirigeants](/histoire/dirigeants/) depuis 1830."}
+    - {type: ajout, texte: "[Les mêmes constats depuis quarante ans](/analyses/memes-constats/) : treize affaires comparées, sept défauts qui reviennent."}
+    - {type: ajout, texte: "Deux dossiers : l'[attentat du 16 octobre 2023](/affaires/attentat-16-octobre-2023/) et le [dossier Katanga](/affaires/dossier-katanga/)."}
+    - {type: ajout, texte: "Sept [guides pratiques](/guides/) : quinze questions fréquentes, porter plainte, contester un refus, savoir si l'on est fiché, réagir à une approche, consulter les archives, lire un chiffre."}
+    - {type: ajout, texte: "Le [suivi de 31 recommandations](/recommandations/) du Comité R, et l'[atlas des méthodes](/atlas/) depuis 2010."}
+    - {type: ajout, texte: "Une [bibliothèque](/sources/bibliotheque/) des rapports du Comité R, avec l'index de 286 enquêtes, et l'export des sources en BibTeX, CSL-JSON et CSV."}
+    - {type: mise-a-jour, texte: "La [réforme de 2026](/droit/reforme-2026/) tient compte de l'avis du Comité R et de la deuxième lecture du 22 décembre."}
+    - {type: correction, texte: "Nous écrivions que la réforme de la loi de 1998 était suspendue par la démission du gouvernement. Il l'a au contraire approuvée en deuxième lecture le 22 décembre 2026.[@lalibre-lecture2]"}
+    - {type: correction, texte: "Nous présentions l'entrave comme un pouvoir que la réforme de 2026 créerait. Un rapport du Comité R montre que la Sûreté l'organise depuis 2018 par des notes internes.[@enq-entrave|p. 4] La page [Savoir ou agir ?](/analyses/savoir-ou-agir/) a été réécrite."}
+    - {type: correction, texte: "Nous citions un « Annual Report 2020 » de la Sûreté. C'était le résumé anglais de son rapport 2019. Les renvois mènent maintenant à l'édition française complète."}
+    - {type: correction, texte: "La page sur [Tirlemont](/affaires/tirlemont/) s'appuyait sur un seul article de presse. Elle s'appuie désormais sur le rapport d'enquête lui-même."}
+- date: "27 décembre 2026, à midi"
+  iso: "2026-12-27T12:23:49+01:00"
+  titre: "Première série de corrections"
+  notes:
+    - {type: correction, texte: "Nous écrivions que recevoir un secret d'État n'était plus puni du tout. L'infraction a bien été annulée en janvier 2026, mais la Chambre l'a réécrite en mars, avec une condition d'intention.[@ch-1160-pleniere]"}
+    - {type: ajout, texte: "Treize ans de [budget de la Sûreté](/analyses/argent-de-la-surete/), reconstitués d'après les documents de la Chambre."}
+- date: "27 décembre 2026, au matin"
+  iso: "2026-12-27T12:03:45+01:00"
+  titre: "Mise en ligne"
+  notes:
+    - {type: ajout, texte: "Institutions, droit, menaces, affaires, analyses, données et registre des sources."}

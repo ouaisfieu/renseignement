@@ -10,8 +10,12 @@ ir2023:
   {titre: "Intelligence Report 2023", editeur: "Sûreté de l'État (VSSE)", date: "2024", url: "https://vsse.be/sites/default/files/2025-06/ra-vsse-2023-uk-batlight-v4-pager.pdf", type: service, langue: en, acces: lu}
 ir2022:
   {titre: "Intelligence Report 2021-2022", editeur: "Sûreté de l'État (VSSE)", date: "2023", url: "https://vsse.be/sites/default/files/2025-07/ra-vsse-2022-fr-web-r2_0.pdf", type: service, acces: lu}
+ra2018:
+  {titre: "Rapport d'activité 2017-2018", editeur: "Sûreté de l'État (VSSE)", date: "2018", url: "https://vsse.be/sites/default/files/2025-08/rapport-activite-2017-2018.pdf", type: service, acces: partiel}
+ra2019:
+  {titre: "Rapport annuel 2019", editeur: "Sûreté de l'État (VSSE)", date: "2020", url: "https://vsse.be/sites/default/files/2025-08/rapport-annuel-VSSE-2019-fr.pdf", type: service, acces: partiel}
 ra2020:
-  {titre: "Annual Report 2020", editeur: "Sûreté de l'État (VSSE)", date: "2021", url: "https://vsse.be/sites/default/files/2025-07/1-ra2020-uk-version6-single-light1.pdf", type: service, langue: en, acces: lu}
+  {titre: "Rapport annuel 2020", editeur: "Sûreté de l'État (VSSE)", date: "2021", url: "https://vsse.be/sites/default/files/2025-08/rapport_annuel_VSSE_2020_fr.pdf", type: service, acces: partiel}
 vsse-orga:
   {titre: "Organisation", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/organisation", type: service, acces: lu}
 vsse-histoire:
@@ -25,7 +29,7 @@ sgrs-shape:
 
 # --- Contrôle
 cri2025:
-  {titre: "Activiteitenverslag 2025", editeur: "Comité permanent R/I", date: "7 avril 2026, publié en juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/Comite-RI-Activiteitenverslag-2025_NL.pdf", type: controle, langue: nl, acces: lu}
+  {titre: "Rapport d'activités 2025", editeur: "Comité permanent R/I", date: "7 avril 2026, publié en juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/1785-CRI-Rapport-dactivite_FR-OPMAAK_AS.pdf", type: controle, acces: lu}
 cr2024:
   {titre: "Rapport d'activités 2024", editeur: "Comité permanent R", date: "2025", url: "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf", type: controle, acces: lu}
 cr2023:
@@ -38,6 +42,64 @@ cr2022:
   {titre: "Rapport d'activités 2022", editeur: "Comité permanent R", date: "2023", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2022.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
 cr2021:
   {titre: "Rapport d'activités 2021", editeur: "Comité permanent R", date: "2022", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2021_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2020:
+  {titre: "Rapport d'activités 2020", editeur: "Comité permanent R", date: "2021", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2020.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2019:
+  {titre: "Rapport d'activités 2019", editeur: "Comité permanent R", date: "2020", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2019.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2018:
+  {titre: "Rapport d'activités 2018", editeur: "Comité permanent R", date: "2019", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2018.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2017:
+  {titre: "Rapport d'activités 2017", editeur: "Comité permanent R", date: "2018", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2017.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2016:
+  {titre: "Rapport d'activités 2016", editeur: "Comité permanent R", date: "2017", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2016_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2015:
+  {titre: "Rapport d'activités 2015", editeur: "Comité permanent R", date: "2016", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2015.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2014:
+  {titre: "Rapport d'activités 2014", editeur: "Comité permanent R", date: "2015", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2014.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2013:
+  {titre: "Rapport d'activités 2013", editeur: "Comité permanent R", date: "2014", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2013.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2012:
+  {titre: "Rapport d'activités 2012", editeur: "Comité permanent R", date: "2013", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2012_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2011:
+  {titre: "Rapport d'activités 2011", editeur: "Comité permanent R", date: "2012", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2011.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2010:
+  {titre: "Rapport d'activités 2010", editeur: "Comité permanent R", date: "2011", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2010.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr1995:
+  {titre: "Rapport d'activités 1995", editeur: "Comité permanent R", date: "1995", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1995_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr1996:
+  {titre: "Rapport d'activités 1996", editeur: "Comité permanent R", date: "1997", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1996_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr1997:
+  {titre: "Rapport d'activités 1997", editeur: "Comité permanent R", date: "1998", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1997_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2001:
+  {titre: "Rapport d'activités 2001", editeur: "Comité permanent R", date: "2002", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2001_FR.pdf", type: controle, acces: partiel, note: "Lu : les propositions de mesures."}
+cr2003:
+  {titre: "Rapport d'activités 2003", editeur: "Comité permanent R", date: "2004", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2003_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2005:
+  {titre: "Rapport d'activités 2005", editeur: "Comité permanent R", date: "2006", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2005_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les recommandations."}
+cr2006:
+  {titre: "Rapport d'activités 2006", editeur: "Comité permanent R", date: "2007", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2006.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : les recommandations."}
+cr2007:
+  {titre: "Rapport d'activités 2007", editeur: "Comité permanent R", date: "2008", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2007.pdf", type: controle, acces: partiel, note: "Lu : le suivi des recommandations."}
+cr2008:
+  {titre: "Rapport d'activités 2008", editeur: "Comité permanent R", date: "2009", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2008.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : les recommandations."}
+cr2009:
+  {titre: "Rapport d'activités 2009", editeur: "Comité permanent R", date: "2010", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2009.pdf", type: controle, acces: partiel, note: "Lu : les recommandations."}
+enq-108:
+  {titre: "Ratification de la Convention 108+, rapport d'enquête 2023.300", editeur: "Comité permanent R", date: "2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/2023.300%20-%20Ratification%20de%20la%20Convention%20108+.pdf", type: controle, acces: lu}
+enq-tirlemont:
+  {titre: "La position d'information des services de renseignement sur l'agression d'un opposant politique, enquête 2025.320", editeur: "Comité permanent R/I", date: "15 juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/FR-TO-2025.320-TIENEN-UNCLASS.pdf", type: controle, acces: lu, note: "Version déclassifiée. La chronologie des informations reçues par les services reste secrète."}
+enq-cyber:
+  {titre: "La cybercapacité au sein du service de renseignement militaire, enquête 2025.317", editeur: "Comité permanent R/I", date: "5 février 2026", url: "https://comiteri.be/images/pdf/onderzoeksverslagen/UNCLASS%20RAPPORT%20FINAL%20CYBER.pdf", type: controle, acces: partiel, note: "Version déclassifiée."}
+enq-mandataires:
+  {titre: "La collecte d'informations sur des mandataires politiques, enquête 2024.313", editeur: "Comité permanent R", date: "2024", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202024.313%20-%20Rapport%20definitif%20FR%20UNCLASS.pdf", type: controle, acces: lu, note: "Version déclassifiée."}
+enq-fonds:
+  {titre: "Suivi des recommandations sur les fonds spéciaux, enquête 2020.280", editeur: "Comité permanent R", date: "31 janvier 2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202020%20280%20Fonds%20sp%C3%A9ciaux%20-%20UNCLASS%20FR.pdf", type: controle, acces: partiel, note: "Version déclassifiée."}
+enq-attentats:
+  {titre: "Le suivi des recommandations de la commission d'enquête sur les attentats, enquête 2022.294", editeur: "Comité permanent R", date: "2022", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/Eindrapport_FR_Notitienummer_2022_294.pdf", type: controle, acces: partiel}
+enq-entrave:
+  {titre: "Analyse juridique de la « disruption » par les services de renseignement, rapport 2022.295", editeur: "Comité permanent R", date: "20 janvier 2023", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TO%202022%20295%20Disruption%20-%20rapport%20FR%2020.01.2023.pdf", type: controle, acces: lu}
+enq-prisons:
+  {titre: "Le suivi des détenus condamnés pour terrorisme ou radicalisés, pendant et après leur détention, enquête 2019.273", editeur: "Comité permanent R", date: "31 mai 2022", url: "https://www.comiteri.be/images/pdf/eigen_publicaties/TERRO%20PRISON%20UNCLASS_FR.pdf", type: controle, acces: partiel}
 tib2025:
   {titre: "AIVD en MIVD gaan te ver (rapport annuel 2025 de la TIB)", editeur: "Security.NL", date: "14 avril 2026", url: "https://www.security.nl/posting/932617/Toetsingscommissie+Inzet+Bevoegdheden%3A+AIVD+en+MIVD+gaan+te+ver", type: presse, langue: nl, acces: lu}
 ctivd2025:
@@ -149,6 +211,12 @@ cm-loi:
   {titre: "Mise à jour de la loi organique des services de renseignement et de sécurité", editeur: "news.belgium.be", date: "24 avril 2026", url: "https://news.belgium.be/fr/mise-jour-de-la-loi-organique-des-services-de-renseignement-et-de-securite", type: gouvernement, acces: lu}
 vsse-cadre:
   {titre: "Le cadre légal", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/le-cadre-legal", type: service, acces: lu}
+statut-2024:
+  {titre: "Statut unifié pour le personnel des services de renseignement et de sécurité", editeur: "Conseil des ministres", date: "17 mai 2024", url: "https://news.belgium.be/fr/statut-unifie-pour-le-personnel-des-services-de-renseignement-et-de-securite", type: gouvernement, acces: lu}
+statut-2026:
+  {titre: "Statut du personnel de la Sûreté de l'État", editeur: "Conseil des ministres", date: "18 juillet 2026", url: "https://news.belgium.be/fr/node/44358/pdf", type: gouvernement, acces: lu}
+police-vsse2020:
+  {titre: "La Police fédérale et la Sûreté de l'État signent un protocole de coopération relatif à l'échange international", editeur: "Police fédérale", date: "10 septembre 2020", url: "https://www.police.be/5998/fr/node/25834", type: gouvernement, acces: lu}
 
 # --- Presse et analyses
 lalibre-ocam2015:
@@ -159,6 +227,8 @@ vrt-bim2018:
   {titre: "Les services de renseignement n'ont jamais eu autant recours aux méthodes particulières", editeur: "VRT NWS", date: "18 décembre 2019", url: "https://www.vrt.be/vrtnws/fr/2019/12/18/les-services-de-renseignement-n-ont-jamais-eu-autant-recours-aux/", type: presse, acces: lu}
 rtbf-reserves:
   {titre: "Faut-il élargir les compétences des services de renseignement belges ? Le Comité R émet quelques réserves", editeur: "RTBF", date: "30 juin 2026", url: "https://www.rtbf.be/article/faut-il-elargir-les-competences-des-services-de-renseignement-belges-le-comite-r-emet-quelques-reserves-11749568", type: presse, acces: lu}
+lalibre-lecture2:
+  {titre: "Le Conseil des ministres valide la mise à jour de la loi sur les services de renseignement", editeur: "La Libre (Belga)", date: "23 décembre 2026", url: "https://www.lalibre.be/dernieres-depeches/2026/12/23/le-conseil-des-ministres-valide-la-mise-a-jour-de-la-loi-sur-les-services-de-renseignement-64JXQ4ZIRVDRRJWU6LYRP2XCYU/", type: presse, acces: lu}
 ba-neutraliser:
   {titre: "Les services de renseignement belges seront autorisés à neutraliser activement les menaces", editeur: "Business AM", date: "23 décembre 2026", url: "https://fr.businessam.be/les-services-de-renseignement-belges-seront-autorises-non-seulement-a-detecter-les-menaces-mais-aussi-a-les-neutraliser-activement-a-lavenir/", type: presse, acces: lu}
 avenir-demission:
@@ -235,7 +305,113 @@ ey-ide:
   {titre: "Navigating the Belgian investment screening regime (rapport annuel 2025-2026 du CFI)", editeur: "EY Law", date: "2026", url: "https://www.eylaw.be/insights/navigating-the-belgian-investment-screening-regime-insights-from-the-interfederal-screening-committees-latest-annual-report-2025-2026", type: reference, langue: en, acces: lu}
 lalibre-ide:
   {titre: "Près de 200 investissements étrangers passés au crible par la Belgique", editeur: "La Libre", date: "22 septembre 2026", url: "https://www.lalibre.be/economie/conjoncture/2026/09/22/pres-de-200-investissements-etrangers-passes-au-crible-par-la-belgique-WXKS3VSNLJHN5KRS5SVZUWFLDA/", type: presse, acces: lu}
-wiki-staybehind:
-  {titre: "Stay-behind en Belgique", editeur: "Wikipédia", date: "consulté en 2025", url: "https://fr.wikipedia.org/wiki/Stay-behind_en_Belgique", type: reference, acces: lu, note: "Source secondaire, utilisée pour une synthèse du rapport du Sénat de 1991."}
 wiki-2026:
   {titre: "2026 in Belgium", editeur: "Wikipédia", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/2026_in_Belgium", type: reference, langue: en, acces: lu, note: "Source secondaire, utilisée comme index de presse."}
+lalibre-accord2016:
+  {titre: "Un besoin urgent d'un accord entre la police et la Sûreté de l'État", editeur: "La Libre", date: "18 novembre 2016", url: "https://www.lalibre.be/belgique/2016/11/18/un-besoin-urgent-dun-accord-entre-la-police-et-la-surete-de-letat-Y5YUSICHFNFJROJANLCFO5HK2Y/", type: presse, acces: lu}
+cr-faq:
+  {titre: "Plaintes : questions fréquentes", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/questions-frequentes/", type: controle, acces: lu}
+cr-dysf:
+  {titre: "Plaintes : dysfonctionnements d'un service", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/dysfonctionnements-dun-service/", type: controle, acces: lu}
+cr-mrd:
+  {titre: "Plaintes : méthodes particulières de renseignement", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/methodes-particulieres-de-renseignement/", type: controle, acces: lu}
+cr-dpa:
+  {titre: "Plaintes : traitements de données à caractère personnel", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/traitements-de-donnees-a-caractere-personnel/", type: controle, acces: lu}
+cr-alerte:
+  {titre: "Atteintes à l'intégrité : quels signalements ?", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/competences-comite/quels-signalements/", type: controle, acces: lu}
+cr-avis-actu:
+  {titre: "Avis juridique : projet de loi modifiant la loi renseignement et la loi classification", editeur: "Comité permanent R/I", date: "3 juin 2026", url: "https://www.comiteri.be/avis-juridique-7/", type: controle, acces: lu}
+br-delais:
+  {titre: "Introduire un recours : les délais", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/les-delais", type: controle, acces: lu}
+br-introduction:
+  {titre: "Introduire un recours : la forme", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/l-introduction-du-recours", type: controle, acces: lu}
+br-procedure:
+  {titre: "Introduire un recours : la procédure", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/la-procedure", type: controle, acces: lu}
+vsse-archives:
+  {titre: "Archives de la VSSE", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/archives-de-la-vsse", type: service, acces: lu}
+vsse-ara:
+  {titre: "Dossiers des agents et services de renseignement et d'action", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/dossiers-des-agents-et-services-de-renseignement-et-daction", type: service, acces: lu}
+vsse-outreach:
+  {titre: "Academic Outreach", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/academic-outreach", type: service, acces: lu}
+vsse-brochure:
+  {titre: "Espionnage et ingérence, êtes-vous concernés ?", editeur: "Sûreté de l'État (VSSE)", date: "13 décembre 2021", url: "https://vsse.be/sites/default/files/2025-08/web2-espionnage_et_ingerence-v2-simple.pdf", type: service, acces: lu}
+vsse-passport:
+  {titre: "Travel Security Passport", editeur: "Sûreté de l'État (VSSE)", date: "3 juillet 2026", url: "https://vsse.be/fr/actualites/travel-security-passport", type: service, acces: lu}
+rtbf-katanga1:
+  {titre: "Un entrepreneur belge, suspecté de trafic de matériel militaire, roulait pour les services de renseignement", editeur: "RTBF", date: "7 mars 2023", url: "https://www.rtbf.be/article/un-entrepreneur-belge-suspecte-de-trafic-de-materiel-militaire-roulait-pour-les-services-de-renseignement-11155687", type: presse, acces: lu}
+rtbf-katanga2:
+  {titre: "Trafic présumé de matériel militaire : le principal suspect détaille à la RTBF ses liens avec les Renseignements", editeur: "RTBF", date: "31 août 2023", url: "https://www.rtbf.be/article/trafic-presume-de-materiel-militaire-le-principal-suspect-detaille-a-la-rtbf-ses-liens-avec-les-renseignements-11247283", type: presse, acces: lu}
+pm-katanga:
+  {titre: "Projet coup de force en RDC : notre enquête exclusive sur les zones d'ombre des services de renseignement belges", editeur: "Paris Match Belgique", date: "19 décembre 2026", url: "https://www.parismatch.be/actualites/2026/12/19/projet-coup-de-force-en-rdc-notre-enquete-exclusive-sur-les-zones-dombre-des-services-de-renseignement-belges-GU55SI36UNGKZAMKKUF7GIQDUQ/", type: presse, acces: lu}
+
+# --- Histoire
+cr1994:
+  {titre: "Rapport d'activités 1994", editeur: "Comité permanent R", date: "1994", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1994_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les missions des services et leur collaboration."}
+cr1999:
+  {titre: "Rapport d'activités 1999", editeur: "Comité permanent R", date: "1999", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_1999_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : le chapitre sur Echelon."}
+cr2002:
+  {titre: "Rapport d'activités 2002", editeur: "Comité permanent R", date: "2003", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2002_FR.pdf", type: controle, acces: partiel, note: "Lu : les pages sur la collaboration entre les deux services."}
+cr2004:
+  {titre: "Rapport d'activités 2004", editeur: "Comité permanent R", date: "2005", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2004_FR.pdf", type: controle, acces: partiel, note: "Pages du fichier PDF. Lu : les pages sur la collaboration entre les deux services."}
+enq-1990:
+  {titre: "Enquête parlementaire sur la manière dont la lutte contre le banditisme et le terrorisme est organisée, rapport, doc. 59/8", editeur: "Chambre des représentants", date: "30 avril 1990", url: "https://www.lachambre.be/FLWB/PDF/47/0059/47K0059008.pdf", type: parlement, acces: partiel, note: "Bilingue. Lu : les chapitres sur les services de renseignement et les conclusions qui les concernent."}
+senat-gladio:
+  {titre: "Enquête parlementaire sur l'existence en Belgique d'un réseau de renseignements clandestin international, rapport, doc. 1117-4", editeur: "Sénat de Belgique", date: "1er octobre 1991", url: "https://www.senate.be/lexdocs/S0523/S05231297.pdf", type: parlement, acces: partiel, note: "Bilingue. Lu : l'introduction, l'historique du réseau et les constats sur les effectifs."}
+senat-rwanda:
+  {titre: "Commission d'enquête parlementaire concernant les événements du Rwanda, synthèse du rapport", editeur: "Sénat de Belgique", date: "6 décembre 1997", url: "https://www.senate.be/english/rwanda.html", type: parlement, langue: "en", acces: partiel}
+lumumba:
+  {titre: "Commission d'enquête sur l'assassinat de Patrice Lumumba, conclusions", editeur: "Chambre des représentants", date: "16 novembre 2001", url: "https://www.lachambre.be/kvvcr/pdf_sections/comm/lmb/conclusions.pdf", type: parlement, langue: "en", acces: lu, note: "Version anglaise publiée par la Chambre. Les citations sont traduites par nous."}
+rtbf-davignon:
+  {titre: "Dossier Lumumba : Étienne Davignon a interjeté appel de son renvoi en correctionnelle", editeur: "RTBF", date: "27 mars 2026", url: "https://www.rtbf.be/article/dossier-lumumba-etienne-davignon-a-interjete-appel-de-son-renvoi-en-correctionnelle-11701289", type: presse, acces: lu}
+wiki-davignon:
+  {titre: "Étienne Davignon", editeur: "Wikipédia (en anglais)", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/%C3%89tienne_Davignon", type: reference, langue: "en", acces: lu, note: "Utilisé pour la date du décès, d'après Politico Europe et le New York Times."}
+lahaut:
+  {titre: "Qui a tué Julien Lahaut ? Présentation des résultats de la recherche", editeur: "CEGESOMA", date: "2015", url: "https://www.cegesoma.be/docs/media/HistoirePublique/Conf_Lahaut_PressRelease_fr.pdf", type: reference, acces: partiel, note: "Dossier de presse de l'ouvrage d'E. Gerard, W. De Ridder et F. Muller."}
+docile:
+  {titre: "La Belgique docile, introduction et conclusion", editeur: "CEGESOMA", date: "2007", url: "https://www.cegesoma.be/docs/media/Divers/rapport_final_Intro_Conclusion.pdf", type: reference, acces: partiel}
+ucl-utrecht:
+  {titre: "L'affaire du faux d'Utrecht", editeur: "UCLouvain, exposition virtuelle Digithemis", date: "consulté en décembre 2026", url: "https://sites.uclouvain.be/digithemis/?p=37393", type: reference, acces: lu}
+ucl-annees30:
+  {titre: "Activités souterraines pendant les années 1930", editeur: "UCLouvain, exposition virtuelle Digithemis", date: "consulté en décembre 2026", url: "https://sites.uclouvain.be/digithemis/?p=37423", type: reference, acces: lu}
+vsse-administrateurs:
+  {titre: "Ligne du temps des administrateurs généraux", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/ligne-du-temps-administrateurs-generaux", type: service, acces: lu}
+wiki-defoy:
+  {titre: "Robert de Foy", editeur: "Wikipédia (en anglais)", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/Robert_de_Foy", type: reference, langue: "en", acces: lu, note: "Renvoie notamment à K. Lasoen, « 185 Years of Belgian Security Service », Journal of Intelligence History, 2016, et à Yad Vashem."}
+rtbf-brabant:
+  {titre: "Dossier tueurs du Brabant : la chambre des mises en accusation de Mons maintient la juge d'instruction en place", editeur: "RTBF", date: "25 février 2026", url: "https://www.rtbf.be/article/dossier-tueurs-du-brabant-la-chambre-des-mises-en-accusation-de-mons-maintient-en-place-la-juge-d-instruction-11685188", type: presse, acces: lu}
+dh-brabant:
+  {titre: "Tueurs du Brabant : l'enquête va être rouverte", editeur: "La DH, Belga", date: "27 janvier 2025", url: "https://www.dhnet.be/dernieres-depeches/2025/01/27/tueurs-du-brabant-lenquete-sur-les-tueries-du-brabant-va-etre-rouverte-VCHTOON42JBDZJBULX4GUKVK5A/", type: presse, acces: lu}
+enq-justelipse:
+  {titre: "Les écoutes découvertes dans le bâtiment Juste Lipse, enquête 2006.173", editeur: "Comité permanent R", date: "2010", url: "https://www.comiteri.be/images/pdf/onderzoeksverslagen/TO_2006_173_FR.pdf", type: controle, acces: partiel, note: "Lu : l'introduction, les conclusions et les réactions des services."}
+vrt-erdal:
+  {titre: "15 years for Fehriye Erdal", editeur: "VRT NWS", date: "20 février 2017", url: "https://www.vrt.be/vrtnws/en/2017/02/20/15_years_for_fehriyeerdal-1-2897144/", type: presse, langue: "en", acces: lu}
+police-erdal:
+  {titre: "Avis de recherche : Fehriye Erdal", editeur: "Police fédérale", date: "7 mars 2025", url: "https://www.police.be/avis-de-recherche/fr/node/18828", type: gouvernement, acces: lu}
+lalibre-dhkpc2007:
+  {titre: "La Cour de cassation brise l'arrêt DHKP-C", editeur: "La Libre Belgique", date: "19 avril 2007", url: "https://www.lalibre.be/belgique/2007/04/19/la-cour-de-cassation-brise-larret-dhkp-c-J3IMWITIZZEZNLQCJ4TKULRSJ4/", type: presse, acces: lu}
+lalibre-dhkpc2008:
+  {titre: "Le DHKP-C ou Bahar et la raison d'État", editeur: "La Libre Belgique", date: "8 février 2008", url: "https://www.lalibre.be/belgique/2008/02/08/le-dhkp-c-ou-bahar-et-la-raison-detat-WLFFGTRFDNDBLNZY2XAXG6LOWI/", type: presse, acces: lu}
+wiki-kimyongur:
+  {titre: "Bahar Kimyongür", editeur: "Wikipédia (en anglais)", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/Bahar_Kimyong%C3%BCr", type: reference, langue: "en", acces: lu, note: "Utilisé pour l'acquittement de décembre 2009, d'après Le Soir et Belga, dont les pages ne sont pas accessibles depuis notre outil."}
+telquel-belliraj:
+  {titre: "Non-lieu pour Abdelkader Belliraj en Belgique", editeur: "TelQuel", date: "20 avril 2015", url: "https://telquel.ma/2015/04/20/lieu-abdelkader-belliraj-en-belgique_1443178", type: presse, acces: lu}
+ledesk-belliraj:
+  {titre: "Grâce royale : Abdelkader Belliraj libéré après 17 ans de prison", editeur: "Le Desk", date: "31 mars 2025", url: "https://ledesk.ma/2025/03/31/grace-royale-abdelkader-belliraj-libere-apres-17-ans-de-prison/", type: presse, acces: lu}
+enq-lassoued-r:
+  {titre: "Enquête sur la position d'information des services de renseignement quant à l'attentat du 16 octobre 2023, enquête 2023.311", editeur: "Comité permanent R", date: "2024", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/TOEC%202023.311%20-%20Rapport%20definitif%20FR%20UNCLASS.pdf", type: controle, acces: lu}
+enq-lassoued-ocam:
+  {titre: "Enquête commune sur la position d'information de l'OCAM concernant l'attentat du 16 octobre 2023, enquête 2023.312", editeur: "Comités permanents P et R", date: "2024", url: "https://www.comiteri.be/images/pdf/toezichtsonderzoeken/rapport_denqu%C3%AAte_relative_%C3%A0_la_position_dinformation_de_lOrgane_de_Coordination_pour_lAnalyse_de_la_Menace_OCAM_concernant_lattentat_terroriste_survenu_le_16_octobre_2023.pdf", type: controle, acces: lu, note: "Pages du document."}
+lalibre-vq:
+  {titre: "Le ministre de la Justice Vincent Van Quickenborne démissionne des suites de l'attentat de Bruxelles", editeur: "La Libre Belgique", date: "20 octobre 2023", url: "https://www.lalibre.be/belgique/politique-belge/2023/10/20/le-ministre-de-la-justice-vincent-van-quickenborne-demissionne-des-suites-de-lattentat-de-bruxelles-cela-confirme-les-dysfonctionnements-XB76J4WUMFDPBG6CF4K4WFQ6WE/", type: presse, acces: lu}
+lalibre-csj:
+  {titre: "Attentat du 16 octobre à Bruxelles : le Conseil supérieur de la Justice pointe un dysfonctionnement au parquet de Bruxelles", editeur: "La Libre Belgique", date: "19 juin 2024", url: "https://www.lalibre.be/belgique/judiciaire/2024/06/19/attentat-du-16-octobre-a-bruxelles-le-conseil-superieur-de-la-justice-pointe-un-dysfonctionnement-au-parquet-de-bruxelles-KIVHUR7PGRCEVC57ZVT2GWZ7QY/", type: presse, acces: lu}
+lalibre-assises:
+  {titre: "Deux suspects renvoyés devant la cour d'assises pour leur complicité présumée avec le terroriste Abdesalem Lassoued", editeur: "La Libre Belgique", date: "15 juin 2026", url: "https://www.lalibre.be/belgique/judiciaire/2026/06/15/deux-complices-presumes-dabdesalem-lassoued-renvoyes-devant-la-cour-dassises-XIPOZ77O4RGFTHBVG2ZBSMIFVI/", type: presse, acces: lu}
+dh-lassoued:
+  {titre: "Trois ans d'emprisonnement pour le prévenu qui a fourni deux armes à Abdesalem Lassoued", editeur: "La DH, Belga", date: "12 novembre 2026", url: "https://www.dhnet.be/dernieres-depeches/2026/11/12/tc-bruxelles-trois-ans-demprisonnement-pour-le-prevenu-qui-a-fourni-deux-armes-a-abdesalem-lassoued-4ZPLDLZJJZFQXLF4RLBUAHNLH4/", type: presse, acces: lu}
+lalibre-bonvoisin:
+  {titre: "Le baron Benoît de Bonvoisin restaure son honneur après 43 ans de combat", editeur: "La Libre Belgique", date: "29 mars 2024", url: "https://www.lalibre.be/belgique/judiciaire/2024/03/29/le-baron-benoit-de-bonvoisin-restaure-son-honneur-apres-43-ans-de-combat-DBRLP4V4JVFMHFUPDSKZVULYEY/", type: presse, acces: lu}
+rtbf-bonvoisin:
+  {titre: "L'État est condamné à verser 100 000 euros au baron de Bonvoisin", editeur: "RTBF", date: "21 janvier 2013", url: "https://www.rtbf.be/article/l-etat-est-condamne-a-verser-100-000-euros-au-baron-de-bonvoisin-7911507", type: presse, acces: lu}
+lalibre-bostyn:
+  {titre: "La Vivaldi durcit (un peu) le ton sur la sécurité à Bruxelles et face aux fake news diffusées par les dictatures", editeur: "La Libre Belgique", date: "27 mars 2024", url: "https://www.lalibre.be/belgique/politique-belge/2024/03/27/la-vivaldi-durcit-un-peu-le-ton-sur-la-securite-a-bruxelles-et-face-aux-fake-news-diffuses-par-les-dictatures-NIQ6OKQ5JNGUBGY5AOCYKI35VI/", type: presse, acces: lu, note: "Nomination de Francisca Bostyn."}

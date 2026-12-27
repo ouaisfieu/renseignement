@@ -9,6 +9,7 @@ fiche:
   - ["Effectif", "908 personnes fin 2023[@ir2023|p. 5] ; « plus de 900 » selon son site[@vsse-orga]"]
   - ["Budget 2026", "110,3 millions d'euros, notre addition[@ch-budget-justice|p. 59-63]"]
 voir:
+  - ["Son histoire, de 1830 à aujourd'hui", "/histoire/"]
   - ["Compter la surveillance : 1 988 ou 2 386 ?", "/analyses/compter-la-surveillance/"]
   - ["L'argent est arrivé cinq ans après", "/analyses/argent-de-la-surete/"]
   - ["Le service militaire : le SGRS", "/institutions/sgrs/"]
@@ -21,7 +22,7 @@ Le service n'arrête personne et n'interroge personne sous contrainte. Il inform
 
 ## Presque deux siècles d'histoire
 
-La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une direction « Sûreté de l'État » en 1929, est dissoute par l'occupant en 1940 et reconstituée à Londres.[@vsse-histoire] Elle travaille pourtant sans loi organique jusqu'en 1998. Trois transferts ont ensuite redessiné son périmètre : les tâches liées aux étrangers en 1993, la protection rapprochée confiée à la Police fédérale en 2016[@vsse-histoire], puis l'arrivée de l'Autorité nationale de sécurité le 1er janvier 2024.[@ir2025|p. 39]
+La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une direction « Sûreté de l'État » en 1929, est dissoute par l'occupant en 1940 et reconstituée à Londres.[@vsse-histoire] Elle travaille pourtant [sans loi organique jusqu'en 1998](/histoire/naissance-du-controle/), et ses [dirigeants](/histoire/dirigeants/) restent parfois vingt ans. Trois transferts ont ensuite redessiné son périmètre : les tâches liées aux étrangers en 1993, la protection rapprochée confiée à la Police fédérale en 2016[@vsse-histoire], puis l'arrivée de l'Autorité nationale de sécurité le 1er janvier 2024.[@ir2025|p. 39]
 
 ## Combien sont-ils ?
 
@@ -30,7 +31,7 @@ La Sûreté naît en octobre 1830, avec l'État belge. Elle devient une directio
 La courbe a deux temps. Le service perd des agents après 2017, puis recrute massivement à partir de 2021. Il visait 1 000 collaborateurs pour la fin 2024.[@ir2022|p. 32-33] Le rapport 2024 écrit qu'en quatre ans, le nombre de collaborateurs « a presque doublé ».[@ir2024|p. 38]
 
 ::: ecart Un doublement qui n'en est pas un
-De 564 personnes en 2020 à 954 en 2024, la hausse est de 69 %. C'est considérable, mais ce n'est pas un doublement. Les documents de travail à l'origine de ce site donnaient d'autres repères : 627 agents en 2018 et 583 en 2021. Le premier est le chiffre de 2017[@ra2020|p. 6]. Le second ne correspond ni à l'effectif de 2020 (564) ni à celui de 2021 (660)[@ir2023|p. 34] ; il s'agit peut-être d'une photographie en cours d'année.
+De 564 personnes en 2020 à 954 en 2024, la hausse est de 69 %. C'est considérable, mais ce n'est pas un doublement. Les documents de travail à l'origine de ce site donnaient d'autres repères : 627 agents en 2018 et 583 en 2021. Le premier vient du rapport 2017-2018, qui donne 627 équivalents temps plein en janvier 2018 ;[@ra2018|p. 8] le rapport suivant range ce nombre sous l'année 2017 et en donne 620 pour 2018.[@ra2019|p. 6] Le second ne correspond ni à l'effectif de 2020 (564) ni à celui de 2021 (660)[@ir2023|p. 34] ; il s'agit peut-être d'une photographie en cours d'année.
 :::
 
 ## Combien coûte-t-elle ?
@@ -67,7 +68,7 @@ Sur 6 005 notes sortantes, 3 939 partent à l'étranger, soit 65,6 %. Deux notes
 
 La législature précédente finançait des recrutements. L'actuelle finance des outils : le rapport 2025 annonce la première désignation d'un *Chief Technology Officer* et des moyens venus de la provision interdépartementale pour étendre la collecte et le traitement de données.[@ir2025|p. 35] Le 28 novembre 2025, le Conseil des ministres a approuvé un marché public pour un outil d'interception des communications.[@cm-outil] La ministre de la Justice a présenté l'achat en rappelant le contrôle de trois magistrats et en annonçant un budget en hausse de 10 %, sans préciser la base de calcul.[@verlinden-outil]
 
-L'autre changement est doctrinal. Le rapport 2025 décrit une mission qui consiste à analyser les menaces mais aussi à les « entraver activement ».[@ir2025|p. 5 et 37] La loi ne le prévoit pas encore : c'est l'objet de la [réforme de 2026](/droit/reforme-2026/), en suspens depuis la chute du gouvernement.
+L'autre changement est doctrinal. Le rapport 2025 décrit une mission qui consiste à analyser les menaces mais aussi à les « entraver activement ».[@ir2025|p. 5 et 37] La loi ne le prévoit pas : c'est l'objet de la [réforme de 2026](/droit/reforme-2026/), en suspens depuis la chute du gouvernement. La pratique, elle, [existe depuis 2018](/analyses/savoir-ou-agir/), sur la base de notes internes.[@enq-entrave|p. 4]
 
 ::: ombre Ce que nous n'avons pas trouvé
 Le budget réalisé en 2018, le coût de l'outil d'interception, l'effectif de fin 2025, la part des postes techniques et le montant reçu de la provision interdépartementale.
