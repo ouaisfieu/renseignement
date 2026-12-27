@@ -309,3 +309,29 @@ wiki-2026:
   {titre: "2026 in Belgium", editeur: "Wikipédia", date: "consulté en décembre 2026", url: "https://en.wikipedia.org/wiki/2026_in_Belgium", type: reference, langue: en, acces: lu, note: "Source secondaire, utilisée comme index de presse."}
 lalibre-accord2016:
   {titre: "Un besoin urgent d'un accord entre la police et la Sûreté de l'État", editeur: "La Libre", date: "18 novembre 2016", url: "https://www.lalibre.be/belgique/2016/11/18/un-besoin-urgent-dun-accord-entre-la-police-et-la-surete-de-letat-Y5YUSICHFNFJROJANLCFO5HK2Y/", type: presse, acces: lu}
+cr-faq:
+  {titre: "Plaintes : questions fréquentes", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/questions-frequentes/", type: controle, acces: lu}
+cr-dysf:
+  {titre: "Plaintes : dysfonctionnements d'un service", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/dysfonctionnements-dun-service/", type: controle, acces: lu}
+cr-mrd:
+  {titre: "Plaintes : méthodes particulières de renseignement", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/methodes-particulieres-de-renseignement/", type: controle, acces: lu}
+cr-dpa:
+  {titre: "Plaintes : traitements de données à caractère personnel", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/plaintes/traitements-de-donnees-a-caractere-personnel/", type: controle, acces: lu}
+cr-alerte:
+  {titre: "Atteintes à l'intégrité : quels signalements ?", editeur: "Comité permanent R/I", date: "consulté en décembre 2026", url: "https://www.comiteri.be/competences-comite/quels-signalements/", type: controle, acces: lu}
+br-delais:
+  {titre: "Introduire un recours : les délais", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/les-delais", type: controle, acces: lu}
+br-introduction:
+  {titre: "Introduire un recours : la forme", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/l-introduction-du-recours", type: controle, acces: lu}
+br-procedure:
+  {titre: "Introduire un recours : la procédure", editeur: "Organe de recours en matière d'habilitations et d'avis de sécurité", date: "consulté en décembre 2026", url: "https://www.beroepsorgaan.be/index.php/fr/vos-droits/introduire-un-recours-par-courrier-et-deroulement-de-la-procedure/la-procedure", type: controle, acces: lu}
+vsse-archives:
+  {titre: "Archives de la VSSE", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/archives-de-la-vsse", type: service, acces: lu}
+vsse-ara:
+  {titre: "Dossiers des agents et services de renseignement et d'action", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/dossiers-des-agents-et-services-de-renseignement-et-daction", type: service, acces: lu}
+vsse-outreach:
+  {titre: "Academic Outreach", editeur: "Sûreté de l'État (VSSE)", date: "consulté en décembre 2026", url: "https://vsse.be/fr/academic-outreach", type: service, acces: lu}
+vsse-brochure:
+  {titre: "Espionnage et ingérence, êtes-vous concernés ?", editeur: "Sûreté de l'État (VSSE)", date: "13 décembre 2021", url: "https://vsse.be/sites/default/files/2025-08/web2-espionnage_et_ingerence-v2-simple.pdf", type: service, acces: lu}
+vsse-passport:
+  {titre: "Travel Security Passport", editeur: "Sûreté de l'État (VSSE)", date: "3 juillet 2026", url: "https://vsse.be/fr/actualites/travel-security-passport", type: service, acces: lu}

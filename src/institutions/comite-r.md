@@ -9,6 +9,7 @@ fiche:
   - ["Budget 2025", "6 393 778 €, dont 1 125 013 € non dépensés[@cri2025|p. 88]"]
   - ["Dotation 2026", "4 118 000 €[@ch-compta2026|p. 18]"]
 voir:
+  - ["Se plaindre d'un service, pas à pas", "/guides/porter-plainte/"]
   - ["Ce que sont devenues ses recommandations", "/recommandations/"]
   - ["Un contrôle devenu réactif ?", "/analyses/controle-reactif/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]

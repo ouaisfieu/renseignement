@@ -8,6 +8,7 @@ fiche:
   - ["Vérifications VSSE 2025", "335 503[@ir2025|p. 43]"]
   - ["En cas de refus", "Organe de recours, 385 recours en 2025[@cri2025|p. 69-70]"]
 voir:
+  - ["Contester un refus, pas à pas", "/guides/contester-un-refus/"]
   - ["Opacité ou dispersion ?", "/analyses/opacite-ou-dispersion/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
 ---
@@ -33,7 +34,7 @@ Le rapport 2025 annonce 335 503 vérifications, soit « +5,14 % ».[@ir2025|p. 4
 
 ## Quand la réponse est non
 
-Une personne à qui on refuse une habilitation, un avis ou une attestation peut saisir l'Organe de recours, que fait fonctionner le Comité R. En 2025, il a reçu 145 recours sur des habilitations, 234 sur des avis et 6 sur des attestations.[@cri2025|p. 69-70] Il a rendu 357 décisions, en 126 jours en moyenne, et a donné tort à l'administration 115 fois, soit 32 %.[@cri2025|p. 68-78]
+Une personne à qui on refuse une habilitation ou un avis peut saisir l'Organe de recours, que fait fonctionner le Comité R. Les délais sont courts : trente jours dans le premier cas, huit dans le second. Le guide [Contester un refus](/guides/contester-un-refus/) détaille la démarche. L'attestation, elle, n'existe plus depuis février 2025.[@cri2025|p. 73] En 2025, il a reçu 145 recours sur des habilitations, 234 sur des avis et 6 sur des attestations.[@cri2025|p. 69-70] Il a rendu 357 décisions, en 126 jours en moyenne, et a donné tort à l'administration 115 fois, soit 32 %.[@cri2025|p. 68-78]
 
 {% graphique "recours" %}
 

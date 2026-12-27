@@ -83,7 +83,7 @@ export default function (cfg) {
     return [[g.axe || "annee", ...g.series.map((s) => s.nom)], ...g.points.map((p) => [p.x, ...g.series.map((s) => p[s.cle])])].map((l) => l.map(q).join(",")).join("\n") + "\n";
   });
 
-  for (const c of ["institutions", "droit", "menaces", "affaires", "analyses"])
+  for (const c of ["institutions", "droit", "menaces", "affaires", "analyses", "guides"])
     cfg.addCollection(c, (api) => api.getFilteredByGlob(`src/${c}/*.md`).sort((a, b) => (a.data.ordre || 99) - (b.data.ordre || 99)));
 
   return {

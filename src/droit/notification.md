@@ -46,4 +46,4 @@ La voie la plus réaliste est un amendement au texte de réforme, au moment où 
 
 ## Que peut faire un citoyen aujourd'hui ?
 
-Il peut porter plainte auprès du Comité R. En 2025, 63 plaintes ont été introduites et 42 jugées recevables. Parmi les 24 qui dénonçaient un dysfonctionnement, trois ont été déclarées fondées. Des mesures correctrices ont été prises dans cinq dossiers.[@cri2025|p. 48-51] Aucune ne portait sur une méthode particulière.[@cri2025|p. 50] La réponse reste très limitée : le plaignant apprend que les vérifications ont été faites, rarement ce qu'elles ont montré.
+Il peut porter plainte auprès du Comité R. Les guides [Suis-je fiché ?](/guides/suis-je-fiche/) et [Se plaindre d'un service](/guides/porter-plainte/) disent comment. En 2025, 63 plaintes ont été introduites et 42 jugées recevables. Parmi les 24 qui dénonçaient un dysfonctionnement, trois ont été déclarées fondées. Des mesures correctrices ont été prises dans cinq dossiers.[@cri2025|p. 48-51] Aucune ne portait sur une méthode particulière.[@cri2025|p. 50] La réponse reste très limitée : le plaignant apprend que les vérifications ont été faites, rarement ce qu'elles ont montré.
