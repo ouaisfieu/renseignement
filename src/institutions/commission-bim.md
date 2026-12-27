@@ -15,7 +15,7 @@ voir:
 
 La Commission contrôle la légalité des décisions prises par les services sur les méthodes particulières, avant et pendant leur exécution.[@cc-145-2011|A.11.2] Quand elle constate une irrégularité, elle suspend la méthode et interdit d'exploiter les données. Le Comité R est alors saisi de plein droit et décide si les données doivent être détruites.
 
-C'est là que se trouve l'essentiel de la détection. Depuis 2013, la grande majorité des saisines du Comité R vient d'une interdiction prononcée par la Commission.[@cr2023|p. 16]
+C'est là que se trouve l'essentiel de la détection. Depuis 2013, la grande majorité des saisines du Comité R vient d'une interdiction prononcée par la Commission.[@cr2023|p. 16] [@cri2025|p. 39] Le détail des douze cas de 2025 nuance le mot « détection » : dans dix cas au moins, c'est le service qui l'avait avertie. Voir [Un contrôle devenu réactif ?](/analyses/controle-reactif/).
 
 {% graphique "saisines" %}
 
@@ -37,4 +37,4 @@ L'arrangement est transparent, puisqu'il figure dans un document parlementaire, 
 
 ## Ce que la réforme changerait
 
-L'avant-projet de 2026 toucherait la Commission de deux façons. Le Comité R demande qu'elle garde un contrôle sur les données de transport et de voyage, que le texte lui retirerait.[@avis2026|p. 9] Il demande aussi qu'une instance autre que celle qui exécute une mesure d'entrave décide de l'intervention.[@avis2026|p. 29] La Commission est la candidate naturelle, mais ses moyens n'ont pas été pensés pour cela.
+L'avant-projet de 2026 toucherait la Commission de deux façons. Le Comité R demande qu'elle garde un contrôle sur les données de transport et de voyage, que le texte lui retirerait.[@avis2026|p. 9] Il demande aussi qu'une instance autre que celle qui exécute une mesure d'entrave décide de l'intervention.[@avis2026|p. 29] Pour lui, toute entrave devrait passer devant la Commission, et pas seulement celle qui constitue une infraction.[@avis2026|p. 31] Les moyens de celle-ci n'ont pas été pensés pour cela.

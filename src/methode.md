@@ -14,7 +14,7 @@ Le texte courant rapporte des faits. Chaque fait important porte un numéro qui 
 
 Le point de départ est un ensemble de trois notes d'analyse de décembre 2026. Elles ont servi de pistes, pas de preuves. Leurs affirmations principales ont été contrôlées une par une ; le résultat est public dans le [contrôle des documents](/croisement/).
 
-Quand une information n'a pu être vérifiée que par l'intermédiaire de ces notes, la source porte l'étiquette **Reprise**. C'est le cas du rapport 2025 complet du Comité R, dont une partie des chiffres est toutefois confirmée par la Chambre et par la rétrospective publiée par le Comité.
+Quand une information n'a pu être vérifiée que par l'intermédiaire de ces notes, la source porte l'étiquette **Reprise**. Les sources lues en partie sont signalées comme telles, avec les pages ouvertes.
 
 ## Qui est nommé
 
@@ -29,8 +29,19 @@ Toute personne poursuivie est présumée innocente jusqu'à une condamnation dé
 
 Les recherches, la rédaction, les graphiques et le code ont été réalisés par Claude, un modèle d'Anthropic, à la demande et sous la direction du propriétaire du dépôt. Cela a deux conséquences pour le lecteur.
 
-- **Les erreurs possibles sont particulières.** Un modèle peut résumer un texte de façon plausible et fausse. C'est pourquoi chaque affirmation renvoie à une source que vous pouvez ouvrir. Les longs documents ont été lus par extraits.
+- **Les erreurs possibles sont particulières.** Un modèle peut résumer un texte de façon plausible et fausse. C'est pourquoi chaque affirmation renvoie à une source que vous pouvez ouvrir. Le rapport 2025 du Comité R, son avis de juin 2026 et le budget de la Sûreté ont été lus en entier. D'autres longs documents l'ont été par extraits, ce que leur notice indique.
 - **Une vérification humaine reste nécessaire** avant de citer ce site dans un article, un mémoire ou une procédure. Citez la source d'origine, pas nous.
+
+## Les erreurs que nous avons déjà trouvées dans notre propre travail
+
+Avant publication, les chiffres et les pages cités ont été comparés aux documents originaux. Ce contrôle a corrigé plusieurs erreurs, que voici.
+
+- Le nombre de méthodes de 2021 selon le Comité R était faux : 1 583 au lieu de 1 570.[@cr2022|p. 63]
+- Plusieurs renvois indiquaient la page voisine de la bonne.
+- Le budget de la Sûreté était annoncé comme introuvable. Il est public.[@ch-budget-justice|p. 59-63]
+- Nous reprenions les hausses de 300 % et 250 % des recherches dans les données de voyage. Le calcul donne 200 % et 180 %.[@cri2025|p. 31 et 37]
+
+Il en reste sans doute.
 
 ## Corriger une erreur
 

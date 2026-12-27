@@ -30,7 +30,13 @@ La Cour n'exige pas d'avertir tout le monde ni tout de suite. La personne doit �
 
 ## Et dans la réforme de 2026 ?
 
-Le Comité R a rappelé qu'aucune suite n'avait été donnée à l'arrêt.[@avis2026-page] L'avant-projet, tel qu'il est connu, n'y répond pas.
+Le Comité R demande de rétablir une notification active, comme l'exige l'arrêt.[@avis2026|p. 43] L'avant-projet, tel que son avis le décrit, n'y répond pas.
+
+Le besoin n'est pas théorique. En 2025, un service a surveillé le téléphone d'un homonyme de sa cible, et ne s'en est aperçu que plusieurs mois plus tard.[@cri2025|p. 40] Les données ont été détruites. Le rapport ne dit pas si la personne l'a su.
+
+::: ecart Même le contrôleur simplifie
+L'avis du Comité écrit que la Cour a annulé, deux fois, une « obligation active de notification ».[@avis2026|p. 43] Les arrêts disent autre chose : les régimes annulés supposaient une demande de l'intéressé, et la Cour les a censurés parce qu'ils n'étaient pas actifs.[@cc-41-2019|B.15.2] La conclusion du Comité reste juste. Mais il ne s'agit pas de rétablir ce qui existait : une notification active n'a jamais été en vigueur en Belgique.
+:::
 
 ::: analyse Un silence rationnel
 Pourquoi trois législatures ont-elles laissé dormir le sujet ? Parce que personne n'en paie le prix. Les services n'ont pas intérêt à notifier. Les personnes surveillées ne savent pas qu'elles pourraient se plaindre. La Cour ne peut pas se substituer au législateur. C'est un défaut classique : le droit est violé sans victime identifiable, puisque la violation consiste justement à empêcher les victimes de s'identifier.
@@ -40,4 +46,4 @@ La voie la plus réaliste est un amendement au texte de réforme, au moment où 
 
 ## Que peut faire un citoyen aujourd'hui ?
 
-Il peut porter plainte auprès du Comité R. En 2025, 63 plaintes ont été introduites et 42 jugées recevables. Des mesures correctrices ont été prises dans cinq dossiers.[@cr-retro2025] La réponse reste très limitée : le plaignant apprend que les vérifications ont été faites, rarement ce qu'elles ont montré.
+Il peut porter plainte auprès du Comité R. En 2025, 63 plaintes ont été introduites et 42 jugées recevables. Parmi les 24 qui dénonçaient un dysfonctionnement, trois ont été déclarées fondées. Des mesures correctrices ont été prises dans cinq dossiers.[@cri2025|p. 48-51] Aucune ne portait sur une méthode particulière.[@cri2025|p. 50] La réponse reste très limitée : le plaignant apprend que les vérifications ont été faites, rarement ce qu'elles ont montré.

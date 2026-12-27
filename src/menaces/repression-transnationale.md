@@ -25,5 +25,5 @@ On traite souvent ces affaires comme un problème humanitaire. Elles sont d'abor
 :::
 
 ::: ombre Combien de personnes sont visées ?
-Nous n'avons trouvé aucun chiffre belge récent. Le Comité R recommande de pouvoir compter.[@cri2025]
+Nous n'avons trouvé aucun chiffre belge récent. Le Comité R a relevé que l'OCAM n'avait ni définition des opposants ni statistiques à leur sujet.[@cri2025|p. 13-14]
 :::

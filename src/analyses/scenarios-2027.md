@@ -28,7 +28,7 @@ La Cour constitutionnelle a tranché deux fois en 2026. Une affaire comme le Qat
 :::
 
 ::: analyse Scénario 5. Le contrôle s'essouffle sans bruit
-Les recours continuent d'augmenter, les réserves financières diminuent, la Chambre dissoute ne vote pas de nouvelle dotation. Aucun titre de presse, mais des délais qui s'allongent. **À surveiller :** le délai moyen des recours, de quatre mois en 2025[@cr-retro2025], et la dotation 2027.
+Les recours continuent d'augmenter, les réserves financières diminuent, la Chambre dissoute ne vote pas de nouvelle dotation. Aucun titre de presse, mais des délais qui s'allongent. **À surveiller :** le délai moyen des recours, de 126 jours en 2025[@cri2025|p. 68-78], et la dotation 2027, qui devrait augmenter d'environ 23 % pour que rien ne change.
 :::
 
 ## Lequel est le plus probable ?

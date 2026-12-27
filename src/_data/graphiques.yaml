@@ -9,27 +9,48 @@ deux-comptes:
     - {x: "2018", cr: 2315, vsse: null}
     - {x: "2019", cr: 2230, vsse: 1125}
     - {x: "2020", cr: 2140, vsse: 1118}
-    - {x: "2021", cr: 1583, vsse: 1067}
-    - {x: "2022", cr: null, vsse: 1519}
+    - {x: "2021", cr: 1570, vsse: 1067}
+    - {x: "2022", cr: 2047, vsse: 1519}
     - {x: "2023", cr: 1718, vsse: 1624}
     - {x: "2024", cr: 2263, vsse: null}
     - {x: "2025", cr: 2386, vsse: 1988}
-  note: "Les tirets enjambent des années pour lesquelles nous n'avons pas de chiffre. En 2023, le Comité R a repris le comptage des services au lieu du sien : les deux courbes se touchent. VSSE 2023 : onze premiers mois seulement. Sources : VSSE [@ir2023|p. 28] [@ir2025|p. 42] ; Comité R [@vrt-bim2018] [@ch-cr2019|p. 10] [@ch-cr2021|p. 6] [@cr2023|p. 13] [@ch-cr2024|p. 5] [@ch-cr2025|p. 6]."
+  note: "Le tiret enjambe une année pour laquelle nous n'avons pas de chiffre. En 2023, le Comité R a repris le comptage des services au lieu du sien : les deux courbes se touchent. VSSE 2023 : onze premiers mois seulement. Sources : VSSE [@ir2023|p. 28] [@ir2025|p. 42] ; Comité R [@cr2022|p. 63] [@cr2023|p. 13] [@cr2024|p. 10] [@cri2025|p. 31]."
 bim-services:
   type: empile
-  titre: "Depuis 2018, la hausse vient presque entièrement du service militaire"
-  sous: "Méthodes particulières autorisées, selon le Comité R, pour les années dont la ventilation par service est établie"
+  titre: "Deux hausses successives : la Sûreté jusqu'en 2018, le service militaire ensuite"
+  sous: "Méthodes particulières autorisées, selon le Comité R"
   series:
     - {cle: vsse, nom: "VSSE (civil)"}
     - {cle: sgrs, nom: "SGRS (militaire)"}
   points:
+    - {x: "2013", vsse: 1224, sgrs: 154}
+    - {x: "2014", vsse: 1132, sgrs: 150}
+    - {x: "2015", vsse: 1271, sgrs: 121}
+    - {x: "2016", vsse: 1747, sgrs: 121}
+    - {x: "2017", vsse: 1822, sgrs: 101}
     - {x: "2018", vsse: 2315, sgrs: 130}
     - {x: "2019", vsse: 2230, sgrs: 214}
-    - {x: "2021", vsse: 1583, sgrs: 240}
+    - {x: "2020", vsse: 2140, sgrs: 197}
+    - {x: "2021", vsse: 1570, sgrs: 253}
+    - {x: "2022", vsse: 2047, sgrs: 425}
     - {x: "2023 *", vsse: 1718, sgrs: 669}
     - {x: "2024", vsse: 2263, sgrs: 674}
     - {x: "2025", vsse: 2386, sgrs: 749}
-  note: "* En 2023, la VSSE est comptée par opération et non par méthode : sa barre n'est pas comparable aux autres. 2021 : SGRS obtenu par soustraction (total de 1 823 moins 1 583). 2020 et 2022 : ventilation non trouvée. Sources : [@vrt-bim2018] [@ch-cr2019|p. 10] [@ch-cr2021|p. 6] [@cr2023|p. 11 et 13] [@ch-cr2024|p. 5] [@ch-cr2025|p. 6]."
+  note: "* En 2023, le Comité a utilisé les chiffres des services eux-mêmes : la barre n'est pas comparable aux autres. Sources : 2013 à 2022 [@cr2022|p. 63] ; 2023 [@cr2023|p. 11 et 13] ; 2024 [@cr2024|p. 10] ; 2025 [@cri2025|p. 25]."
+identifications:
+  type: empile
+  titre: "Les demandes que l'on ne compte pas dans la surveillance"
+  sous: "Identifications d'un abonné ou d'un utilisateur de télécommunications, par an"
+  series:
+    - {cle: vsse, nom: "VSSE (civil)"}
+    - {cle: sgrs, nom: "SGRS (militaire)"}
+  points:
+    - {x: "2021", vsse: 4080, sgrs: 420}
+    - {x: "2022", vsse: 5310, sgrs: 601}
+    - {x: "2023", vsse: 4417, sgrs: 509}
+    - {x: "2024", vsse: 5543, sgrs: 432}
+    - {x: "2025", vsse: 6439, sgrs: 571}
+  note: "Méthode « ordinaire », sans autorisation de la Commission BIM. Sources : [@cr2022|p. 82] [@cr2023|p. 12 et 15] [@cri2025|p. 31 et 37]."
 effectifs-vsse:
   type: barres
   titre: "Effectifs de la Sûreté de l'État"
@@ -54,9 +75,17 @@ recours:
   series:
     - {cle: n, nom: "Recours introduits"}
   points:
+    - {x: "2016", n: 169}
+    - {x: "2017", n: 192}
+    - {x: "2018", n: 158}
+    - {x: "2019", n: 196}
+    - {x: "2020", n: 144}
+    - {x: "2021", n: 180}
+    - {x: "2022", n: 279}
+    - {x: "2023", n: 260}
     - {x: "2024", n: 209}
     - {x: "2025", n: 385}
-  note: "Sources : [@ch-cr2024|p. 7] [@ch-cr2025|p. 9]."
+  note: "Source : [@cri2025|p. 69-70]."
 budget-comite-r:
   type: barres
   titre: "Comité R : ce qu'il peut dépenser, ce que la Chambre lui verse"
@@ -68,7 +97,21 @@ budget-comite-r:
   points:
     - {x: "2025", credits: 6394, dotation: 5180}
     - {x: "2026", credits: 6187, dotation: 4118}
-  note: "Crédits 2025 : demande de 7 023 100 € moins la réduction de 629 297 €. La différence entre crédits et dotation est financée par les bonis des années précédentes. Sources : [@ch-compta2025|p. 23-26] [@ch-compta2026|p. 17-18]."
+  note: "La différence entre crédits et dotation est financée par les bonis des années précédentes. Sources : [@ch-compta2025|p. 25 et 61] [@ch-compta2026|p. 18]."
+budget-vsse:
+  type: barres
+  titre: "Le budget de la Sûreté de l'État"
+  sous: "En millions d'euros"
+  series:
+    - {cle: n, nom: "Budget"}
+  points:
+    - {x: "2017", n: 48.7}
+    - {x: "2018", n: 63.4}
+    - {x: "2019", n: 58.9}
+    - {x: "2024", n: 105.2}
+    - {x: "2025", n: 107.3}
+    - {x: "2026", n: 110.3}
+  note: "2017 à 2019 : montants publiés par le service. 2024 à 2026 : notre addition des crédits d'engagement de la division 55 (2024 réalisé, 2025 et 2026 prévus). Le périmètre a changé : l'Autorité nationale de sécurité a rejoint la VSSE en 2024. Les années manquantes n'ont pas été trouvées. Montants non corrigés de l'inflation. Sources : [@ra2020|p. 6] [@ch-budget-justice|p. 59-63]."
 verifications:
   type: barres
   titre: "Vérifications de sécurité annoncées par la VSSE"
@@ -76,11 +119,13 @@ verifications:
   series:
     - {cle: n, nom: "Vérifications"}
   points:
+    - {x: "2016", n: 122538}
     - {x: "2018", n: 140703}
+    - {x: "2022 *", n: 239000}
     - {x: "2023", n: 241197}
     - {x: "2024", n: 327608}
     - {x: "2025", n: 335503}
-  note: "Sources : [@ir2023|p. 30] [@ir2024|p. 35] [@ir2025|p. 42]."
+  note: "* Onze mois, avec environ 60 000 réfugiés ukrainiens. Les années manquantes n'ont pas été trouvées. Sources : [@ir2023|p. 30] [@ir2024|p. 35] [@ir2025|p. 43]."
 habilitations:
   type: barres
   titre: "Habilitations de sécurité individuelles délivrées"
@@ -137,24 +182,24 @@ saisines:
     - {x: "2023", init: 0, autres: 13}
     - {x: "2024", init: 0, autres: 23}
     - {x: "2025", init: 0, autres: 12}
-  note: "Sources : 2013 à 2023 [@cr2023|p. 16] ; 2024 et 2025 [@ch-cr2024|p. 5] [@ch-cr2025|p. 8-9]."
+  note: "Sources : 2013 et 2014 [@cr2023|p. 16] ; 2015 à 2025 [@cri2025|p. 39]."
 types-methodes:
   type: barres
   titre: "Ce que les services utilisent vraiment"
-  sous: "Principales méthodes particulières déployées en 2024, par service"
+  sous: "Principales méthodes particulières déployées en 2025, par service"
   axe: "Méthode"
   series:
     - {cle: vsse, nom: "VSSE (civil)"}
     - {cle: sgrs, nom: "SGRS (militaire)"}
   points:
-    - {x: "Appels", vsse: 634, sgrs: 137}
-    - {x: "Localisation", vsse: 623, sgrs: 132}
-    - {x: "Écoutes", vsse: 380, sgrs: 177}
-    - {x: "Observation", vsse: 245, sgrs: 47}
-    - {x: "Intrusion inform.", vsse: 117, sgrs: 68}
-    - {x: "Voyages", vsse: 70, sgrs: 2}
-    - {x: "Banque", vsse: 59, sgrs: 11}
-  note: "« Appels » et « Localisation » : données de trafic, sans le contenu. Les méthodes moins fréquentes ne sont pas représentées. Source : [@cr2024|p. 10-13]."
+    - {x: "Appels", vsse: 617, sgrs: 154}
+    - {x: "Localisation", vsse: 617, sgrs: 148}
+    - {x: "Écoutes", vsse: 473, sgrs: 175}
+    - {x: "Observation", vsse: 328, sgrs: 45}
+    - {x: "Intrusion inform.", vsse: 101, sgrs: 84}
+    - {x: "Banque", vsse: 82, sgrs: 11}
+    - {x: "Lieux privés", vsse: 40, sgrs: 67}
+  note: "« Appels » et « Localisation » : données de trafic, sans le contenu. « Observation » : méthode spécifique, hors lieux privés. « Lieux privés » : observation et fouille de lieux inaccessibles au public. Les méthodes moins fréquentes ne sont pas représentées. Source : [@cri2025|p. 27-34]."
 trois-unites:
   type: barres
   titre: "Une même année, trois nombres pour la même Sûreté"
@@ -166,4 +211,4 @@ trois-unites:
     - {x: "Dossiers", n: 1152}
     - {x: "Utilisations selon la VSSE", n: 1988}
     - {x: "Méthodes déployées selon le Comité R", n: 2386}
-  note: "Sources : dossiers [@cri2025] ; VSSE [@ir2025|p. 42] ; Comité R [@ch-cr2025|p. 6]."
+  note: "Sources : dossiers et méthodes [@cri2025|p. 25] ; VSSE [@ir2025|p. 42]."

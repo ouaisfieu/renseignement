@@ -6,6 +6,7 @@ fiche:
   - ["Nom complet", "Organe de coordination pour l'analyse de la menace"]
   - ["Actif depuis", "1er décembre 2006[@lalibre-ocam2015]"]
   - ["Tutelle", "Intérieur et Justice, conjointement[@lalibre-ocam2015]"]
+  - ["Budget 2025", "4,121 millions d'euros[@ch-budget-interieur|p. 166-169]"]
   - ["Niveau en vigueur", "3 sur 4, confirmé en septembre 2026[@rtbf-ocam]"]
 voir:
   - ["Terrorisme et extrémismes", "/menaces/terrorisme-extremismes/"]
@@ -39,8 +40,12 @@ On pourrait s'étonner que la menace reste à 3 pendant que les signalements fon
 
 ## Hors du terrorisme, un cadre qui manque
 
-Entre octobre 2022 et octobre 2024, l'OCAM a mené six évaluations sur des opposants à des régimes étrangers : quatre concernaient l'Iran, deux la Biélorussie. Les Comités P et R ont conclu que l'organe avait besoin d'un cadre pour ce type d'analyse.[@bx1-opposants] Un an plus tard, son directeur attribuait à l'Iran des attaques commises en Belgique.[@bt-iran]
+Entre octobre 2022 et octobre 2024, l'OCAM a mené six évaluations sur des opposants à des régimes étrangers : quatre concernaient l'Iran, deux la Biélorussie. Les Comités P et R ont conclu que l'organe avait besoin d'un cadre pour ce type d'analyse.[@bx1-opposants] Ils ont relevé autre chose : en mars 2022, le Conseil national de sécurité lui a demandé d'évaluer toutes les menaces venues de Russie, quelle qu'en soit la nature. C'est peut-être une extension de ses compétences, que la loi devrait alors prévoir.[@cri2025|p. 13] Un an plus tard, son directeur attribuait à l'Iran des attaques commises en Belgique.[@bt-iran]
 
 ::: analyse Un organe antiterroriste face à des États
 L'OCAM a été conçu après 2001 pour des groupes, pas pour des gouvernements. Quand un État paie un délinquant pour lancer un cocktail Molotov contre une synagogue, l'acte entre dans la catégorie du terrorisme et l'auteur réel dans celle du contre-espionnage. Les deux circuits ne se rejoignent pas naturellement. Voir la page [Iran](/menaces/iran/).
+:::
+
+::: ombre Un budget qui disparaît de la vue
+Jusqu'en 2025, les crédits de l'OCAM se lisaient en entier dans le budget de l'Intérieur. À partir de 2026, ses dépenses de personnel sont versées dans une enveloppe commune à tout le ministère. Il ne reste que 730 000 € identifiables.[@ch-budget-interieur|p. 166-169] La raison est comptable. L'effet est qu'on ne pourra plus savoir si l'organe grandit ou rétrécit.
 :::
