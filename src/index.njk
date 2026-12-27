@@ -1,0 +1,52 @@
+---
+layout: base.njk
+titre: "Renseignement belge, pièces à l'appui"
+---
+<section class="une">
+  <div class="une-grille">
+    <div>
+      <h1>Le renseignement et le contre-espionnage en Belgique, pièces à l'appui</h1>
+      <p>Qui surveille, avec quels moyens, sous quel contrôle ? Ce site réunit {{ sources | compte }} sources publiques, les confronte et dit ce qu'elles ne disent pas.</p>
+      <p><a href="/analyses/compter-la-surveillance/">Commencer par l'énigme des deux chiffres</a></p>
+    </div>
+    <div class="comptes">
+      <p>Combien de fois la Sûreté de l'État a-t-elle utilisé des méthodes intrusives en 2025 ?</p>
+      <div class="compte"><strong>1 988</strong><span>selon la Sûreté elle-même[@ir2025|p. 42]</span><div class="barre barre--vsse" style="width:83.3%"></div></div>
+      <div class="compte"><strong>2 386</strong><span>selon le Comité R, qui la contrôle[@ch-cr2025|p. 6]</span><div class="barre" style="width:100%"></div></div>
+    </div>
+  </div>
+</section>
+<div class="accueil" data-pagefind-body>
+<section>
+  <h2>Six choses que l'on apprend en croisant les sources</h2>
+  <ul class="constats">
+    <li><h3><a href="/analyses/compter-la-surveillance/">+77 %, +7 % ou +2 %</a></h3><p>La surveillance par la Sûreté a presque doublé, un peu augmenté ou stagné depuis 2019, selon l'unité de compte. Le service semble avoir changé la sienne sans le signaler.[@ir2023|p. 28] [@ch-cr2019|p. 10]</p></li>
+    <li><h3><a href="/institutions/sgrs/">La hausse est militaire</a></h3><p>Neuf méthodes supplémentaires sur dix depuis 2018 viennent du SGRS, le service dont on connaît le moins les moyens.[@vrt-bim2018] [@ch-cr2025|p. 6]</p></li>
+    <li><h3><a href="/analyses/le-droit-arrive-apres/">Neuf mois contre sept ans</a></h3><p>Un pouvoir annulé par la Cour constitutionnelle a été rendu aux services en neuf mois. Une garantie réclamée pour les citoyens attend depuis 2019.[@cr2023|p. 13] [@cc-41-2019|B.15.3]</p></li>
+    <li><h3><a href="/analyses/argent-du-controle/">Le contrôleur riche et débordé</a></h3><p>Le Comité R n'a dépensé que les deux tiers de son budget de 2024, faute d'avoir pu recruter. Ses réserves compensent une dotation réduite d'un cinquième.[@ch-compta2026|p. 17-18]</p></li>
+    <li><h3><a href="/droit/secret-d-etat-et-presse/">Recevoir n'est plus trahir</a></h3><p>En janvier 2026, la Cour a annulé l'infraction de réception d'un secret d'État. Aucun des trois documents de départ ne le signalait.[@ldh-14-2026]</p></li>
+    <li><h3><a href="/menaces/iran/">Le silence de janvier</a></h3><p>Le rapport annuel de la Sûreté ne citait pas l'Iran. Deux mois après, une synagogue était attaquée à Liège. L'OCAM accuse Téhéran.[@rtbf-bostyn] [@bt-iran]</p></li>
+  </ul>
+</section>
+<section>
+  <h2>Entrer dans le corpus</h2>
+  <ul class="portes">
+    <li><h3><a href="/institutions/">Institutions</a></h3><p>{{ collections.institutions.length }} fiches : qui fait quoi, combien ils sont, ce qu'ils coûtent.</p></li>
+    <li><h3><a href="/droit/">Droit</a></h3><p>Ce que les services peuvent faire, ce que la loi punit, ce que les juges ont annulé.</p></li>
+    <li><h3><a href="/menaces/">Menaces</a></h3><p>Russie, Chine, Iran, répression des opposants, et la question des alliés.</p></li>
+    <li><h3><a href="/affaires/">Affaires</a></h3><p>{{ collections.affaires.length }} dossiers de 2013 à 2026, avec leur statut judiciaire exact.</p></li>
+    <li><h3><a href="/analyses/">Analyses</a></h3><p>{{ collections.analyses.length }} textes qui interprètent, et qui le disent.</p></li>
+    <li><h3><a href="/donnees/">Données</a></h3><p>{{ graphiques | compte }} jeux de données à télécharger, {{ chronologie | compte }} dates, un glossaire.</p></li>
+  </ul>
+</section>
+<section>
+  <h2>Comment lire ce site</h2>
+  <p>Le texte courant rapporte des faits, avec un numéro qui renvoie à la source. Trois encadrés signalent autre chose.</p>
+  <div class="legende">
+    <aside class="strate strate--analyse"><p class="strate-nom">Analyse</p><p>Notre interprétation. Elle peut être contestée.</p></aside>
+    <aside class="strate strate--ecart"><p class="strate-nom">Écart entre sources</p><p>Deux documents se contredisent. Nous montrons les deux.</p></aside>
+    <aside class="strate strate--ombre"><p class="strate-nom">Zone d'ombre</p><p>Ce que nous avons cherché sans le trouver.</p></aside>
+  </div>
+</section>
+<!--SOURCES-->
+</div>

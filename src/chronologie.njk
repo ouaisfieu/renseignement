@@ -1,0 +1,15 @@
+---
+layout: large.njk
+permalink: /chronologie/
+titre: "Chronologie"
+chapo: "De 1830 à décembre 2026, avec une densité qui dit quelque chose : plus de la moitié des dates retenues sont postérieures à 2023."
+---
+<fieldset class="filtres" data-filtre=".frise li">
+  <legend>Thème</legend>
+  <button type="button" value="" aria-pressed="true">Tout</button>
+  {% for t, nom in themes %}<button type="button" value="{{ t }}" aria-pressed="false">{{ nom }}</button>{% endfor %}
+</fieldset>
+<ol class="frise">
+{% for e in chronologie %}<li data-groupe="{{ e.theme }}"><p class="quand">{{ e.date }}</p><div><h2>{{ e.titre }}</h2><p>{{ e.texte | md | safe }}</p></div></li>
+{% endfor %}
+</ol>

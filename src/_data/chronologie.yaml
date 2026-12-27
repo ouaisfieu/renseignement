@@ -1,0 +1,46 @@
+- {date: "1830", titre: "Naissance de la Sûreté publique", texte: "Le Gouvernement provisoire crée l'administration dont la VSSE est l'héritière.[@vsse-histoire]", theme: institutions}
+- {date: "1915", titre: "Premier service de renseignement militaire", texte: "Il naît pendant la Première Guerre mondiale.[@vsse-histoire]", theme: institutions}
+- {date: "1929", titre: "Une direction « Sûreté de l'État »", texte: "Elle est créée après le scandale des « Faux d'Utrecht ».[@vsse-histoire]", theme: institutions}
+- {date: "1940-1945", titre: "Reconstitution à Londres", texte: "L'occupant dissout le service ; le gouvernement en exil le rétablit.[@vsse-histoire]", theme: institutions}
+- {date: "1991", titre: "Rapport du Sénat sur les réseaux stay-behind", texte: "Il paraît dans le sillage des révélations italiennes sur Gladio.[@wiki-staybehind]", theme: controle}
+- {date: "1991", titre: "Création du Comité R", texte: "Le contrôle externe des services commence.[@vsse-histoire]", theme: controle}
+- {date: "30 novembre 1998", titre: "Loi organique des services", texte: "Première base légale d'ensemble pour la Sûreté et le SGRS.[@loi1998]", theme: droit}
+- {date: "22 septembre 2011", titre: "Arrêt 145/2011", texte: "La Cour constitutionnelle censure le régime de notification sur demande.[@cc-145-2011] [@cc-41-2019|B.13]", theme: droit}
+- {date: "2013", titre: "Piratage de Belgacom", texte: "L'intrusion est rendue publique en septembre.[@bt-belgacom]", theme: affaires}
+- {date: "22 mars 2016", titre: "Attentats de Bruxelles et de Zaventem", texte: "La menace est portée au niveau 4.[@rtbf-ocam] Une commission d'enquête examine l'architecture de sécurité.[@ch-attentats]", theme: menaces}
+- {date: "1er juin 2016", titre: "La protection rapprochée quitte la Sûreté", texte: "Elle passe à la Police fédérale.[@vsse-histoire]", theme: institutions}
+- {date: "23 octobre 2017", titre: "Rapport final de la commission attentats", texte: "Il demande une commission de suivi des recommandations.[@ch-attentats|p. 5]", theme: controle}
+- {date: "1er avril 2018", titre: "Arrestation d'un officier chinois en Belgique", texte: "Yanjun Xu est extradé vers les États-Unis en octobre.[@doj-xu]", theme: affaires}
+- {date: "octobre 2018", titre: "Belgacom : le parquet désigne le GCHQ", texte: "Londres refuse son aide judiciaire.[@bt-belgacom]", theme: affaires}
+- {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification.[@cc-41-2019]", theme: droit}
+- {date: "février 2021", titre: "Condamnation d'Assadollah Assadi", texte: "Vingt ans de prison à Anvers pour tentative d'attentat terroriste.[@cc-36-2023]", theme: affaires}
+- {date: "mai 2021", titre: "Disparition de Jürgen Conings", texte: "Le Comité R relève ensuite des erreurs « à tous les niveaux du SGRS ».[@rtbf-conings]", theme: affaires}
+- {date: "29 mars 2022", titre: "Expulsion de 21 diplomates russes", texte: "Ils sont soupçonnés d'espionnage et d'opérations d'influence.[@bx1-expulsions]", theme: menaces}
+- {date: "3 mars 2023", titre: "Arrêt 36/2023 sur le traité avec l'Iran", texte: "Le traité est validé, à condition d'informer les victimes.[@cc-36-2023]", theme: droit}
+- {date: "26 mai 2023", titre: "Assadi rendu à l'Iran", texte: "Un humanitaire belge est libéré le même jour, à Oman.[@lalibre-echange]", theme: affaires}
+- {date: "1er janvier 2024", titre: "L'ANS rejoint la VSSE", texte: "[@ir2025|p. 39]", theme: institutions}
+- {date: "8 avril 2024", titre: "L'ingérence devient une infraction", texte: "Entrée en vigueur des dispositions sur le secret d'État et l'ingérence.[@loi-ibis]", theme: droit}
+- {date: "29 mai 2024", titre: "Voice of Europe : perquisitions", texte: "Elles visent un collaborateur du Parlement européen.[@presse-voe]", theme: affaires}
+- {date: "septembre 2024", titre: "Première demande d'avis préjudiciel", texte: "Elle vient de la chambre des mises en accusation, dans le Qatargate.[@ch-cr2024|p. 5]", theme: controle}
+- {date: "janvier 2025", titre: "Avis préjudiciel rendu", texte: "Le Comité R juge les méthodes légales.[@ch-cr2025|p. 9]", theme: controle}
+- {date: "1er février 2025", titre: "Nouvelles règles sur les avis de sécurité", texte: "Entrée en vigueur de la loi du 2 juin 2024.[@ch-cr2025|p. 10]", theme: droit}
+- {date: "27 août 2025", titre: "Agression d'un opposant congolais à Tirlemont", texte: "[@rtbf-luwara]", theme: affaires}
+- {date: "octobre 2025", titre: "Un policier bruxellois inculpé", texte: "Il est soupçonné d'espionnage pour la Chine et la Russie, puis libéré sous conditions.[@rtbf-policier]", theme: affaires}
+- {date: "novembre 2025", titre: "Survols de drones", texte: "Bases militaires et aéroports sont touchés. L'attribution reste incertaine.[@aca-drones] [@ir2025|p. 9]", theme: menaces}
+- {date: "28 novembre 2025", titre: "Un outil d'interception pour la VSSE", texte: "Le Conseil des ministres approuve le marché public.[@cm-outil]", theme: institutions}
+- {date: "29 janvier 2026", titre: "Arrêt 14/2026", texte: "La réception d'un secret d'État n'est plus punissable.[@ldh-14-2026]", theme: droit}
+- {date: "18 février 2026", titre: "Qatargate : la procédure validée", texte: "Arrêt de la chambre des mises en accusation.[@lalibre-qatargate] [@avenir-qatargate]", theme: affaires}
+- {date: "mars 2026", titre: "Affaire Creyelman classée sans suite", texte: "[@rtbf-creyelman]", theme: affaires}
+- {date: "9 mars 2026", titre: "Explosion devant une synagogue à Liège", texte: "L'OCAM attribuera l'attaque à l'Iran en septembre.[@bt-iran]", theme: menaces}
+- {date: "12 mars 2026", titre: "Arrêt 30/2026", texte: "La banque de données T.E.R. est partiellement annulée.[@cc-30-2026]", theme: droit}
+- {date: "avril 2026", titre: "Nouvelle Stratégie nationale de sécurité", texte: "Cinq intérêts vitaux.[@sns2026|p. 10-11]", theme: institutions}
+- {date: "24 avril 2026", titre: "Avant-projet de réforme de la loi de 1998", texte: "Approuvé par le Conseil des ministres et transmis au Conseil d'État.[@cm-avril2026]", theme: droit}
+- {date: "11 mai 2026", titre: "BelGaN : mandat d'arrêt", texte: "Un ancien cadre est soupçonné d'espionnage. L'affaire est révélée en septembre.[@dh-belgan]", theme: affaires}
+- {date: "3 juin 2026", titre: "Avis critique du Comité R sur la réforme", texte: "[@rtbf-reserves] [@avis2026]", theme: controle}
+- {date: "16 juin 2026", titre: "Huawei : une immunité levée, trois maintenues", texte: "Vote du Parlement européen.[@euronews-huawei]", theme: affaires}
+- {date: "24 juillet 2026", titre: "SHAPE : une stagiaire sous mandat d'arrêt", texte: "[@sgrs-shape]", theme: affaires}
+- {date: "7 août 2026", titre: "Premier refus d'un investissement étranger", texte: "Dossier NHV, à Ostende.[@ey-ide]", theme: affaires}
+- {date: "1er septembre 2026", titre: "Nouveau Code pénal", texte: "L'ingérence passe à l'article 546.[@cp-mapping]", theme: droit}
+- {date: "24 septembre 2026", titre: "L'OCAM met en cause l'Iran", texte: "Son directeur s'exprime à la RTBF ; le niveau 3 est maintenu.[@bt-iran] [@rtbf-ocam]", theme: menaces}
+- {date: "12 décembre 2026", titre: "Démission du gouvernement De Wever", texte: "La réforme du renseignement n'est pas votée.[@avenir-demission]", theme: institutions}
+- {date: "24 décembre 2026", titre: "Alerte dans l'industrie de défense", texte: "Le SGRS avertit plusieurs entreprises d'une menace de drones ou d'incendie.[@tv5-defense]", theme: menaces}

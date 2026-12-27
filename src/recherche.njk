@@ -1,0 +1,19 @@
+---
+layout: large.njk
+permalink: /recherche/
+titre: "Rechercher"
+chapo: "La recherche s'exécute dans votre navigateur. Rien n'est envoyé."
+eleventyExcludeFromCollections: true
+---
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<div id="recherche"></div>
+<noscript><p>La recherche demande JavaScript. Le <a href="/sources/">registre des sources</a> et le <a href="/glossaire/">glossaire</a> restent accessibles sans lui.</p></noscript>
+<script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
+<script>
+addEventListener("DOMContentLoaded", () => {
+  if (!window.PagefindUI) return;
+  const ui = new PagefindUI({ element: "#recherche", showSubResults: true, showImages: false, translations: { placeholder: "Mot, sigle, affaire…", clear_search: "Effacer", load_more: "Plus de résultats", search_label: "Rechercher dans le site", zero_results: "Aucun résultat pour [SEARCH_TERM]", many_results: "[COUNT] résultats pour [SEARCH_TERM]", one_result: "[COUNT] résultat pour [SEARCH_TERM]", searching: "Recherche de [SEARCH_TERM]…" } });
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) ui.triggerSearch(q);
+});
+</script>

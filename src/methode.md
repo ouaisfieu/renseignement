@@ -1,0 +1,45 @@
+---
+layout: article.njk
+permalink: /methode/
+titre: "Méthode et corrections"
+chapo: "Ce que ce site fait, ce qu'il s'interdit, et comment le prendre en défaut."
+---
+## Trois registres séparés
+
+Le texte courant rapporte des faits. Chaque fait important porte un numéro qui mène à la source, avec la page quand elle existe. Les encadrés **Analyse** contiennent nos interprétations. Les encadrés **Écart entre sources** montrent des contradictions au lieu de les arbitrer en silence. Les encadrés **Zone d'ombre** disent ce que nous avons cherché sans le trouver.
+
+« Non trouvé » veut dire : non trouvé par nous, dans les documents consultés, à la date indiquée. Cela ne veut pas dire « secret ».
+
+## D'où vient le corpus
+
+Le point de départ est un ensemble de trois notes d'analyse de décembre 2026. Elles ont servi de pistes, pas de preuves. Leurs affirmations principales ont été contrôlées une par une ; le résultat est public dans le [contrôle des documents](/croisement/).
+
+Quand une information n'a pu être vérifiée que par l'intermédiaire de ces notes, la source porte l'étiquette **Reprise**. C'est le cas du rapport 2025 complet du Comité R, dont une partie des chiffres est toutefois confirmée par la Chambre et par la rétrospective publiée par le Comité.
+
+## Qui est nommé
+
+- Les responsables publics, dans l'exercice de leurs fonctions.
+- Les personnes condamnées, ou citées par la justice et par la presse de référence dans des affaires d'intérêt public, avec leur statut exact.
+
+Nous avons choisi de ne pas nommer plusieurs personnes dont le nom circule : les suspects des affaires BelGaN et SHAPE, un policier, un collaborateur parlementaire, des élus dont l'immunité a été maintenue. Leur nom n'ajoute rien à la compréhension. Une affaire évoquée dans la presse a été écartée parce qu'aucune infraction n'y est établie.
+
+Toute personne poursuivie est présumée innocente jusqu'à une condamnation définitive.
+
+## Une intelligence artificielle a écrit ce site
+
+Les recherches, la rédaction, les graphiques et le code ont été réalisés par Claude, un modèle d'Anthropic, à la demande et sous la direction du propriétaire du dépôt. Cela a deux conséquences pour le lecteur.
+
+- **Les erreurs possibles sont particulières.** Un modèle peut résumer un texte de façon plausible et fausse. C'est pourquoi chaque affirmation renvoie à une source que vous pouvez ouvrir. Les longs documents ont été lus par extraits.
+- **Une vérification humaine reste nécessaire** avant de citer ce site dans un article, un mémoire ou une procédure. Citez la source d'origine, pas nous.
+
+## Corriger une erreur
+
+Ouvrez un signalement sur le [dépôt public](https://github.com/ouaisfieu/renseignement/issues) avec l'adresse de la page, la phrase et la source qui la contredit. Toutes les modifications du site restent visibles dans l'historique du dépôt.
+
+## Ce que ce site ne fait pas
+
+Il ne publie aucun document classifié ni aucune information qui ne soit déjà publique. Il n'identifie pas d'agents. Il n'utilise ni publicité, ni traceur, ni police de caractères chargée chez un tiers : la recherche fonctionne dans votre navigateur.
+
+## Un site voisin
+
+Le même auteur publie [un autre site](https://ouaisfieu.github.io/1007/) sur des affaires vues de Bruxelles. Les deux corpus sont indépendants.

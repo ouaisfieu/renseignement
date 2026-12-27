@@ -1,0 +1,19 @@
+---
+layout: large.njk
+permalink: /sources/
+titre: "Sources"
+chapo: "Le registre complet. Chaque source porte une étiquette qui dit comment nous y avons eu accès."
+---
+<ul>
+  <li><strong>Consultée</strong> : le passage cité a été lu dans la source elle-même.</li>
+  <li><strong>Consultée en partie</strong> : abonnement, longueur ou extrait ; la citation porte sur la partie accessible.</li>
+  <li><strong>Reprise</strong> : information connue par un document de travail qui cite cette source. À recontrôler.</li>
+</ul>
+{% for t, nom in types %}
+{% set liste = sources | sourcesDeType(t) %}
+<h2 id="{{ t }}">{{ nom }} ({{ liste.length }})</h2>
+<ul class="registre">
+{% for id, s in liste %}<li id="{{ id }}">{{ s | noticeSource | safe }}{% if s.note %}<small>{{ s.note }}</small>{% endif %}</li>
+{% endfor %}
+</ul>
+{% endfor %}

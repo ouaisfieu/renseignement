@@ -1,0 +1,34 @@
+- {terme: "ADIV", def: "Algemene Dienst Inlichting en Veiligheid. Nom néerlandais du SGRS."}
+- {terme: "Agent jetable", def: "Personne recrutée en ligne et payée à la tâche pour un acte ponctuel : tracts, repérage, sabotage. La VSSE en a observé en Belgique en 2025, pour des missions de faible impact.[@ir2025|p. 10]"}
+- {terme: "ANS", def: "Autorité nationale de sécurité. Elle délivre les habilitations. Intégrée à la VSSE depuis le 1er janvier 2024.[@ir2025|p. 39]"}
+- {terme: "Avis préjudiciel", def: "Avis qu'une juridiction pénale demande au Comité R sur la légalité de méthodes de renseignement à l'origine d'un dossier (article 131bis du Code d'instruction criminelle). Demandé pour la première fois en septembre 2024.[@ch-cr2024|p. 5]"}
+- {terme: "BIM", def: "Bijzondere inlichtingenmethoden. Voir « Méthodes particulières de renseignement »."}
+- {terme: "CCB", def: "Centre pour la Cybersécurité Belgique. Autorité civile de cybersécurité."}
+- {terme: "CCRS", def: "Comité de coordination du renseignement et de la sécurité. Il prépare les décisions du Conseil national de sécurité et rend les avis de sécurité sur les investissements étrangers."}
+- {terme: "CFI", def: "Comité de filtrage interfédéral. Il examine les investissements venus de pays hors Union dans les secteurs sensibles."}
+- {terme: "Comité R", def: "Comité permanent de contrôle des services de renseignement et de sécurité, aussi écrit Comité R/I. Organe indépendant qui dépend de la Chambre et contrôle la VSSE, le SGRS et l'OCAM."}
+- {terme: "Commission BIM", def: "Trois magistrats indépendants qui autorisent ou surveillent les méthodes intrusives avant et pendant leur emploi."}
+- {terme: "Contre-espionnage", def: "Ensemble des activités destinées à détecter, comprendre et gêner l'action des services étrangers."}
+- {terme: "Dossier", def: "Unité de compte administrative : un dossier peut couvrir plusieurs méthodes. À ne pas confondre avec le nombre de méthodes ni de personnes."}
+- {terme: "Entrave", def: "Action qui vise à empêcher une menace de se réaliser, et non plus seulement à la connaître. C'est la mission nouvelle prévue par l'avant-projet de 2026.[@ir2025|p. 37]"}
+- {terme: "Enquête de sécurité", def: "Examen approfondi qui précède une habilitation. Il porte aussi sur l'entourage.[@sgrs2024|p. 20]"}
+- {terme: "Espionnage", def: "Recherche ou transmission d'informations non publiques au profit d'une puissance étrangère. En droit pénal belge, la notion passe par celle de secret d'État."}
+- {terme: "Habilitation de sécurité", def: "Autorisation d'accéder à des informations classifiées, après enquête. Elle vaut cinq ans au maximum.[@sgrs2024|p. 20]"}
+- {terme: "Ingérence", def: "Tentative d'influencer un processus de décision par des moyens « illicites, trompeurs ou clandestins ».[@ir2024|p. 15] C'est ce qui la distingue du lobbying."}
+- {terme: "JIC", def: "Joint Intelligence Center. Réunion où services, police et parquet décident du suivi d'un dossier de terrorisme."}
+- {terme: "Méthodes ordinaires", def: "Moyens de collecte qui ne demandent pas d'autorisation de la Commission BIM : sources ouvertes, informateurs, identification d'un abonné."}
+- {terme: "Méthodes particulières de renseignement", def: "Méthodes intrusives encadrées par la loi du 4 février 2010. Elles sont spécifiques (données de trafic, localisation, observation) ou exceptionnelles (écoute, intrusion informatique, données bancaires)."}
+- {terme: "MRD", def: "Méthodes de recueil de données. Terme employé par la VSSE."}
+- {terme: "Notification", def: "Information donnée à une personne, après coup, qu'elle a été surveillée."}
+- {terme: "OCAM", def: "Organe de coordination pour l'analyse de la menace. Il évalue la menace terroriste et extrémiste sur une échelle de 1 à 4."}
+- {terme: "Organe de recours", def: "Juridiction administrative qui tranche les litiges sur les habilitations et avis de sécurité. Le Comité R en assure le fonctionnement."}
+- {terme: "PNR", def: "Passenger Name Record. Données des passagers aériens."}
+- {terme: "Répression transnationale", def: "Surveillance, intimidation ou violence exercées par un État contre des opposants réfugiés à l'étranger."}
+- {terme: "Saisine", def: "Décision par laquelle le Comité R se penche formellement sur la légalité d'une méthode. Elle peut mener à son arrêt et à la destruction des données."}
+- {terme: "Secret d'État", def: "Notion introduite en droit pénal belge par la loi du 28 mars 2024.[@loi-ibis]"}
+- {terme: "SGRS", def: "Service général du renseignement et de la sécurité. Service militaire, sous l'autorité du ministre de la Défense."}
+- {terme: "Société miroir", def: "Entreprise créée à l'étranger pour reproduire l'activité et la technologie d'une société rachetée ou infiltrée. Mécanisme décrit par la VSSE à propos de la Chine.[@ir2025|p. 13]"}
+- {terme: "Tiers service (règle du)", def: "Principe selon lequel un service ne transmet pas une information reçue d'un partenaire sans l'accord de celui-ci."}
+- {terme: "TIB et CTIVD", def: "Les deux organes néerlandais de contrôle : la première autorise avant, la seconde contrôle après."}
+- {terme: "Vérification de sécurité", def: "Consultation de bases de données pour savoir si une personne est connue défavorablement. Plus légère que l'enquête.[@sgrs2024|p. 20]"}
+- {terme: "VSSE", def: "Veiligheid van de Staat, Sûreté de l'État. Service civil, sous l'autorité du ministre de la Justice."}
