@@ -30,6 +30,8 @@ L'un des documents de départ situe l'innovation au 1er septembre 2026 et en dé
 | Transmettre un secret d'État à une puissance étrangère | Article 576 et suivants[@cp-mapping] | Niveau 4 (5 à 10 ans), jusqu'au niveau 5 (10 à 15 ans)[@cp-niv5] |
 | Tenter d'influencer un processus de décision par des moyens clandestins, pour une puissance étrangère | Article 546[@cp-niv3] | Niveau 3 (3 à 5 ans) |
 | Donner sciemment de fausses informations | Article 596[@cp-niv3] | Niveau 3 |
+| Publier ou transmettre sans autorisation un secret qui touche à la défense ou à la sûreté extérieure, **même sans vouloir nuire** | Article 583[@cc-14-2026|B.96.3 et B.102.1] | Niveau 4 |
+| Publier ou transmettre un autre secret d'État, **en vue de nuire** | Article 582[@cc-14-2026|B.96.3] | Niveau 4 |
 | Recevoir un secret d'État sans y être autorisé, **en vue de nuire** aux intérêts essentiels du pays | Article 586, annulé en janvier 2026 puis réécrit en mars[@cp-586] | Niveau 3 |
 
 Les correspondances viennent d'un outil privé de référence ; le texte officiel fait foi. Le dernier point est développé dans [Secret d'État et presse](/droit/secret-d-etat-et-presse/).

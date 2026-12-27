@@ -19,6 +19,10 @@ Le Comité consulte les fichiers. S'il trouve une erreur ou une illégalité, il
 
 **C'est la bonne porte si** votre problème est concret : un refus de nationalité ou de séjour fondé sur un avis des services, des contrôles répétés à la frontière, un pays qui vous refuse l'entrée. Ce sont les situations que le Comité dit rencontrer.[@cri2025|p. 50-51] [@cr-dpa]
 
+::: analyse Une phrase que la Cour a déjà condamnée ailleurs
+En mars 2026, la Cour constitutionnelle a jugé qu'une réponse toujours identique était disproportionnée, et qu'il fallait un recours devant un juge. L'arrêt porte sur la banque de données T.E.R., pas sur les fichiers propres des services.[@cc-30-2026|B.56.5 à B.56.8] Si vous figurez, ou pensez figurer, dans la banque T.E.R., il vous concerne directement. Pour les autres fichiers, un avocat peut s'en inspirer. Voir [Ce que la Cour a dit](/droit/cour-constitutionnelle/).
+:::
+
 ::: ombre Les listes parties à l'étranger
 Le Comité décrit des personnes autrefois connues pour terrorisme ou radicalisation, que plus personne ne suit, et qui restent bloquées aux frontières. Leur nom figure sur des listes étrangères, qui se sont multipliées après les attentats. Le Comité n'a aucun pouvoir sur ces services : il demande aux Belges de prévenir leurs partenaires et dépend de leur bonne volonté.[@cri2025|p. 51] Un nom donné ne se reprend pas facilement.
 :::
@@ -35,7 +39,7 @@ Le service écarte ce qui révélerait ses sources ou ses pratiques, ce qui sert
 
 ## Porte 3 : attendre d'être prévenu
 
-Cette porte n'existe pas. La Cour constitutionnelle a demandé deux fois, en 2011 et en 2019, que les personnes surveillées soient averties quand cela ne nuit plus à l'enquête. Le législateur ne l'a pas fait. La page [Savoir qu'on a été surveillé](/droit/notification/) raconte pourquoi.
+Cette porte n'existe pas. La Cour constitutionnelle a demandé deux fois, en 2011 et en 2019, que les personnes surveillées soient averties quand cela ne nuit plus à l'enquête. Le législateur ne l'a pas fait, et la Cour l'a encore constaté en mars 2026.[@cc-30-2026|B.55.5] La page [Savoir qu'on a été surveillé](/droit/notification/) raconte pourquoi.
 
 ::: ecart Trois portes, trois définitions du mot « savoir »
 | | Quelqu'un vérifie | Vous êtes informé | Une erreur est corrigée |

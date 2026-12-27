@@ -19,13 +19,14 @@
 - {terme: "Méthodes ordinaires", def: "Moyens de collecte qui ne demandent pas d'autorisation de la Commission BIM : sources ouvertes, informateurs, identification d'un abonné."}
 - {terme: "Méthodes particulières de renseignement", def: "Méthodes intrusives encadrées par la loi du 4 février 2010. Elles sont spécifiques (données de trafic, localisation, observation) ou exceptionnelles (écoute, intrusion informatique, données bancaires)."}
 - {terme: "MRD", def: "Méthodes de recueil de données. Terme employé par la VSSE."}
-- {terme: "Notification", def: "Information donnée à une personne, après coup, qu'elle a été surveillée."}
+- {terme: "Notification", def: "Information donnée à une personne, après coup, qu'elle a été surveillée. Demandée deux fois par la Cour constitutionnelle, absente de la loi.[@cc-30-2026|B.55.5]"}
 - {terme: "OCAM", def: "Organe de coordination pour l'analyse de la menace. Il évalue la menace terroriste et extrémiste sur une échelle de 1 à 4."}
 - {terme: "Organe de recours", def: "Juridiction administrative qui tranche les litiges sur les habilitations et avis de sécurité. Le Comité R en assure le fonctionnement."}
 - {terme: "PNR", def: "Passenger Name Record. Données des passagers aériens."}
 - {terme: "Répression transnationale", def: "Surveillance, intimidation ou violence exercées par un État contre des opposants réfugiés à l'étranger."}
 - {terme: "Saisine", def: "Décision par laquelle le Comité R se penche formellement sur la légalité d'une méthode. Elle peut mener à son arrêt et à la destruction des données."}
-- {terme: "Secret d'État", def: "Notion introduite en droit pénal belge par la loi du 28 mars 2024.[@loi-ibis]"}
+- {terme: "Secret d'État", def: "Information non publique dont la divulgation peut compromettre un intérêt essentiel du pays. Elle n'a pas besoin d'être classifiée.[@cc-14-2026|B.96.2 et B.101] Définition issue de la loi du 28 mars 2024.[@loi-ibis]"}
+- {terme: "T.E.R.", def: "Terrorisme, extrémisme, processus de radicalisation. Banque de données commune à la police, aux services et à l'OCAM. Sa loi a été partiellement annulée en mars 2026.[@cc-30-2026|B.67]"}
 - {terme: "SGRS", def: "Service général du renseignement et de la sécurité. Service militaire, sous l'autorité du ministre de la Défense."}
 - {terme: "Société miroir", def: "Entreprise créée à l'étranger pour reproduire l'activité et la technologie d'une société rachetée ou infiltrée. Mécanisme décrit par la VSSE à propos de la Chine.[@ir2025|p. 13]"}
 - {terme: "Tiers service (règle du)", def: "Principe selon lequel un service ne transmet pas une information reçue d'un partenaire sans l'accord de celui-ci."}

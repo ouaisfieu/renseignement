@@ -15,7 +15,7 @@ voir:
 
 En février 2021, le tribunal d'Anvers condamne Assadollah Assadi, diplomate iranien, à vingt ans de prison pour tentative d'attentat terroriste.[@cc-36-2023] C'est un cas rare : un agent sous couverture diplomatique jugé jusqu'au bout.
 
-En 2022, la Belgique conclut avec l'Iran un traité sur le transfèrement de condamnés. Des opposants iraniens l'attaquent. En mars 2023, la Cour constitutionnelle le valide, en exigeant que les victimes soient informées avant un transfèrement et puissent saisir un juge.[@cc-36-2023]
+En 2022, la Belgique conclut avec l'Iran un traité sur le transfèrement de condamnés. Des opposants iraniens l'attaquent. En mars 2023, la Cour constitutionnelle le valide, en exigeant que les victimes soient informées de toute décision de transfèrement, pour pouvoir saisir un juge.[@cc-36-2023|B.26.2 et B.26.3]
 
 Le 26 mai 2023, Assadi est remis à l'Iran à Oman. Olivier Vandecasteele, humanitaire belge détenu à Téhéran, est libéré le même jour.[@lalibre-echange] La ministre des Affaires étrangères corrige le mot : « Ce n'est pas un échange, c'est un accord ».[@avenir-echange]
 

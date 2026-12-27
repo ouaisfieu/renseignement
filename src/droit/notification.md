@@ -1,12 +1,14 @@
 ---
 titre: "Savoir qu'on a été surveillé"
 ordre: 4
-chapo: "La Cour constitutionnelle a demandé deux fois au législateur d'informer les personnes surveillées. Quinze ans après le premier arrêt, il ne l'a toujours pas fait."
+chapo: "La Cour constitutionnelle a demandé deux fois au législateur d'informer les personnes surveillées. Quinze ans après le premier arrêt, elle constate que la règle manque toujours."
 fiche:
   - ["Premier arrêt", "145/2011, 22 septembre 2011[@cc-145-2011]"]
   - ["Deuxième arrêt", "41/2019, 14 mars 2019[@cc-41-2019]"]
+  - ["Rappel", "30/2026, 12 mars 2026 : la Cour relève une « absence persistante »[@cc-30-2026|B.55.5]"]
   - ["État du droit", "Aucune notification active prévue"]
 voir:
+  - ["Ce que la Cour constitutionnelle a dit", "/droit/cour-constitutionnelle/"]
   - ["Le Comité R", "/institutions/comite-r/"]
   - ["Les voisins font-ils mieux ?", "/analyses/voisins/"]
 ---
@@ -27,6 +29,20 @@ Deux des documents de départ présentent l'arrêt 41/2019 comme une validation 
 ## La nuance qui compte
 
 La Cour n'exige pas d'avertir tout le monde ni tout de suite. La personne doit être informée dès que « la notification peut être donnée sans compromettre le but de la restriction ».[@cc-41-2019|B.15.1] Un service peut donc attendre, longtemps si nécessaire. Il ne peut pas se taire pour toujours par défaut.
+
+En 2011, elle avait même désigné celui qui juge du bon moment : la Commission BIM, et non le service.[@cc-145-2011|B.88 et B.92] Elle admettait aussi que les méthodes ordinaires en soient exclues.[@cc-145-2011|B.87] Une loi conforme peut donc être courte.
+
+::: ecart Toutes les méthodes, ou trois ?
+La Cour n'a pas toujours décrit de la même façon ce qu'elle avait exigé. En 2021, elle limite l'obligation à trois méthodes exceptionnelles : fouille, courrier, écoute.[@cc-158-2021|B.30.8] En 2026, elle parle de toutes les méthodes spécifiques et exceptionnelles.[@cc-30-2026|B.55.5] En 2025, cela faisait 725 méthodes dans un cas et 3 135 dans l'autre.[@cri2025|p. 27-34] Le suivi d'un téléphone est dans la seconde liste, pas dans la première.
+:::
+
+## Mars 2026 : la Cour constate, et ne peut rien
+
+Des associations ont reproché à la banque de données T.E.R. de ne pas avertir ceux qui y figurent. La Cour rejette ce grief. Mais elle relève « l'absence persistante d'une disposition législative » sur la notification, et l'impute à la loi de 1998, que le recours ne visait pas.[@cc-30-2026|B.55.5]
+
+::: analyse Un silence ne s'annule pas
+La Cour peut effacer une règle. Elle peut difficilement effacer une absence de règle. En annulant deux fois un régime trop étroit, elle a laissé un droit plus pauvre qu'avant : depuis 2019, il n'existe même plus de demande possible au service. Le législateur qui ne fait rien ne risque rien, sauf si un juge, saisi par une personne concernée, interroge la Cour sur cette lacune. Pour cela, il faudrait que cette personne sache.
+:::
 
 ## Et dans la réforme de 2026 ?
 

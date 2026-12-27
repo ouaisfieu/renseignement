@@ -35,7 +35,7 @@ Personne ne le publie. On connaît le nombre de méthodes, 3 135 en 2025,[@cri20
 
 ## Serai-je prévenu si j'ai été surveillé ?
 
-Non. La Cour constitutionnelle l'a demandé en 2011, puis en 2019. La loi ne le prévoit toujours pas. Voir [La notification](/droit/notification/).
+Non. La Cour constitutionnelle l'a demandé en 2011, puis en 2019. La loi ne le prévoit toujours pas.[@cc-30-2026|B.55.5] Voir [La notification](/droit/notification/).
 
 ## Comment savoir si je suis fiché ?
 
@@ -43,7 +43,7 @@ Vous ne pouvez pas en avoir la certitude. Vous pouvez demander au Comité R de v
 
 ## Mon habilitation est refusée. Que faire ?
 
-Un recours, vite : 30 jours pour une habilitation, 8 jours pour un avis de sécurité.[@br-delais] Le guide [Contester un refus](/guides/contester-un-refus/) donne l'adresse et la marche à suivre.
+Un recours, vite : 30 jours pour une habilitation, 8 jours pour un avis de sécurité.[@br-delais] La Cour constitutionnelle a validé ce délai de huit jours en 2025.[@cc-118-2025|B.13] Le guide [Contester un refus](/guides/contester-un-refus/) donne l'adresse et la marche à suivre.
 
 ## Qui contrôle les services ?
 
@@ -59,7 +59,7 @@ Depuis le 8 avril 2024, oui, même en temps de paix.[@loi-ibis] Avant, la loi vi
 
 ## Un journaliste peut-il publier un document secret ?
 
-Le recevoir n'est punissable que s'il y a intention de nuire aux intérêts essentiels du pays. La Chambre l'a précisé en mars 2026, après une annulation par la Cour constitutionnelle.[@ch-1160-pleniere] La page [Secret d'État et presse](/droit/secret-d-etat-et-presse/) dit ce que cela change, et ce que cela ne règle pas.
+Cela dépend du document. Le recevoir n'est punissable que s'il y a intention de nuire aux intérêts essentiels du pays.[@ch-1160-pleniere] Le publier aussi, sauf s'il touche à la défense ou à la sûreté extérieure : dans ce cas, la loi punit même sans intention de nuire.[@cc-14-2026|B.102.1] La page [Secret d'État et presse](/droit/secret-d-etat-et-presse/) dit ce que cela change, et ce que cela ne règle pas.
 
 ## Quels pays espionnent en Belgique ?
 

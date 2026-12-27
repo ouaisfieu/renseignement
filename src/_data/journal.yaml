@@ -1,6 +1,16 @@
 # Du plus récent au plus ancien. type : ajout, mise-a-jour ou correction. Une correction dit ce qui était faux.
-- date: "27 décembre 2026"
-  iso: "2026-12-27T18:00:00+01:00"
+- date: "27 décembre 2026, au soir"
+  iso: "2026-12-27T19:00:00+01:00"
+  titre: "La Cour constitutionnelle, lue dans le texte"
+  notes:
+    - {type: ajout, texte: "[Ce que la Cour constitutionnelle a dit](/droit/cour-constitutionnelle/) : seize arrêts depuis 2006, ce qui est tombé, ce qui a tenu, et pourquoi."}
+    - {type: mise-a-jour, texte: "Les renvois aux arrêts mènent maintenant au texte de la Cour, avec le paragraphe. La comparaison [Quand le droit arrive après](/analyses/le-droit-arrive-apres/) passe de trois réparations à cinq."}
+    - {type: correction, texte: "Nous écrivions que publier un secret d'État n'était punissable que si l'on voulait nuire. C'est faux pour les secrets qui touchent à la défense ou à la sûreté extérieure : l'article 583 punit la divulgation délibérée.[@cc-14-2026|B.102.1]"}
+    - {type: correction, texte: "Nous écrivions ignorer le sort de l'ancien Code pénal après l'arrêt 14/2026. La Cour a annulé l'infraction dans les deux Codes.[@cc-14-2026|B.112.4]"}
+    - {type: correction, texte: "Nous écrivions que rien ne justifiait le délai de huit jours pour contester un avis de sécurité. La Cour constitutionnelle l'a examiné et admis en septembre 2025.[@cc-118-2025|B.13] Le [guide](/guides/contester-un-refus/) l'explique."}
+    - {type: correction, texte: "Le Comité R ne contrôle pas une à une les méthodes ordinaires, comme notre tableau des [méthodes](/droit/methodes/) le laissait croire.[@cc-158-2021|B.30.7]"}
+- date: "27 décembre 2026, après-midi"
+  iso: "2026-12-27T15:33:00+01:00"
   titre: "Le site devient un ouvrage de référence"
   notes:
     - {type: ajout, texte: "Treize pages d'[histoire](/histoire/), de 1830 à 2010, et la liste des [dirigeants](/histoire/dirigeants/) depuis 1830."}

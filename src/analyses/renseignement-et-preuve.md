@@ -5,6 +5,7 @@ chapo: "Un service vit de ses sources cachées, un procès de sources montrées.
 voir:
   - ["Qatargate", "/affaires/qatargate/"]
   - ["Le parquet fédéral et les juges", "/institutions/justice/"]
+  - ["Ce que la Cour constitutionnelle a dit", "/droit/cour-constitutionnelle/"]
 ---
 ## La couture
 
@@ -14,6 +15,20 @@ La couture tient tant que personne ne tire dessus. Dans le Qatargate, la défens
 
 ::: analyse Un contrôleur devenu témoin
 La solution est élégante : un organe indépendant, qui a accès à tout, dit au juge si la règle a été respectée. Elle a une limite. La défense reçoit une conclusion, pas les éléments. On lui demande de faire confiance au contrôleur là où elle demandait à vérifier elle-même. Pour des écoutes de police, elle aurait le dossier. Des parties l'avaient reproché à la loi dès 2011.[@cc-145-2011|A.20.3]
+:::
+
+## Pourquoi la Cour constitutionnelle l'accepte
+
+La Cour a examiné ce système en 2011 et l'a validé. Son raisonnement a trois marches :
+
+- Le document transmis au parquet n'est pas une preuve. Il peut seulement lancer la recherche d'une preuve.[@cc-145-2011|B.17]
+- Le parquet n'a pas accès non plus aux pièces classifiées. Les armes sont donc égales, puisque personne n'en a.[@cc-145-2011|B.17]
+- Le prévenu dispose d'une autre porte. Il peut porter plainte devant le Comité R, comme toute personne intéressée, et consulter pendant cinq jours un dossier expurgé.[@cc-145-2011|B.26.1]
+
+Elle a ajouté une condition technique. Les enregistrements ne peuvent pas être détruits quand ils ont servi à alerter le parquet, pour que le Comité R puisse encore les vérifier.[@cc-145-2011|B.77]
+
+::: analyse Un raisonnement qui a vieilli
+Le deuxième argument supposait que le parquet restait aveugle. La réalité est plus mêlée. Des méthodes de la Sûreté sont à l'origine du [Qatargate](/affaires/qatargate/),[@ch-cr2024|p. 5] et le procureur fédéral siège avec les chefs des services dans le comité qui les coordonne.[@police-cns] La troisième porte, elle, n'a presque jamais été poussée : trois saisines par un citoyen en onze ans.[@cri2025|p. 39] Un avocat de la défense qui lirait l'arrêt de 2011 y trouverait pourtant le mode d'emploi.
 :::
 
 ## Combien cela coûte
