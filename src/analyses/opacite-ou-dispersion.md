@@ -14,7 +14,7 @@ Nous avons relevé les données que les documents déclarent absentes, puis nous
 |---|---|
 | Habilitations délivrées par l'ANS | Rapport VSSE 2025, page 40[@ir2025|p. 40] |
 | Effectif de la VSSE, année par année | Rapports 2020, 2023 et 2024[@ra2020|p. 6] [@ir2023|p. 5 et 34] [@ir2024|p. 38] |
-| Budget de la Sûreté de 2024 à 2026 | Justification du budget, SPF Justice, pages 59 à 63[@ch-budget-justice|p. 59-63] |
+| Budget de la Sûreté de 2013 à 2026 | Onze volumes de justification du budget de la Justice, dont le dernier aux pages 59 à 63[@ch-budget-justice|p. 59-63] |
 | Dotations 2025 et 2026 du Comité R | Documents de la Chambre[@ch-compta2025|p. 61] [@ch-compta2026|p. 17-18] |
 | Budget 2024 et effectif du Comité R | Son propre rapport, pages 29 et 30[@cr2024|p. 29-30] |
 | Pays d'origine des investisseurs filtrés | Rapport annuel du comité, repris par la presse[@lalibre-ide] |
@@ -31,7 +31,7 @@ Il y a le secret voulu : le budget du SGRS est noyé dans celui de la Défense, 
 
 La première version de cette page classait ce budget parmi les introuvables. Il est public. Mais il faut savoir qu'il se trouve dans un document numéroté 56 1281/005, sous une « division 55 », réparti en une vingtaine de lignes, sans total. En les additionnant, on obtient 110,3 millions d'euros pour 2026.[@ch-budget-justice|p. 59-63]
 
-{% graphique "budget-vsse" %}
+En ouvrant onze volumes, on obtient [treize ans d'histoire](/analyses/argent-de-la-surete/), que personne n'avait à notre connaissance mis bout à bout.
 
 La transparence peut aussi reculer sans décision visible. Jusqu'en 2025, le budget de l'OCAM se lisait en entier : 4,1 millions. À partir de 2026, ses salaires sont fondus dans l'enveloppe du SPF Intérieur, et il n'en reste que 730 000 € à lire.[@ch-budget-interieur|p. 166-169] Quant à la Défense, la justification de son budget ne contient ni le mot « SGRS » ni le mot « renseignement ».[@ch-budget-defense]
 

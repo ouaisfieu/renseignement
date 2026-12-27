@@ -41,6 +41,10 @@ Avant publication, les chiffres et les pages cités ont été comparés aux docu
 - Le budget de la Sûreté était annoncé comme introuvable. Il est public.[@ch-budget-justice|p. 59-63]
 - Nous reprenions les hausses de 300 % et 250 % des recherches dans les données de voyage. Le calcul donne 200 % et 180 %.[@cri2025|p. 31 et 37]
 
+Après la mise en ligne, une cinquième erreur a été trouvée et corrigée.
+
+- Nous écrivions que recevoir un secret d'État n'était plus puni du tout. L'infraction a bien été annulée en janvier 2026, mais la Chambre l'a réécrite en mars, avec une condition d'intention.[@ch-1160-pleniere] Le site est resté faux sur ce point du 27 décembre 2026 jusqu'à cette correction.
+
 Il en reste sans doute.
 
 ## Corriger une erreur

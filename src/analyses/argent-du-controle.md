@@ -1,6 +1,6 @@
 ---
 titre: "L'argent du contrôle"
-ordre: 4
+ordre: 5
 chapo: "La dotation du Comité R baisse de 20 % en 2026, alors que ses recours augmentent de 84 %. La réalité est moins simple, et le vrai problème viendra dans les budgets suivants."
 voir:
   - ["Le Comité R", "/institutions/comite-r/"]
@@ -48,5 +48,5 @@ Pour 2025, le Comité demandait sept emplois. Il en a reçu trois : un juriste, 
 Le Comité R et la Commission BIM disposent ensemble de 7,07 millions d'euros de crédits en 2026.[@ch-compta2026] La Sûreté, à elle seule, en a 110,3.[@ch-budget-justice|p. 59-63] Le contrôle représente donc 6,4 % du budget du seul service civil, et moins encore si l'on pouvait ajouter le SGRS, dont le budget n'est pas isolé.
 
 ::: analyse Ce que ce ratio ne dit pas
-Il ne prouve ni l'excès ni l'insuffisance. Il donne l'ordre des priorités : entre 2019 et 2026, le budget de la Sûreté a augmenté d'environ 51 millions, en partie parce qu'elle a absorbé l'Autorité nationale de sécurité. C'est sept fois le budget total des deux organes qui la surveillent.
+Il ne prouve ni l'excès ni l'insuffisance. Il donne l'ordre des priorités : entre 2019 et 2026, le [budget de la Sûreté](/analyses/argent-de-la-surete/) a augmenté d'environ 57 millions, en partie parce qu'elle a absorbé l'Autorité nationale de sécurité. C'est huit fois le budget total des deux organes qui la surveillent.
 :::
