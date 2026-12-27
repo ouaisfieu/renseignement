@@ -3,6 +3,7 @@ titre: "Les méthodes de renseignement, mode d'emploi"
 ordre: 1
 chapo: "Écouter, suivre, fouiller, pirater : ce que les services peuvent faire, avec quelle autorisation, et ce qu'ils font réellement."
 voir:
+  - ["Atlas des méthodes, article par article depuis 2010", "/atlas/"]
   - ["Compter la surveillance : 1 988 ou 2 386 ?", "/analyses/compter-la-surveillance/"]
   - ["La Commission BIM", "/institutions/commission-bim/"]
   - ["Être informé après coup : la notification", "/droit/notification/"]
@@ -22,6 +23,8 @@ La VSSE décrit elle-même la dernière famille sans détour : interception de c
 Ces méthodes doivent être nécessaires et proportionnées, et un moyen moins intrusif doit être insuffisant. Le Comité R contrôle ces trois conditions.[@cc-145-2011|A.21.1]
 
 ## Ce que les services font réellement
+
+L'[atlas des méthodes](/atlas/) détaille chaque pouvoir, article par article, depuis 2010. En voici l'image pour 2025.
 
 {% graphique "types-methodes" %}
 
@@ -59,6 +62,12 @@ Les services consultent aussi les données des passagers. Le régime a été ann
 
 ::: ecart Une hausse mal calculée, qui est en réalité une baisse
 Le rapport du Comité donne les nombres : de 7 à 21 recherches au SGRS, de 74 à 207 à la Sûreté.[@cri2025|p. 31 et 37] Tripler, c'est augmenter de 200 % et non de 300 %. Pour la Sûreté, la hausse est de 180 %. Et 2024 ne comptait qu'une demi-année d'utilisation. Avant l'annulation, en 2023, les services avaient fait 369 recherches.[@cr2023|p. 12 et 15] Ils en ont fait 228 en 2025, soit 38 % de moins. La « hausse spectaculaire » n'a pas encore ramené l'usage à son niveau antérieur.
+:::
+
+::: analyse Une porte fermée, une autre ouverte
+Pendant les neuf mois sans base légale, la Sûreté a trouvé un autre chemin. Elle a demandé des données de voyage directement aux transporteurs, une méthode spécifique prévue par un autre article de la loi : 23 fois en 2023, 70 fois en 2024. Le Comité R fait lui-même le lien : cette méthode lui a permis d'obtenir ces informations « malgré l'impossibilité » de consulter la base.[@cr2023|p. 13] [@cr2024|p. 12-13] En 2025, la base est rouverte et le chiffre retombe à 22.[@cri2025|p. 33]
+
+Rien d'illégal : les deux voies existent, et la seconde passait devant la Commission BIM, donc sous un contrôle plus strict que la première. L'épisode montre deux choses. Annuler un pouvoir ne supprime pas le besoin, il déplace la demande. Et le détour, plus contrôlé, a servi beaucoup moins : 70 fois en 2024, contre 318 recherches dans la base en 2023. Les deux outils ne donnent pas la même chose, donc la comparaison a ses limites. Mais elle suggère qu'une procédure plus exigeante oblige à choisir.
 :::
 
 ## Ce qui arrête une méthode

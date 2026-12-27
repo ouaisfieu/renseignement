@@ -1,6 +1,6 @@
 ---
 titre: "Opacité ou dispersion ?"
-ordre: 2
+ordre: 3
 chapo: "Les trois documents de départ concluent à l'opacité du renseignement belge. En cherchant, nous avons retrouvé une bonne partie des chiffres qu'ils disaient secrets, parfois dans les rapports mêmes qu'ils citaient."
 voir:
   - ["Contrôle des documents de départ", "/croisement/"]

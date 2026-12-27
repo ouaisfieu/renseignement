@@ -1,6 +1,6 @@
 ---
 titre: "L'argent est arrivé cinq ans après"
-ordre: 4
+ordre: 6
 chapo: "Nous avons reconstitué treize ans de budget de la Sûreté de l'État. En 2020, quatre ans après les attentats de Bruxelles, elle disposait du même pouvoir d'achat qu'en 2013. Le doublement est venu ensuite."
 voir:
   - ["La Sûreté de l'État", "/institutions/vsse/"]

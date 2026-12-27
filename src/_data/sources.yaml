@@ -25,7 +25,7 @@ sgrs-shape:
 
 # --- Contrôle
 cri2025:
-  {titre: "Activiteitenverslag 2025", editeur: "Comité permanent R/I", date: "7 avril 2026, publié en juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/Comite-RI-Activiteitenverslag-2025_NL.pdf", type: controle, langue: nl, acces: lu}
+  {titre: "Rapport d'activités 2025", editeur: "Comité permanent R/I", date: "7 avril 2026, publié en juin 2026", url: "https://www.comiteri.be/wp-content/uploads/2026/06/1785-CRI-Rapport-dactivite_FR-OPMAAK_AS.pdf", type: controle, acces: lu}
 cr2024:
   {titre: "Rapport d'activités 2024", editeur: "Comité permanent R", date: "2025", url: "https://www.comiteri.be/images/pdf/Jaarverslagen/Activiteitenverslag_2024_FR.pdf", type: controle, acces: lu}
 cr2023:
@@ -38,6 +38,28 @@ cr2022:
   {titre: "Rapport d'activités 2022", editeur: "Comité permanent R", date: "2023", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2022.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
 cr2021:
   {titre: "Rapport d'activités 2021", editeur: "Comité permanent R", date: "2022", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2021_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2020:
+  {titre: "Rapport d'activités 2020", editeur: "Comité permanent R", date: "2021", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2020.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2019:
+  {titre: "Rapport d'activités 2019", editeur: "Comité permanent R", date: "2020", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2019.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2018:
+  {titre: "Rapport d'activités 2018", editeur: "Comité permanent R", date: "2019", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2018.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2017:
+  {titre: "Rapport d'activités 2017", editeur: "Comité permanent R", date: "2018", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2017.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2016:
+  {titre: "Rapport d'activités 2016", editeur: "Comité permanent R", date: "2017", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2016_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2015:
+  {titre: "Rapport d'activités 2015", editeur: "Comité permanent R", date: "2016", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2015.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2014:
+  {titre: "Rapport d'activités 2014", editeur: "Comité permanent R", date: "2015", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2014.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2013:
+  {titre: "Rapport d'activités 2013", editeur: "Comité permanent R", date: "2014", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2013.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2012:
+  {titre: "Rapport d'activités 2012", editeur: "Comité permanent R", date: "2013", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2012_FR.pdf", type: controle, acces: partiel, note: "Lu : le chapitre sur les méthodes."}
+cr2011:
+  {titre: "Rapport d'activités 2011", editeur: "Comité permanent R", date: "2012", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2011.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
+cr2010:
+  {titre: "Rapport d'activités 2010", editeur: "Comité permanent R", date: "2011", url: "https://www.comiteri.be/images/pdf/activiteitenverslagen/AV_RA_2010.pdf", type: controle, acces: partiel, note: "Édition bilingue ; pages de la partie française. Lu : le chapitre sur les méthodes."}
 tib2025:
   {titre: "AIVD en MIVD gaan te ver (rapport annuel 2025 de la TIB)", editeur: "Security.NL", date: "14 avril 2026", url: "https://www.security.nl/posting/932617/Toetsingscommissie+Inzet+Bevoegdheden%3A+AIVD+en+MIVD+gaan+te+ver", type: presse, langue: nl, acces: lu}
 ctivd2025:

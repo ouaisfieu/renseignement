@@ -1,7 +1,7 @@
 ---
 titre: "Un contrôle devenu réactif ?"
-ordre: 3
-chapo: "Depuis 2023, le Comité R n'a plus ouvert de lui-même un seul dossier sur une méthode de surveillance. Le fait est exact. Mais le basculement date de 2016, et le détail des douze irrégularités de 2025 déplace la question."
+ordre: 4
+chapo: "Depuis 2023, le Comité R n'a plus ouvert de lui-même un seul dossier sur une méthode de surveillance. Le fait est exact. Mais le basculement date de 2016, le Comité l'a expliqué à l'époque, et le détail des douze irrégularités de 2025 déplace la question."
 voir:
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
   - ["Le Comité R", "/institutions/comite-r/"]
@@ -15,10 +15,14 @@ En 2023, 2024 et 2025, aucune saisine du Comité R sur une méthode n'est venue 
 
 ## Le graphique dit autre chose
 
-De 2013 à 2015, le Comité avait ouvert 44 dossiers d'initiative. De 2016 à 2025, 17 en dix ans.[@cr2023|p. 16] [@cri2025|p. 39] La rupture se situe entre 2015 et 2016, bien avant l'afflux des recours. Au même moment, les interdictions prononcées par la Commission BIM passent de 5 par an à 11, puis 19.
+De septembre 2010 à 2015, le Comité avait ouvert 87 dossiers d'initiative.[@cr2010|p. 66] [@cr2013|p. 75] [@cr2023|p. 16] De 2016 à 2025, 17 en dix ans.[@cri2025|p. 39] La rupture se situe entre 2015 et 2016, bien avant l'afflux des recours. Au même moment, les interdictions prononcées par la Commission BIM passent de 5 en 2014 à 11, puis 19.
+
+Le Comité avait remarqué lui-même cette « évolution singulière ». Il lui donnait deux raisons : les services respectent mieux la loi, et la Commission suspend plus souvent.[@cr2016|p. 93]
 
 ::: analyse Un relais plutôt qu'un abandon
-Lecture la plus simple : la Commission BIM s'est mise à arrêter en amont ce que le Comité R trouvait en aval. Le contrôle ne s'est pas affaibli en 2016, il s'est déplacé. C'est plutôt une bonne nouvelle, puisqu'une irrégularité arrêtée tôt fait moins de dégâts.
+Les chiffres soutiennent la seconde raison : la Commission BIM s'est mise à arrêter en amont ce que le Comité R trouvait en aval. Le contrôle ne s'est pas affaibli en 2016, il s'est déplacé. C'est plutôt une bonne nouvelle, puisqu'une irrégularité arrêtée tôt fait moins de dégâts.
+
+Le passage de relais n'a pas été paisible. En 2016, le Comité a levé, en tout ou en partie, 11 des 19 suspensions prononcées par la Commission.[@cr2016|p. 93] Il n'en a levé aucune l'année suivante.[@cr2017|p. 38] En 2024 et 2025, il a confirmé, au moins en partie, toutes celles qu'elle lui a transmises.[@cr2024|p. 14] [@cri2025|p. 39]
 
 Cela crée une fragilité. Le second filtre ne trouve plus rien que le premier n'ait vu. Soit le premier est excellent, soit le second regarde au même endroit. Ces deux situations produisent le même chiffre : zéro.
 :::

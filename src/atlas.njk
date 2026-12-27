@@ -1,0 +1,23 @@
+---
+layout: large.njk
+permalink: /atlas/
+titre: "Atlas des méthodes de renseignement"
+chapo: "Écouter, localiser, fouiller, pirater : tout ce que les services belges déclarent faire, article par article, depuis l'entrée en vigueur de la loi le 1er septembre 2010. Ces chiffres étaient dispersés dans seize rapports annuels. Les voici réunis."
+---
+<div class="mode-emploi">
+<p>Chaque fiche porte deux graphiques, un par service. Chacun a sa propre échelle : comparez les formes, pas les hauteurs. Le dernier chiffre connu est toujours écrit, le plus haut aussi. Un point remplace la barre quand rien n'a été publié.</p>
+<p><strong>Trois pièges.</strong> Le nombre de méthodes n'est pas le nombre de personnes. En 2023, la VSSE a fourni son propre comptage, par opération : sa barre est évidée et ne se compare pas aux autres.[@cr2023|p. 13] Enfin, la règle de classement a changé en 2016, ce que raconte <a href="/analyses/bond-de-2016/">Le bond que la statistique a masqué</a>.</p>
+<p><a href="/donnees/methodes.csv" download>Télécharger toutes les données de cette page (CSV)</a></p>
+</div>
+{% atlasFiches %}
+<h2 id="jamais">Les méthodes jamais employées</h2>
+<p class="large">Trois pouvoirs figurent dans la loi et affichent zéro. Le recours à une société écran existe depuis 2010 ; aucun rapport consulté n'en compte un seul.[@cr2016|p. 85 et 88] [@cri2025|p. 29 et 35] L'infiltration sous une fausse identité, en ligne ou dans la vie réelle, n'a pas servi entre 2023 et 2025.[@cri2025|p. 35]</p>
+<h2 id="tableaux">Les tableaux complets</h2>
+<p class="large">La teinte est calculée ligne par ligne : la case la plus foncée est l'année record de la méthode. Dans six cas, le total imprimé par le Comité R diffère légèrement de la somme de ses propres lignes : VSSE en 2014, 2018, 2021 et 2022, SGRS en 2017 et 2021. Nous donnons le total imprimé.</p>
+{% atlasTableau "vsse" %}
+{% atlasTableau "sgrs" %}
+<h2 id="menaces">Contre quelles menaces ?</h2>
+<p class="large">Le Comité R a publié ce tableau de 2010 à 2022. Depuis, il indique en une phrase quelles menaces dominent. Voir <a href="/analyses/indicateurs-disparus/">Ce que le contrôleur ne publie plus</a>. Une méthode peut viser plusieurs menaces, et la façon de les enregistrer a changé en 2013, en 2016 et en 2018 : mieux vaut comparer des proportions que des nombres.[@cr2016|p. 87]</p>
+{% atlasMenaces "vsse" %}
+{% atlasMenaces "sgrs" %}
+<!--SOURCES-->

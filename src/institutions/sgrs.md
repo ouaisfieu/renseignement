@@ -32,12 +32,12 @@ Le rapport 2024 contient les deux chiffres. Page 20, le texte parle de 300 000 v
 
 {% graphique "bim-services" %}
 
-En 2018, le SGRS utilisait 130 méthodes particulières.[@vrt-bim2018] En 2019, 214.[@ch-cr2019|p. 10] En 2023, 669.[@cr2023|p. 11] En 2025, 749.[@cri2025|p. 25] L'essentiel du bond s'est donc produit entre 2021 et 2023.
+En 2013, le SGRS utilisait 154 méthodes particulières, et seulement 101 en 2017.[@cr2022|p. 63] En 2018, 130.[@vrt-bim2018] En 2019, 214.[@ch-cr2019|p. 10] En 2023, 669.[@cr2023|p. 11] En 2025, 749.[@cri2025|p. 25] L'essentiel du bond s'est donc produit entre 2021 et 2023.
 
-Les méthodes les plus intrusives ont suivi. Les écoutes sont passées de 60 en 2021 à 175 en 2025, les intrusions informatiques de 14 à 84.[@cr2022|p. 66] [@cri2025|p. 29]
+Les méthodes les plus intrusives ont suivi. Les écoutes sont passées de 60 en 2021 à 175 en 2025, les intrusions informatiques de 14 à 84.[@cr2022|p. 66] [@cri2025|p. 29] Le détail, année par année, est dans l'[atlas des méthodes](/atlas/).
 
 ::: analyse Le changement est ici
-De 2018 à 2025, la Belgique compte 690 méthodes de plus. Le SGRS en explique 619, soit 90 %. Le débat public parle surtout de la Sûreté, plus connue, et les documents de départ aussi. Trois causes sont plausibles et ne s'excluent pas : la guerre en Ukraine, un service reconstruit après l'affaire Conings, et une habitude administrative acquise tardivement, car le SGRS partait de presque rien. Le Comité R lui-même attribuait la hausse aux investissements dans la Défense et à l'action du commandement.[@ch-cr2022|p. 11] Aucune de ces causes ne dit si les méthodes supplémentaires étaient toutes nécessaires.
+De 2018 à 2025, la Belgique compte 690 méthodes de plus. Le SGRS en explique 619, soit 90 %. Le débat public parle surtout de la Sûreté, plus connue, et les documents de départ aussi. Trois causes sont plausibles et ne s'excluent pas : la guerre en Ukraine, un service reconstruit après l'affaire Conings, et un recours longtemps resté très faible, y compris pendant les années d'attentats. Le Comité R lui-même attribuait la hausse aux investissements dans la Défense et à l'action du commandement.[@ch-cr2022|p. 11] Aucune de ces causes ne dit si les méthodes supplémentaires étaient toutes nécessaires.
 :::
 
 ## Le cyber, deux casquettes

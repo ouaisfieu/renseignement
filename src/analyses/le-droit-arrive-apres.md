@@ -1,6 +1,6 @@
 ---
 titre: "Quand le droit arrive après"
-ordre: 7
+ordre: 9
 chapo: "Six semaines pour réparer une infraction, neuf mois pour rendre un pouvoir aux services. Sept ans, et toujours rien, pour rendre un droit aux citoyens. Ce que la vitesse des réparations dit des priorités."
 voir:
   - ["Savoir qu'on a été surveillé", "/droit/notification/"]

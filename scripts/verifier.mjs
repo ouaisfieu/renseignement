@@ -43,6 +43,17 @@ for (const [id, s] of Object.entries(sources)) {
   if (!citees.has(id)) console.warn(`Avertissement : la source ${id} n'est citée nulle part`);
 }
 
+// Les lignes de l'atlas doivent retomber sur les totaux imprimés, sauf écarts déjà signalés au lecteur.
+const m = yaml.load(fs.readFileSync("src/_data/methodes.yaml", "utf8"));
+for (const [famille, services] of Object.entries(m.totaux))
+  for (const [service, totaux] of Object.entries(services))
+    totaux.forEach((total, i) => {
+      if (total == null) return;
+      const somme = Object.values(m.articles).filter((a) => a.famille === famille).reduce((t, a) => t + (a[service][i] || 0), 0);
+      const nom = `${famille} ${service} ${m.annees[i]}`;
+      if ((somme !== total) !== m.ecarts_connus.includes(nom)) erreurs.push(`atlas : ${nom}, somme ${somme}, total imprimé ${total}`);
+    });
+
 console.log(`${pages.length} pages, ${citees.size} sources citées sur ${Object.keys(sources).length}.`);
 if (erreurs.length) {
   console.error(erreurs.join("\n"));

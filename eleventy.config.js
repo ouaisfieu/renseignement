@@ -5,6 +5,7 @@ import conteneur from "markdown-it-container";
 import { appliqueRefs, noticeSource } from "./lib/refs.js";
 import { typographie } from "./lib/typographie.js";
 import { graphique } from "./lib/graphiques.js";
+import * as atlas from "./lib/atlas.js";
 
 const charge = (nom) => yaml.load(fs.readFileSync(`./src/_data/${nom}.yaml`, "utf8"));
 const BASE = process.env.PREFIXE || "/renseignement/";
@@ -60,6 +61,9 @@ export default function (cfg) {
     if (!g) throw new Error(`Graphique inconnu : ${id}`);
     return graphique({ ...g, id, csv: `${BASE}donnees/${id}.csv` });
   });
+  cfg.addShortcode("atlasFiches", () => atlas.fiches(charge("methodes")));
+  cfg.addShortcode("atlasTableau", (service) => atlas.tableau(charge("methodes"), service));
+  cfg.addShortcode("atlasMenaces", (service) => atlas.menaces(charge("methodes"), service));
   cfg.addFilter("noticeSource", noticeSource);
   cfg.addFilter("sourcesDeType", (o, t) => Object.entries(o).filter(([, s]) => s.type === t).sort((a, b) => a[1].editeur.localeCompare(b[1].editeur, "fr")));
   cfg.addFilter("slug", slug);

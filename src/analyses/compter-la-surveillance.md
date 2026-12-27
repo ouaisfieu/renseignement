@@ -64,7 +64,7 @@ Pour 2023, le Comité a repris « pour la première fois » les chiffres fournis
 
 {% graphique "bim-services" %}
 
-De 2013 à 2018, dans les années des attentats, la Sûreté passe de 1 224 à 2 315 méthodes. Après un creux en 2021, elle est revenue à ce niveau : 2 386 en 2025. Le SGRS a fait le chemin inverse : stable jusqu'en 2018, avec 130 méthodes, il en déploie 749 en 2025.[@cr2022|p. 63] [@cri2025|p. 25]
+De 2013 à 2018, dans les années des attentats, la Sûreté passe de 1 224 à 2 315 méthodes. Et encore, ce chiffre officiel cache l'essentiel de la hausse, parce qu'une catégorie entière est sortie du décompte en 2016 : voir [Le bond que la statistique a masqué](/analyses/bond-de-2016/). Après un creux en 2021, elle est revenue à ce niveau : 2 386 en 2025. Le SGRS a fait le chemin inverse : stable jusqu'en 2018, avec 130 méthodes, il en déploie 749 en 2025.[@cr2022|p. 63] [@cri2025|p. 25]
 
 ::: analyse Selon l'année de départ, le responsable change
 Depuis 2018, neuf méthodes supplémentaires sur dix sont militaires : 619 sur 690. Depuis 2013, c'est l'inverse, deux sur trois sont civiles. Aucun des deux calculs n'est faux. Une évolution présentée sans justifier l'année de départ mérite donc la même méfiance qu'un chiffre présenté sans son unité.
@@ -75,7 +75,7 @@ Le SGRS n'a ouvert que 237 dossiers en 2025, avec 3,2 méthodes chacun, contre d
 ## Ce que nous ne pouvons pas dire
 
 ::: ombre Combien de personnes ?
-Ni les dossiers, ni les opérations, ni les méthodes ne disent combien de personnes ont été surveillées. Le Comité R précise d'ailleurs qu'une seule autorisation peut viser plusieurs personnes, lieux ou objets.[@cr2021|p. 86] La France le publie : 25 332 en 2025.[@cnctr2025] Ce chiffre manque en Belgique, et il répondrait mieux que tous les autres à la question que se pose un citoyen.
+Ni les dossiers, ni les opérations, ni les méthodes ne disent combien de personnes ont été surveillées. Le Comité R précise d'ailleurs qu'une seule autorisation peut viser plusieurs personnes, lieux ou objets.[@cr2021|p. 86] La France le publie : 25 332 en 2025.[@cnctr2025] En Belgique, la loi impose au Comité R de l'indiquer à la Chambre, mais aucun rapport public ne le donne. Voir [Ce que le contrôleur ne publie plus](/analyses/indicateurs-disparus/).
 :::
 
 **La correction tient en une phrase**, que la Sûreté pourrait ajouter à son prochain rapport : « Une utilisation correspond à… ». Une [question parlementaire](/zones-d-ombre/) suffirait à l'obtenir.

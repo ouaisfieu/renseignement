@@ -45,12 +45,17 @@ identifications:
     - {cle: vsse, nom: "VSSE (civil)"}
     - {cle: sgrs, nom: "SGRS (militaire)"}
   points:
+    - {x: "2016 *", vsse: 2203, sgrs: 216}
+    - {x: "2017", vsse: 4327, sgrs: 257}
+    - {x: "2018", vsse: 6482, sgrs: 502}
+    - {x: "2019", vsse: 5674, sgrs: 442}
+    - {x: "2020", vsse: 5123, sgrs: 433}
     - {x: "2021", vsse: 4080, sgrs: 420}
     - {x: "2022", vsse: 5310, sgrs: 601}
     - {x: "2023", vsse: 4417, sgrs: 509}
     - {x: "2024", vsse: 5543, sgrs: 432}
     - {x: "2025", vsse: 6439, sgrs: 571}
-  note: "Méthode « ordinaire », sans autorisation de la Commission BIM. Sources : [@cr2022|p. 82] [@cr2023|p. 12 et 15] [@cri2025|p. 31 et 37]."
+  note: "* À partir de mars 2016 : avant, c'était une méthode spécifique, comptée ailleurs. Sources : [@cr2018|p. 42] [@cr2019|p. 41] [@cr2021|p. 92 et 99] [@cr2022|p. 82] [@cr2023|p. 12 et 15] [@cri2025|p. 31 et 37]."
 effectifs-vsse:
   type: barres
   titre: "Effectifs de la Sûreté de l'État"
@@ -199,6 +204,9 @@ saisines:
     - {cle: autres, nom: "Commission BIM et autres origines"}
     - {cle: init, nom: "Initiative du Comité R"}
   points:
+    - {x: "2010 *", init: 11, autres: 0}
+    - {x: "2011", init: 13, autres: 15}
+    - {x: "2012", init: 19, autres: 19}
     - {x: "2013", init: 16, autres: 7}
     - {x: "2014", init: 12, autres: 6}
     - {x: "2015", init: 16, autres: 11}
@@ -212,7 +220,7 @@ saisines:
     - {x: "2023", init: 0, autres: 13}
     - {x: "2024", init: 0, autres: 23}
     - {x: "2025", init: 0, autres: 12}
-  note: "Sources : 2013 et 2014 [@cr2023|p. 16] ; 2015 à 2025 [@cri2025|p. 39]."
+  note: "* Quatre derniers mois de 2010, sans Commission BIM. Sources : 2010 [@cr2010|p. 66] ; 2011 et 2012 [@cr2013|p. 75] ; 2013 et 2014 [@cr2023|p. 16] ; 2015 à 2025 [@cri2025|p. 39]."
 types-methodes:
   type: barres
   titre: "Ce que les services utilisent vraiment"
@@ -242,3 +250,49 @@ trois-unites:
     - {x: "Utilisations selon la VSSE", n: 1988}
     - {x: "Méthodes déployées selon le Comité R", n: 2386}
   note: "Sources : dossiers et méthodes [@cri2025|p. 25] ; VSSE [@ir2025|p. 42]."
+perimetre:
+  type: lignes
+  titre: "Le bond de 2016, avec et sans changement de règle"
+  sous: "Méthodes particulières de la VSSE : total officiel, et même total sans les identifications"
+  series:
+    - {cle: total, nom: "Total officiel"}
+    - {cle: sans, nom: "Sans les identifications (calcul du site)", bas: true}
+  points:
+    - {x: "2011", total: 764, sans: 409}
+    - {x: "2012", total: 757, sans: 503}
+    - {x: "2013", total: 1224, sans: 611}
+    - {x: "2014", total: 1132, sans: 578}
+    - {x: "2015", total: 1271, sans: 608}
+    - {x: "2016", total: 1747, sans: 1532}
+    - {x: "2017", total: 1822, sans: 1773}
+    - {x: "2018", total: 2315, sans: 2260}
+    - {x: "2019", total: 2230, sans: 2180}
+    - {x: "2020", total: 2140, sans: 2094}
+    - {x: "2021", total: 1570, sans: 1546}
+    - {x: "2022", total: 2047, sans: 2005}
+    - {x: "2023", total: 1718, sans: 1668}
+    - {x: "2024", total: 2263, sans: 2205}
+    - {x: "2025", total: 2386, sans: 2300}
+  note: "Calcul : total imprimé, moins la ligne « identification » (article 18/7) de la même année. 2023 : chiffres fournis par le service, comptés autrement. Sources, année par année : voir le tableau de <a href=\"/atlas/\">l'atlas</a>. Totaux : [@cr2013|p. 68] [@cr2022|p. 63] [@cr2023|p. 13] [@cr2024|p. 10] [@cri2025|p. 25]."
+menaces-part:
+  type: lignes
+  titre: "2022 : l'espionnage passe devant le terrorisme, puis le tableau disparaît"
+  sous: "Part des menaces invoquées par la VSSE pour utiliser une méthode particulière, en %"
+  series:
+    - {cle: terr, nom: "Terrorisme"}
+    - {cle: esp, nom: "Espionnage et ingérence"}
+  points:
+    - {x: "2013", terr: 47.3, esp: 29.9}
+    - {x: "2014", terr: 43.9, esp: 29.0}
+    - {x: "2015", terr: 63.6, esp: 20.6}
+    - {x: "2016", terr: 69.7, esp: 22.8}
+    - {x: "2017", terr: 63.8, esp: 29.8}
+    - {x: "2018", terr: 50.1, esp: 36.2}
+    - {x: "2019", terr: 49.1, esp: 38.0}
+    - {x: "2020", terr: 46.6, esp: 39.4}
+    - {x: "2021", terr: 43.9, esp: 38.2}
+    - {x: "2022", terr: 34.9, esp: 45.8}
+    - {x: "2023", terr: null, esp: null}
+    - {x: "2024", terr: null, esp: null}
+    - {x: "2025", terr: null, esp: null}
+  note: "Calcul du site : chaque menace divisée par la somme des menaces de l'année. L'extrémisme et les autres menaces ne sont pas représentés. Le Comité ne publie plus ce tableau depuis son rapport 2023. Sources : [@cr2016|p. 91] [@cr2017|p. 34] [@cr2018|p. 51] [@cr2019|p. 49] [@cr2020|p. 88] [@cr2021|p. 103] [@cr2022|p. 71]."
