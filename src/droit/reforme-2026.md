@@ -1,6 +1,6 @@
 ---
 titre: "La réforme de 2026 : passer du savoir à l'action"
-ordre: 5
+ordre: 6
 chapo: "Approuvé en avril 2026, critiqué en juin par le Comité R, approuvé une seconde fois le 22 décembre par un gouvernement déjà démissionnaire : le texte qui autoriserait les services à agir contre une menace avance, mais ce n'est pas une loi."
 fiche:
   - ["État", "Avant-projet, non déposé à la Chambre selon les sources consultées"]

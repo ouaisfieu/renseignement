@@ -45,6 +45,13 @@ Depuis la mise en ligne, chaque erreur corrigée est notée dans le [journal des
 
 Il en reste sans doute.
 
+## Ce que nous n'avons pas pu lire
+
+Deux sites officiels bloquent la lecture automatique : celui du Sénat et celui du Moniteur belge. Nous n'avons pas cherché à contourner ce blocage. Il a deux effets.
+
+- **Les lois** sont citées d'après des bases privées, les documents de la Chambre ou les arrêts qui les reproduisent. Pour un usage juridique, ouvrez le texte consolidé au Moniteur belge.
+- **Le rapport du Sénat sur le réseau Gladio** n'a été lu qu'en partie.[@senat-gladio]
+
 ## Corriger une erreur
 
 Ouvrez un signalement sur le [dépôt public](https://github.com/ouaisfieu/renseignement/issues) avec l'adresse de la page, la phrase et la source qui la contredit. Toutes les modifications du site restent visibles dans l'historique du dépôt.

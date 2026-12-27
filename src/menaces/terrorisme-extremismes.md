@@ -31,5 +31,5 @@ Le sujet revient régulièrement à la Chambre, souvent à partir de rapports é
 :::
 
 ::: analyse Des mineurs dans des fichiers
-Quand un tiers des personnes concernées sont mineures, la question devient aussi celle des traces laissées. En mars 2026, la Cour constitutionnelle a partiellement annulé la loi sur la banque de données commune. Elle exige qu'un magistrat intervienne pour les enfants de 12 et 13 ans et que le plaignant soit mieux informé.[@cc-30-2026]
+Quand un tiers des personnes concernées sont mineures, la question devient aussi celle des traces laissées. En mars 2026, la Cour constitutionnelle a partiellement annulé la loi sur la banque de données commune. Elle exige qu'un magistrat indépendant intervienne pour les enfants de 12 et 13 ans, et qu'une personne formée à la situation des mineurs participe au traitement.[@cc-30-2026|B.66.4 et B.67] Les données des enfants revenus d'une zone de conflit ne doivent être accessibles qu'aux services chargés de les suivre et de les protéger.[@cc-30-2026|p. 105] Enfin, celui qui conteste doit pouvoir être mieux informé et aller devant un juge.[@cc-30-2026|B.56.8] La Cour a en revanche admis que l'on puisse être fiché dès 12 ans, et que les archives soient gardées trente ans.[@cc-30-2026|B.47.5 et B.66.4]
 :::

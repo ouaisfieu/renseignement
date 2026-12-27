@@ -7,6 +7,7 @@ voir:
   - ["Compter la surveillance : 1 988 ou 2 386 ?", "/analyses/compter-la-surveillance/"]
   - ["La Commission BIM", "/institutions/commission-bim/"]
   - ["Être informé après coup : la notification", "/droit/notification/"]
+  - ["Ce que la Cour constitutionnelle a dit", "/droit/cour-constitutionnelle/"]
 ---
 ## Trois familles
 
@@ -14,13 +15,21 @@ Depuis la loi du 4 février 2010, la loi organique distingue trois familles de m
 
 | Famille | Exemples | Qui vérifie |
 |---|---|---|
-| Ordinaires | Sources ouvertes, informateurs, demandes à d'autres administrations | Le Comité R, après coup |
+| Ordinaires | Sources ouvertes, informateurs, demandes à d'autres administrations | Le Comité R, dans sa surveillance générale |
 | Spécifiques | Données d'appel et de localisation, observation, caméras de police | La Commission BIM, puis le Comité R |
 | Exceptionnelles | Écoutes, intrusion informatique, comptes bancaires, ouverture du courrier, micros et caméras dans un lieu privé | La Commission BIM avant et pendant, puis le Comité R |
 
 La VSSE décrit elle-même la dernière famille sans détour : interception de communications, installation de micros et de caméras, entrée dans des habitations, piratage de systèmes informatiques.[@vsse-cadre]
 
-Ces méthodes doivent être nécessaires et proportionnées, et un moyen moins intrusif doit être insuffisant. Le Comité R contrôle ces trois conditions.[@cc-145-2011|A.21.1]
+Ces méthodes doivent être nécessaires et proportionnées, et un moyen moins intrusif doit être insuffisant. Le Comité R contrôle ces conditions.[@cc-145-2011|B.7.3]
+
+La frontière entre les familles compte beaucoup, parce qu'elle décide de qui vérifie. Les méthodes ordinaires échappent au contrôle de la Commission BIM et au contrôle après coup que la loi organise pour les deux autres familles. La Cour constitutionnelle l'a accepté pour l'identification d'un numéro de téléphone, en exigeant que le service ait des « indices concrets ».[@cc-158-2021|B.30.4 et B.30.7]
+
+::: analyse Descendre d'une marche
+Un pouvoir change parfois de famille, et presque toujours dans le même sens. Observer une allée ou un jardinet visible de la rue exigeait une méthode exceptionnelle. Depuis 2017, une méthode spécifique suffit : le service n'a plus besoin de l'accord préalable de la Commission. Le gouvernement jugeait l'ancienne règle « bien trop lourde pour observer un jardinet ».[@cc-41-2019|B.20.2 et B.20.3] La Cour a laissé faire, en fixant une limite que chacun peut comprendre : ce qu'un passant de taille normale voit sans effort. L'échelle, le toit d'une voiture, la haie que l'on pousse et le drone restent dehors.[@cc-41-2019|B.20.3 et B.22.1]
+
+Chaque déplacement paraît raisonnable. C'est leur addition qui compte, et personne ne la publie.
+:::
 
 ## Ce que les services font réellement
 
@@ -58,7 +67,7 @@ Deux lectures sont possibles. Ou bien la procédure est trop lourde, et la loi d
 
 ## Les voyageurs aériens
 
-Les services consultent aussi les données des passagers. Le régime a été annulé par la Cour constitutionnelle en octobre 2023[@cr2023|p. 13], puis rétabli par une loi en vigueur depuis le 15 juillet 2024. Devant la Chambre, le Comité R a parlé d'une hausse de 300 % au SGRS et d'environ 250 % à la Sûreté en 2025.[@ch-cr2025|p. 7-8]
+Les services consultent aussi les données des passagers. Le régime a été annulé par la Cour constitutionnelle en octobre 2023.[@cc-131-2023|B.66] Son motif tient en une phrase : « le suivi des activités visées par les services » est un but trop vague pour fouiller une base où figurent tous les voyageurs.[@cc-131-2023|B.52.1] Il a été rétabli par une loi en vigueur depuis le 15 juillet 2024, avec un verrou que le projet présentait comme nouveau : un magistrat de la Commission BIM peut contrôler la demande avant la recherche.[@ch-3871|p. 19-20] Devant la Chambre, le Comité R a parlé d'une hausse de 300 % au SGRS et d'environ 250 % à la Sûreté en 2025.[@ch-cr2025|p. 7-8]
 
 ::: ecart Une hausse mal calculée, qui est en réalité une baisse
 Le rapport du Comité donne les nombres : de 7 à 21 recherches au SGRS, de 74 à 207 à la Sûreté.[@cri2025|p. 31 et 37] Tripler, c'est augmenter de 200 % et non de 300 %. Pour la Sûreté, la hausse est de 180 %. Et 2024 ne comptait qu'une demi-année d'utilisation. Avant l'annulation, en 2023, les services avaient fait 369 recherches.[@cr2023|p. 12 et 15] Ils en ont fait 228 en 2025, soit 38 % de moins. La « hausse spectaculaire » n'a pas encore ramené l'usage à son niveau antérieur.

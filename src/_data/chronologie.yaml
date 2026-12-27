@@ -17,24 +17,28 @@
 - {date: "27 février 2006", titre: "Fuite de Fehriye Erdal", texte: "Elle échappe à la filature de la Sûreté, qui n'aurait pas dû en être chargée.[@cr2006|p. 28 et 31]", theme: affaires, lien: /histoire/erdal-kimyongur/}
 - {date: "23 juin 2006", titre: "L'affaire SWIFT", texte: "Les États-Unis consultent des virements traités par une société belge. Les services l'apprennent par la presse.[@cr2006|p. 39 et 44]", theme: affaires, lien: /histoire/echelon-cia-swift/}
 - {date: "10 juillet 2006", titre: "Loi créant l'OCAM", texte: "Un organe commun analyse désormais la menace terroriste et extrémiste.[@cr2010|p. 6]", theme: institutions, lien: /institutions/ocam/}
+- {date: "18 octobre 2006", titre: "Arrêt 151/2006", texte: "Garder un dossier de vérification tant que c'est « impératif » est annulé : la loi ne dit pas qui en juge.[@cc-151-2006|B.13.4]", theme: droit, lien: /droit/cour-constitutionnelle/}
 - {date: "février 2008", titre: "Arrestation d'Abdelkader Belliraj au Maroc", texte: "La justice belge rendra un non-lieu en 2015.[@cr2009|p. 30] [@telquel-belliraj]", theme: affaires, lien: /histoire/belliraj/}
 - {date: "4 février 2010", titre: "Loi sur les méthodes particulières", texte: "Écoutes, observations et intrusions reçoivent un cadre et un contrôleur. En vigueur le 1er septembre.[@cr2010|p. 2]", theme: droit, lien: /droit/methodes/}
 - {date: "9 février 2011", titre: "Les anciens agents doivent témoigner", texte: "Deux anciens chefs de la Sûreté avaient refusé de répondre au Comité R.[@cr2010|p. 8]", theme: controle}
-- {date: "22 septembre 2011", titre: "Arrêt 145/2011", texte: "La Cour constitutionnelle censure le régime de notification sur demande.[@cc-145-2011] [@cc-41-2019|B.13]", theme: droit}
+- {date: "22 septembre 2011", titre: "Arrêt 145/2011", texte: "La Cour constitutionnelle censure le régime de notification sur demande.[@cc-145-2011|B.88 et B.92]", theme: droit, lien: /droit/notification/}
 - {date: "2013", titre: "Piratage de Belgacom", texte: "L'intrusion est rendue publique en septembre.[@bt-belgacom]", theme: affaires}
+- {date: "11 juin 2015", titre: "Arrêt 84/2015", texte: "La conservation des données de communication de toute la population est annulée une première fois.[@cc-84-2015|B.10 à B.12]", theme: droit, lien: /droit/cour-constitutionnelle/}
 - {date: "22 mars 2016", titre: "Attentats de Bruxelles et de Zaventem", texte: "La menace est portée au niveau 4.[@rtbf-ocam] Une commission d'enquête examine l'architecture de sécurité.[@ch-attentats]", theme: menaces}
 - {date: "1er juin 2016", titre: "La protection rapprochée quitte la Sûreté", texte: "Elle passe à la Police fédérale.[@vsse-histoire]", theme: institutions}
 - {date: "23 octobre 2017", titre: "Rapport final de la commission attentats", texte: "Il demande une commission de suivi des recommandations.[@ch-attentats|p. 5]", theme: controle}
 - {date: "1er avril 2018", titre: "Arrestation d'un officier chinois en Belgique", texte: "Yanjun Xu est extradé vers les États-Unis en octobre.[@doj-xu]", theme: affaires}
 - {date: "octobre 2018", titre: "Belgacom : le parquet désigne le GCHQ", texte: "Londres refuse son aide judiciaire.[@bt-belgacom]", theme: affaires}
 - {date: "novembre 2018", titre: "La Sûreté s'organise pour entraver", texte: "Une note interne fixe la procédure, sans loi. Le Comité R juge en 2023 que l'entrave directe n'a « aucun fondement » légal.[@enq-entrave|p. 4 et 10]", theme: droit}
-- {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification.[@cc-41-2019]", theme: droit}
+- {date: "14 mars 2019", titre: "Arrêt 41/2019", texte: "Deuxième annulation du régime de notification. Aucune loi n'a suivi.[@cc-41-2019|B.16] [@cc-30-2026|B.55.5]", theme: droit, lien: /droit/notification/}
 - {date: "février 2021", titre: "Condamnation d'Assadollah Assadi", texte: "Vingt ans de prison à Anvers pour tentative d'attentat terroriste.[@cc-36-2023]", theme: affaires}
+- {date: "22 avril 2021", titre: "Arrêt 57/2021", texte: "Deuxième annulation de la conservation généralisée des données. Une nouvelle loi suit quinze mois plus tard.[@cc-57-2021|B.24.2] [@cc-97-2024|B.2.1]", theme: droit, lien: /droit/cour-constitutionnelle/}
 - {date: "mai 2021", titre: "Disparition de Jürgen Conings", texte: "Le Comité R relève ensuite des erreurs « à tous les niveaux du SGRS ».[@rtbf-conings]", theme: affaires}
 - {date: "mars 2022", titre: "L'OCAM reçoit un mandat sur la Russie", texte: "Le Conseil national de sécurité lui demande d'évaluer toutes les menaces russes.[@cri2025|p. 13]", theme: menaces}
 - {date: "29 mars 2022", titre: "Expulsion de 21 diplomates russes", texte: "Ils sont soupçonnés d'espionnage et d'opérations d'influence.[@bx1-expulsions]", theme: menaces}
 - {date: "3 mars 2023", titre: "Arrêt 36/2023 sur le traité avec l'Iran", texte: "Le traité est validé, à condition d'informer les victimes.[@cc-36-2023]", theme: droit}
 - {date: "26 mai 2023", titre: "Assadi rendu à l'Iran", texte: "Un humanitaire belge est libéré le même jour, à Oman.[@lalibre-echange]", theme: affaires}
+- {date: "12 octobre 2023", titre: "Arrêt 131/2023", texte: "Les services perdent l'accès aux données des passagers aériens, pour neuf mois.[@cc-131-2023|B.66]", theme: droit, lien: /analyses/le-droit-arrive-apres/}
 - {date: "16 octobre 2023", titre: "Attentat à Bruxelles", texte: "Deux supporters suédois sont tués. Le ministre de la Justice démissionne le 20 octobre, à cause d'une demande d'extradition jamais traitée.[@enq-lassoued-r|p. 3] [@lalibre-vq]", theme: menaces, lien: /affaires/attentat-16-octobre-2023/}
 - {date: "23 novembre 2023", titre: "L'État condamné à s'excuser pour une note de 1981", texte: "Arrêt de la cour d'appel de Liège dans le dossier de Bonvoisin.[@lalibre-bonvoisin]", theme: droit}
 - {date: "1er janvier 2024", titre: "L'ANS rejoint la VSSE", texte: "[@ir2025|p. 39]", theme: institutions}
@@ -48,12 +52,12 @@
 - {date: "octobre 2025", titre: "Un policier bruxellois inculpé", texte: "Il est soupçonné d'espionnage pour la Chine et la Russie, puis libéré sous conditions.[@rtbf-policier]", theme: affaires}
 - {date: "novembre 2025", titre: "Survols de drones", texte: "Bases militaires et aéroports sont touchés. L'attribution reste incertaine.[@aca-drones] [@ir2025|p. 9]", theme: menaces}
 - {date: "28 novembre 2025", titre: "Un outil d'interception pour la VSSE", texte: "Le Conseil des ministres approuve le marché public.[@cm-outil]", theme: institutions}
-- {date: "29 janvier 2026", titre: "Arrêt 14/2026", texte: "La Cour annule l'article 586 du nouveau Code pénal, qui punissait toute réception d'un secret d'État.[@ldh-14-2026]", theme: droit}
+- {date: "29 janvier 2026", titre: "Arrêt 14/2026", texte: "La Cour annule l'article 586 du nouveau Code pénal, qui punissait toute réception d'un secret d'État.[@cc-14-2026|B.112.4] [@ldh-14-2026]", theme: droit, lien: /droit/secret-d-etat-et-presse/}
 - {date: "18 février 2026", titre: "Qatargate : la procédure validée", texte: "Arrêt de la chambre des mises en accusation.[@lalibre-qatargate] [@avenir-qatargate]", theme: affaires}
 - {date: "mars 2026", titre: "Affaire Creyelman classée sans suite", texte: "[@rtbf-creyelman]", theme: affaires}
 - {date: "9 mars 2026", titre: "Explosion devant une synagogue à Liège", texte: "L'OCAM attribuera l'attaque à l'Iran en septembre.[@bt-iran]", theme: menaces}
-- {date: "12 mars 2026", titre: "L'article 586 réécrit", texte: "La Chambre vote un nouveau texte : recevoir un secret d'État n'est puni que si l'on veut nuire au pays.[@ch-1160-pleniere] [@ch-1160-texte|p. 29]", theme: droit}
-- {date: "12 mars 2026", titre: "Arrêt 30/2026", texte: "La banque de données T.E.R. est partiellement annulée.[@cc-30-2026]", theme: droit}
+- {date: "12 mars 2026", titre: "L'article 586 réécrit", texte: "La Chambre vote un nouveau texte : recevoir un secret d'État n'est puni que si l'on veut nuire au pays.[@ch-1160-pleniere] [@ch-1160-texte|p. 29]", theme: droit, lien: /droit/secret-d-etat-et-presse/}
+- {date: "12 mars 2026", titre: "Arrêt 30/2026", texte: "La loi sur la banque de données T.E.R. est partiellement annulée : mineurs mal protégés, réponse toujours identique, pas de juge.[@cc-30-2026|B.56.8 et B.67]", theme: droit, lien: /droit/cour-constitutionnelle/}
 - {date: "avril 2026", titre: "Nouvelle Stratégie nationale de sécurité", texte: "Cinq intérêts vitaux.[@sns2026|p. 10-11]", theme: institutions}
 - {date: "24 avril 2026", titre: "Avant-projet de réforme de la loi de 1998", texte: "Approuvé par le Conseil des ministres et transmis au Conseil d'État.[@cm-avril2026]", theme: droit}
 - {date: "11 mai 2026", titre: "BelGaN : mandat d'arrêt", texte: "Un ancien cadre est soupçonné d'espionnage. L'affaire est révélée en septembre.[@dh-belgan]", theme: affaires}

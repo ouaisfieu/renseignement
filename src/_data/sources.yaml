@@ -171,21 +171,47 @@ ch-1160-amendement:
 ch-1160-rapport:
   {titre: "Rapport de la deuxième lecture, projet modifiant le Code pénal (DOC 56 1160/009)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160009.pdf", type: parlement, acces: partiel, note: "Lu : les pages 8 et 9."}
 ch-1160-texte:
-  {titre: "Texte adopté en deuxième lecture, projet modifiant le Code pénal (DOC 56 1160/010)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160010.pdf", type: parlement, acces: partiel, note: "Lu : l'article 110, page 29."}
+  {titre: "Texte adopté en deuxième lecture, projet modifiant le Code pénal (DOC 56 1160/010)", editeur: "Chambre des représentants", date: "2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160010.pdf", type: parlement, acces: partiel, note: "Lu : les articles 109 et 110, page 29."}
 ch-1160-pleniere:
   {titre: "Texte adopté par la séance plénière, projet modifiant le Code pénal (DOC 56 1160/011)", editeur: "Chambre des représentants", date: "12 mars 2026", url: "https://www.lachambre.be/FLWB/PDF/56/1160/56K1160011.pdf", type: parlement, acces: lu}
 cp-niv5:
   {titre: "Code pénal 2026, infractions de niveau 5", editeur: "hetstrafwetboek.be", date: "consulté en décembre 2026", url: "https://hetstrafwetboek.be/fr/niveau/5", type: reference, acces: lu}
 cc-41-2019:
-  {titre: "Arrêt n° 41/2019 du 14 mars 2019", editeur: "Cour constitutionnelle", date: "14 mars 2019", url: "https://fr.const-court.be/41/2019.pdf", type: justice, acces: lu}
+  {titre: "Arrêt n° 41/2019 du 14 mars 2019", editeur: "Cour constitutionnelle", date: "14 mars 2019", url: "https://fr.const-court.be/public/f/2019/2019-041f.pdf", type: justice, acces: lu}
 cc-145-2011:
-  {titre: "Arrêt n° 145/2011 du 22 septembre 2011", editeur: "Cour constitutionnelle", date: "22 septembre 2011", url: "https://fr.const-court.be/public/f/2011/2011-145f.pdf", type: justice, acces: partiel}
+  {titre: "Arrêt n° 145/2011 du 22 septembre 2011", editeur: "Cour constitutionnelle", date: "22 septembre 2011", url: "https://fr.const-court.be/public/f/2011/2011-145f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
 cc-36-2023:
-  {titre: "Arrêt n° 36/2023, note informative", editeur: "Cour constitutionnelle", date: "3 mars 2023", url: "https://www.const-court.be/public/f/2023/2023-036f-info.pdf", type: justice, acces: lu}
+  {titre: "Arrêt n° 36/2023 du 3 mars 2023", editeur: "Cour constitutionnelle", date: "3 mars 2023", url: "https://fr.const-court.be/public/f/2023/2023-036f.pdf", type: justice, acces: partiel, note: "Nous avons lu la note informative de la Cour, le dispositif et le considérant B.26.3."}
 cc-14-2026:
-  {titre: "Arrêt n° 14/2026 du 29 janvier 2026", editeur: "Cour constitutionnelle (via Curia)", date: "29 janvier 2026", url: "https://curia.europa.eu/site/upload/docs/application/pdf/2026-04/2026-014f.pdf", type: justice, acces: partiel}
+  {titre: "Arrêt n° 14/2026 du 29 janvier 2026", editeur: "Cour constitutionnelle", date: "29 janvier 2026", url: "https://fr.const-court.be/public/f/2026/2026-014f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et toute la partie sur le secret d'État, pages 94 à 121. L'arrêt porte aussi sur d'autres articles du Code pénal."}
 cc-30-2026:
-  {titre: "Arrêt n° 30/2026 du 12 mars 2026, résumé", editeur: "Cour constitutionnelle (via Curia)", date: "12 mars 2026", url: "https://curia.europa.eu/site/jcms/p1_1000082236/fr/cour-constitutionnelle-belgique-arret-n-30/2026-du-12-mars-2026", type: justice, acces: lu}
+  {titre: "Arrêt n° 30/2026 du 12 mars 2026", editeur: "Cour constitutionnelle", date: "12 mars 2026", url: "https://fr.const-court.be/public/f/2026/2026-030f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cc-14-2006:
+  {titre: "Arrêt n° 14/2006 du 25 janvier 2006", editeur: "Cour constitutionnelle", date: "25 janvier 2006", url: "https://fr.const-court.be/public/f/2006/2006-014f.pdf", type: justice, acces: lu, note: "La Cour s'appelait alors Cour d'arbitrage."}
+cc-151-2006:
+  {titre: "Arrêt n° 151/2006 du 18 octobre 2006", editeur: "Cour constitutionnelle", date: "18 octobre 2006", url: "https://fr.const-court.be/public/f/2006/2006-151f.pdf", type: justice, acces: partiel, note: "La Cour s'appelait alors Cour d'arbitrage. Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cc-84-2015:
+  {titre: "Arrêt n° 84/2015 du 11 juin 2015", editeur: "Cour constitutionnelle", date: "11 juin 2015", url: "https://fr.const-court.be/public/f/2015/2015-084f.pdf", type: justice, acces: partiel, note: "Nous avons lu les considérants B.10 à B.13 et le dispositif."}
+cc-57-2021:
+  {titre: "Arrêt n° 57/2021 du 22 avril 2021", editeur: "Cour constitutionnelle", date: "22 avril 2021", url: "https://fr.const-court.be/public/f/2021/2021-057f.pdf", type: justice, acces: partiel, note: "Nous avons lu la fin de l'arrêt et le dispositif."}
+cc-158-2021:
+  {titre: "Arrêt n° 158/2021 du 18 novembre 2021", editeur: "Cour constitutionnelle", date: "18 novembre 2021", url: "https://fr.const-court.be/public/f/2021/2021-158f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cc-131-2023:
+  {titre: "Arrêt n° 131/2023 du 12 octobre 2023", editeur: "Cour constitutionnelle", date: "12 octobre 2023", url: "https://fr.const-court.be/public/f/2023/2023-131f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cc-50-2024:
+  {titre: "Arrêt n° 50/2024 du 25 avril 2024", editeur: "Cour constitutionnelle", date: "25 avril 2024", url: "https://fr.const-court.be/public/f/2024/2024-050f.pdf", type: justice, acces: lu}
+cc-97-2024:
+  {titre: "Arrêt n° 97/2024 du 26 septembre 2024", editeur: "Cour constitutionnelle", date: "26 septembre 2024", url: "https://fr.const-court.be/public/f/2024/2024-097f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cc-36-2025:
+  {titre: "Arrêt n° 36/2025 du 27 février 2025", editeur: "Cour constitutionnelle", date: "27 février 2025", url: "https://fr.const-court.be/public/f/2025/2025-036f.pdf", type: justice, acces: lu}
+cc-118-2025:
+  {titre: "Arrêt n° 118/2025 du 18 septembre 2025", editeur: "Cour constitutionnelle", date: "18 septembre 2025", url: "https://fr.const-court.be/public/f/2025/2025-118f.pdf", type: justice, acces: lu}
+cc-120-2025:
+  {titre: "Arrêt n° 120/2025 du 18 septembre 2025", editeur: "Cour constitutionnelle", date: "18 septembre 2025", url: "https://fr.const-court.be/public/f/2025/2025-120f.pdf", type: justice, acces: partiel, note: "Nous avons lu le dispositif et les motifs qui touchent aux services, pas l'arrêt entier."}
+cjue-c661-24:
+  {titre: "Conclusions de l'avocat général dans l'affaire C-661/24, communiqué n° 117/26", editeur: "Cour de justice de l'Union européenne", date: "3 septembre 2026", url: "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260117fr.pdf", type: justice, acces: lu}
+ch-3871:
+  {titre: "Proposition de loi modifiant la loi du 25 décembre 2016 relative au traitement des données des passagers, DOC 55 3871/001", editeur: "Chambre des représentants", date: "29 février 2024", url: "https://www.lachambre.be/FLWB/PDF/55/3871/55K3871001.pdf", type: parlement, acces: partiel, note: "Nous avons lu le commentaire de l'article 16, qui concerne les services."}
 ldh-14-2026:
   {titre: "La Cour constitutionnelle freine les atteintes aux libertés dans le nouveau Code pénal", editeur: "Ligue des droits humains", date: "janvier 2026", url: "https://www.liguedh.be/justice/la-cour-constitutionnelle-freine-les-atteintes-aux-libertes-dans-le-nouveau-code-penal/", type: societe, acces: lu, note: "La Ligue était partie requérante."}
 doj-xu:

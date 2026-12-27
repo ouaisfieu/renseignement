@@ -11,6 +11,7 @@ fiche:
 voir:
   - ["Se plaindre d'un service, pas à pas", "/guides/porter-plainte/"]
   - ["Ce que sont devenues ses recommandations", "/recommandations/"]
+  - ["Ce que la Cour constitutionnelle a dit", "/droit/cour-constitutionnelle/"]
   - ["Pourquoi il a fallu trois commissions pour le créer", "/histoire/naissance-du-controle/"]
   - ["Un contrôle devenu réactif ?", "/analyses/controle-reactif/"]
   - ["L'argent du contrôle", "/analyses/argent-du-controle/"]
@@ -57,6 +58,10 @@ Le contrôleur rend des comptes à des députés qui ont peu de temps pour les l
 ## Ce qu'il ne peut pas voir
 
 Le Comité a un accès étendu aux dossiers belges. Il bute sur la [règle du tiers service](/menaces/allies/) quand l'information vient d'un partenaire étranger. Il demande aussi un accès complet aux données, aux modèles et aux journaux des outils d'intelligence artificielle que la réforme autoriserait.[@avis2026|p. 11]
+
+## Qui habilite les contrôleurs ?
+
+Les membres du Comité doivent détenir une habilitation « très secret ».[@cc-145-2011|B.7.3] En 2023, l'Autorité nationale de sécurité l'a refusée à un conseiller du Comité, après une enquête menée par la Sûreté.[@cc-50-2024|p. 2] Depuis, cette Autorité a rejoint la Sûreté elle-même.[@ir2025|p. 39] Le service contrôlé intervient donc dans le choix de qui le contrôle. La page [Ce que la Cour constitutionnelle a dit](/droit/cour-constitutionnelle/) explique ce cas et la question qu'il laisse ouverte.
 
 ## Est-il écouté ?
 

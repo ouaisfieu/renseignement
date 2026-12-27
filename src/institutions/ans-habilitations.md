@@ -48,6 +48,8 @@ Source : [@cri2025|p. 68-78]. L'addition et les pourcentages sont de nous.
 
 Les administrations ne facilitent pas la tâche. Plus de trois quarts de leurs dossiers sur les avis, et plus de 80 % sur les habilitations, arrivent après le délai légal. Et 33 des 145 recours sur des habilitations ont été introduits parce qu'aucune décision n'avait été prise à temps.[@cri2025|p. 68-78]
 
+La Cour constitutionnelle a validé en 2025 le délai de huit jours.[@cc-118-2025|B.13] Elle a aussi rappelé que l'autorité doit entendre la personne avant de prendre une mesure grave fondée sur son comportement, même si la loi n'en parle pas.[@cc-120-2025|B.14.1 à B.15]
+
 ## Quand la vérification sert à autre chose
 
 Le rapport consacre un titre au « screening comme mesure de ressources humaines déguisée ». Des refus reposent « régulièrement » sur des motifs sans rapport avec la sécurité nationale. Ailleurs, tous les participants à une séance d'information sur les métiers de la police locale avaient été vérifiés, alors qu'aucun texte ne le permettait.[@cri2025|p. 75-76]

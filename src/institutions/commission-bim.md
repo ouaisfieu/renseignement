@@ -13,7 +13,7 @@ voir:
 ---
 ## Avant et pendant, alors que le Comité R vient après
 
-La Commission contrôle la légalité des décisions prises par les services sur les méthodes particulières, avant et pendant leur exécution.[@cc-145-2011|A.11.2] Quand elle constate une irrégularité, elle suspend la méthode et interdit d'exploiter les données. Le Comité R est alors saisi de plein droit et décide si les données doivent être détruites.
+La Commission contrôle la légalité des décisions prises par les services sur les méthodes particulières, avant et pendant leur exécution. Pour une méthode exceptionnelle, il faut son accord. Pour une méthode spécifique, il suffit de l'avertir. La Cour constitutionnelle l'a admis en 2011, parce que la Commission reçoit chaque décision motivée, peut contrôler à tout moment et peut suspendre.[@cc-145-2011|B.44] Quand elle constate une irrégularité, elle suspend la méthode et interdit d'exploiter les données. Le Comité R est alors saisi de plein droit et décide si les données doivent être détruites.
 
 C'est là que se trouve l'essentiel de la détection. Depuis 2013, la grande majorité des saisines du Comité R vient d'une interdiction prononcée par la Commission.[@cr2023|p. 16] [@cri2025|p. 39] Le détail des douze cas de 2025 nuance le mot « détection » : dans dix cas au moins, c'est le service qui l'avait avertie. Voir [Un contrôle devenu réactif ?](/analyses/controle-reactif/).
 
